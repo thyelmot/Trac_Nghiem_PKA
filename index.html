@@ -105,7 +105,7 @@
         /* Container & Grid Layouts */
         .app-container {
             width: 100%;
-            max-width: 800px;
+            max-width: 1200px;
             margin: 0 auto;
             position: relative;
         }
@@ -771,6 +771,107 @@
         svg {
             vertical-align: middle;
         }
+
+        /* Dashboard & Achievements */
+        .dashboard-section {
+            margin-bottom: 24px;
+        }
+        .dashboard-stats {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+        .streak-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--stat-box-bg);
+            border: 1px solid var(--stat-box-border);
+            padding: 16px;
+            border-radius: 12px;
+            flex: 1;
+        }
+        .streak-icon {
+            font-size: 28px;
+        }
+        .achievements-container {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .badge-achievement {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--badge-bg);
+            border: 1px solid var(--badge-border);
+            padding: 8px 12px;
+            border-radius: 9999px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-primary);
+            opacity: 0.4;
+            filter: grayscale(1);
+            transition: var(--transition);
+        }
+        .badge-achievement.unlocked {
+            opacity: 1;
+            filter: grayscale(0);
+            box-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        /* Quiz Layout */
+        .quiz-layout {
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 32px;
+            align-items: stretch;
+        }
+
+        @media (max-width: 768px) {
+            .quiz-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Question Navigator */
+        .navigator-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+            gap: 8px;
+        }
+        .nav-cell {
+            width: 100%;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--btn-key-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .nav-cell:hover {
+            background: var(--btn-bg);
+        }
+        .nav-cell.active {
+            border-color: var(--primary);
+            box-shadow: 0 0 10px var(--primary-glow);
+        }
+        .nav-cell.correct {
+            background: var(--success);
+            color: #fff;
+            border-color: var(--success);
+        }
+        .nav-cell.wrong {
+            background: var(--error);
+            color: #fff;
+            border-color: var(--error);
+        }
     </style>
 </head>
 
@@ -809,6 +910,7 @@
                 <h1>Chọn Môn Học</h1>
                 <p>Chọn học phần bạn muốn bắt đầu ôn tập trắc nghiệm</p>
             </div>
+            <div id="dashboard-container" class="dashboard-section"></div>
             <div id="subject-cards-container" class="grid-subjects">
                 <!-- Subject cards will be generated dynamically -->
             </div>
@@ -854,45 +956,52 @@
                 </div>
             </div>
 
-            <div class="glass-card">
-                <!-- Progress bar -->
-                <div class="progress-section">
-                    <div class="progress-info">
-                        <span id="progress-lbl">Đã trả lời: 0/0 câu</span>
-                        <span id="score-lbl">Đúng: 0 câu</span>
+            <div class="quiz-layout">
+                <div class="glass-card quiz-main-content">
+                    <!-- Progress bar -->
+                    <div class="progress-section">
+                        <div class="progress-info">
+                            <span id="progress-lbl">Đã trả lời: 0/0 câu</span>
+                            <span id="score-lbl">Đúng: 0 câu</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div id="progress-bar-fill" class="progress-bar-fill"></div>
+                        </div>
                     </div>
-                    <div class="progress-bar-container">
-                        <div id="progress-bar-fill" class="progress-bar-fill"></div>
+
+                    <!-- Question -->
+                    <div class="question-card">
+                        <div id="question-num-lbl" class="question-num">Câu hỏi 1</div>
+                        <div id="question-lbl" class="question-text">Đang tải câu hỏi...</div>
+                    </div>
+
+                    <!-- Options -->
+                    <div id="options-container" class="options-container">
+                        <!-- Options buttons will be rendered here -->
+                    </div>
+
+                    <!-- Navigation buttons -->
+                    <div class="nav-bar">
+                        <button id="btn-prev" class="btn-nav btn-prev" onclick="prevQuestion()">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m15 18-6-6 6-6" />
+                            </svg>
+                            Quay lại
+                        </button>
+                        <button id="btn-next" class="btn-nav btn-next" onclick="nextQuestion()">
+                            Câu tiếp theo
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m9 18 6-6-6-6" />
+                            </svg>
+                        </button>
                     </div>
                 </div>
 
-                <!-- Question -->
-                <div class="question-card">
-                    <div id="question-num-lbl" class="question-num">Câu hỏi 1</div>
-                    <div id="question-lbl" class="question-text">Đang tải câu hỏi...</div>
-                </div>
-
-                <!-- Options -->
-                <div id="options-container" class="options-container">
-                    <!-- Options buttons will be rendered here -->
-                </div>
-
-                <!-- Navigation buttons -->
-                <div class="nav-bar">
-                    <button id="btn-prev" class="btn-nav btn-prev" onclick="prevQuestion()">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="m15 18-6-6 6-6" />
-                        </svg>
-                        Quay lại
-                    </button>
-                    <button id="btn-next" class="btn-nav btn-next" onclick="nextQuestion()">
-                        Câu tiếp theo
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="m9 18 6-6-6-6" />
-                        </svg>
-                    </button>
+                <div class="glass-card navigator-sidebar">
+                    <h3 style="font-size: 16px; margin-bottom: 16px; font-weight: 600;">Danh sách câu hỏi</h3>
+                    <div id="navigator-container" class="navigator-grid"></div>
                 </div>
             </div>
         </div>
@@ -988,6 +1097,131 @@
         let roundNumber = 1;         // Số vòng ôn tập hiện tại
         let wrongQsForNextRound = []; // Danh sách các câu sai để chuẩn bị cho vòng sau
 
+        // Dashboard state
+        let appStats = {
+            totalQuizzes: 0,
+            totalQuestions: 0,
+            totalCorrect: 0,
+            lastStudyDate: null,
+            currentStreak: 0,
+            achievements: {
+                first_blood: false,
+                streak_3: false,
+                master: false
+            }
+        };
+
+        function initDashboard() {
+            const savedStats = localStorage.getItem('appStats');
+            if (savedStats) {
+                appStats = JSON.parse(savedStats);
+            }
+            updateStreak();
+            renderDashboard();
+        }
+
+        function updateStreak() {
+            const today = new Date().toISOString().split('T')[0];
+            if (appStats.lastStudyDate !== today) {
+                if (appStats.lastStudyDate) {
+                    const lastDate = new Date(appStats.lastStudyDate);
+                    const currentDate = new Date(today);
+                    const diffTime = Math.abs(currentDate - lastDate);
+                    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)); 
+                    if (diffDays === 1) {
+                        appStats.currentStreak += 1;
+                    } else if (diffDays > 1) {
+                        appStats.currentStreak = 1;
+                    }
+                } else {
+                    appStats.currentStreak = 1;
+                }
+                appStats.lastStudyDate = today;
+                
+                if (appStats.currentStreak >= 3) {
+                    appStats.achievements.streak_3 = true;
+                }
+                saveStats();
+            }
+        }
+
+        function saveStats() {
+            localStorage.setItem('appStats', JSON.stringify(appStats));
+        }
+
+        function renderDashboard() {
+            const container = document.getElementById('dashboard-container');
+            if(!container) return;
+            
+            const accuracy = appStats.totalQuestions > 0 ? Math.round((appStats.totalCorrect / appStats.totalQuestions) * 100) : 0;
+
+            container.innerHTML = `
+                <div class="dashboard-stats">
+                    <div class="streak-box">
+                        <div class="streak-icon">🔥</div>
+                        <div>
+                            <div style="font-size: 20px; font-weight: bold; color: var(--text-primary);">${appStats.currentStreak} ngày</div>
+                            <div style="font-size: 13px; color: var(--text-secondary);">Chuỗi ôn tập</div>
+                        </div>
+                    </div>
+                    <div class="streak-box">
+                        <div class="streak-icon">🎯</div>
+                        <div>
+                            <div style="font-size: 20px; font-weight: bold; color: var(--text-primary);">${accuracy}%</div>
+                            <div style="font-size: 13px; color: var(--text-secondary);">Tỷ lệ đúng (${appStats.totalQuizzes} bài)</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievements-container">
+                    <div class="badge-achievement ${appStats.achievements.first_blood ? 'unlocked' : ''}">🥉 Khởi đầu</div>
+                    <div class="badge-achievement ${appStats.achievements.streak_3 ? 'unlocked' : ''}">🥈 Siêu chăm (3 ngày)</div>
+                    <div class="badge-achievement ${appStats.achievements.master ? 'unlocked' : ''}">🥇 Bậc thầy (100%)</div>
+                </div>
+            `;
+        }
+
+        // Question Navigator logic
+        function renderQuestionNavigator() {
+            const container = document.getElementById('navigator-container');
+            if(!container) return;
+            container.innerHTML = "";
+            for (let i = 0; i < activeQuestions.length; i++) {
+                const cell = document.createElement('div');
+                cell.className = 'nav-cell';
+                cell.innerText = i + 1;
+                cell.onclick = () => jumpToQuestion(i);
+                container.appendChild(cell);
+            }
+            updateQuestionNavigator();
+        }
+
+        function updateQuestionNavigator() {
+            const container = document.getElementById('navigator-container');
+            if(!container) return;
+            const cells = container.children;
+            for (let i = 0; i < activeQuestions.length; i++) {
+                const cell = cells[i];
+                if(!cell) continue;
+                cell.className = 'nav-cell'; // reset
+                if (i === currentQIndex) {
+                    cell.classList.add('active');
+                }
+                const ans = userAnswers[i];
+                if (ans !== null) {
+                    if (ans === activeQuestions[i].correctAnswer) {
+                        cell.classList.add('correct');
+                    } else {
+                        cell.classList.add('wrong');
+                    }
+                }
+            }
+        }
+
+        function jumpToQuestion(index) {
+            currentQIndex = index;
+            loadQuestion();
+        }
+
         // Theme Toggle Logic
         function toggleTheme() {
             const root = document.documentElement;
@@ -1034,7 +1268,38 @@
         // Khi load trang
         window.addEventListener('DOMContentLoaded', () => {
             initTheme(); // Đảm bảo trạng thái icon khớp chính xác
+            initDashboard();
             renderSubjects();
+        });
+
+        // Phím tắt
+        window.addEventListener('keydown', (e) => {
+            if (!document.getElementById('screen-quiz').classList.contains('active')) return;
+            
+            if (document.getElementById('modal-round-end').classList.contains('active')) {
+                if (e.key === 'Enter') {
+                    continueToNextRound();
+                }
+                return;
+            }
+
+            const key = e.key.toUpperCase();
+            if (['A', 'B', 'C', 'D'].includes(key)) {
+                if (userAnswers[currentQIndex] === null) {
+                    const q = activeQuestions[currentQIndex];
+                    if (q.options[key]) {
+                        selectAnswer(key);
+                    }
+                }
+            } else if (e.key === 'ArrowRight' || e.key === 'Enter') {
+                if (!document.getElementById('btn-next').disabled) {
+                    nextQuestion();
+                }
+            } else if (e.key === 'ArrowLeft') {
+                if (!document.getElementById('btn-prev').disabled) {
+                    prevQuestion();
+                }
+            }
         });
 
         // Chuyển màn hình
@@ -1076,6 +1341,7 @@
         }
 
         function showSubjectScreen() {
+            renderDashboard();
             showScreen('screen-subject');
         }
 
@@ -1135,6 +1401,7 @@
                 document.getElementById('quiz-subject-title').innerText = subject.title;
 
                 showScreen('screen-quiz');
+                renderQuestionNavigator();
                 loadQuestion();
             } catch (error) {
                 alert("Lỗi tải câu hỏi: " + error.message + "\n\nLưu ý: Nếu chạy tệp offline không có máy chủ, trình duyệt có thể chặn phương thức fetch.");
@@ -1210,6 +1477,7 @@
             } else {
                 btnNext.innerHTML = `Câu tiếp theo <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 6px;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`;
             }
+            updateQuestionNavigator();
         }
 
         // Chọn một đáp án
@@ -1234,10 +1502,24 @@
         // Đánh giá sau mỗi vòng ôn tập
         function evaluateRound() {
             wrongQsForNextRound = [];
+            let currentCorrect = 0;
             for (let i = 0; i < activeQuestions.length; i++) {
                 if (userAnswers[i] !== activeQuestions[i].correctAnswer) {
                     wrongQsForNextRound.push(activeQuestions[i]);
+                } else {
+                    currentCorrect++;
                 }
+            }
+
+            if (roundNumber === 1) {
+                appStats.totalQuizzes += 1;
+                appStats.totalQuestions += activeQuestions.length;
+                appStats.totalCorrect += currentCorrect;
+                appStats.achievements.first_blood = true;
+                if (currentCorrect === activeQuestions.length) {
+                    appStats.achievements.master = true;
+                }
+                saveStats();
             }
 
             if (wrongQsForNextRound.length === 0) {
@@ -1264,6 +1546,7 @@
             currentQIndex = 0;
             roundNumber++;
 
+            renderQuestionNavigator();
             loadQuestion();
         }
 
