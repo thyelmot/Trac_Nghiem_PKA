@@ -295,5 +295,38 @@
       "D": "Đường Cách mệnh."
     },
     "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Đối với các dân tộc trên thế giới; Hồ Chí Minh đã giương cao ngọn cờ gì để xây dựng khối đoàn kết quốc tế?",
+    "options": {
+      "A": "Hai bên cùng có lợi.",
+      "B": "Độc lập, tự do và quyền bình đẳng giữa các dân tộc.",
+      "C": "Hòa bình trong công lý.",
+      "D": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 29,
+    "question": "Theo Hồ Chí Minh, đại đoàn kết dân tộc có ý nghĩa thế nào trong sự nghiệp cách mạng?",
+    "options": {
+      "A": "Là vấn đề có ý nghĩa sách lược.",
+      "B": "Rất quan trọng.",
+      "C": "Đặc biệt quan trọng.",
+      "D": "Là vấn đề có ý nghĩa chiến lược."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 30,
+    "question": "“Tinh thần quốc tế là đoàn kết với cá nước bạn và nhân dân các nước khác để giữ gìn hòa bình thế giới, chống chính sách xâm lược và chính sách chiến tranh của đế quốc…”. Luận điểm này của Hồ Chí Minh được trích trong tác phẩm nào?",
+    "options": {
+      "A": "Đường Cách mệnh.",
+      "B": "Di chúc.",
+      "C": "Thường thức chính trị.",
+      "D": "Đạo đức cách mạng."
+    },
+    "correctAnswer": ""
   }
 ]
