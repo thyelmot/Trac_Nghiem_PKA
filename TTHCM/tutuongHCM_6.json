@@ -1,0 +1,409 @@
+[
+  {
+    "id": 1,
+    "question": "Ba tính chất: ”Dân tộc - Khoa học - Đại chúng” được Đảng ta nêu ra lần đầu tiên trong tác phẩm nào?",
+    "options": {
+      "A": "Đề cương văn hóa Việt Nam (1943).",
+      "B": "Văn kiện Đại hội lần thứ VII của Đảng (1991).",
+      "C": "Văn kiện Đại hội lần thứ VIII của Đảng (1996).",
+      "D": "Văn kiện Đại hội lần thứ VI của Đảng (1986)."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Quan hệ giữa văn hóa với xã hội được thể hiện như thế nào?",
+    "options": {
+      "A": "Văn hóa đứng ngoài xã hội.",
+      "B": "Sự phát triển xã hội phụ thuộc vào sự phát triển văn hóa.",
+      "C": "Giải phóng xã hội tạo điều kiện cho văn hóa phát triển.",
+      "D": "Văn hóa và xã hội độc lập với nhau."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Theo tư tưởng Hồ Chí Minh, có mấy nguyên tắc xây dựng đạo đức cách mạng?",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "2",
+      "D": "3"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 4,
+    "question": "Theo Hồ Chí Minh, xây dựng con người cần chú ý mấy nội dung?",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "2",
+      "D": "3"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Quan hệ giữa văn hóa với chính trị ở Việt Nam được thể hiện như thế nào?",
+    "options": {
+      "A": "Mọi hoạt động của các tổ chức chính trị nằm ngoài hoạt động văn hóa.",
+      "B": "Phát triển văn hóa quyết định đến giải phóng chính trị.",
+      "C": "Giải phóng chính trị mở đường cho văn hóa phát triển.",
+      "D": "Văn hóa và chính trị độc lập với nhau."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "question": "Hồ Chí Minh được tổ chức UNESCO ghi nhận danh hiệu nào sau đây?",
+    "options": {
+      "A": "Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất của Việt Nam.",
+      "B": "Lãnh tụ vĩ đại của Việt Nam.",
+      "C": "Lãnh tụ của các dân tộc thuộc địa.",
+      "D": "Người cộng sản đầu tiên của Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Theo quan điểm Hồ Chí Minh, vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải làm gì?",
+    "options": {
+      "A": "Xây dựng Đảng trong sạch, vững mạnh.",
+      "B": "Trồng người.",
+      "C": "Bồi dưỡng thế hệ trẻ.",
+      "D": "Xây dựng chủ nghĩa xã hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 8,
+    "question": "Theo Hồ Chí Minh, văn hóa được đặt ngang hàng với các lĩnh vực nào của đời sống xã hội?",
+    "options": {
+      "A": "Kinh tế và xã hội.",
+      "B": "Chính trị và xã hội.",
+      "C": "Kinh tế, chính trị và xã hội.",
+      "D": "Kinh tế và chính trị."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Theo Hồ Chí Minh, để xây dựng nền đạo đức mới, cần có sự kết hợp giữa những yếu tố nào sau đây?",
+    "options": {
+      "A": "Kết hợp tuyên truyền và nêu gương.",
+      "B": "Kết hợp giữa xây dựng kinh tế và xây dựng văn hóa.",
+      "C": "Kết hợp giữa đạo đức cũ và đạo đức mới.",
+      "D": "Kết hợp giữa xây và chống."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Trong cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên Chủ nghĩa xã hội năm 2011, đã khẳng định phải xây dựng một nền văn hóa Việt Nam như thế nào?",
+    "options": {
+      "A": "Nền văn hóa mang tính dân tộc, khoa học, đại chúng.",
+      "B": "Nền văn hóa tiên tiến tiếp thu các giá trị nhân loại.",
+      "C": "Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+      "D": "Nền văn hóa mang tính nhân văn, dân chủ, tiến bộ."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 11,
+    "question": "Theo Hồ Chí Minh, trung với nước có nghĩa là?",
+    "options": {
+      "A": "Trung thành với người đứng đầu nhà nước.",
+      "B": "Trung thành với cán bộ nhà nước.",
+      "C": "Trung thành với sự nghiệp dựng nước và giữ nước.",
+      "D": "Người dân được tự do làm điều mình thích."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 12,
+    "question": "Theo quan điểm Hồ Chí Minh, việc xây dựng con người được xác định như thế nào?",
+    "options": {
+      "A": "Có ý nghĩa quan trọng trong công cuộc giải phóng dân tộc, xóa bỏ ách áp bức, bóc lột.",
+      "B": "Có ý nghĩa sách lược.",
+      "C": "Là nhiệm vụ hàng đầu của cách mạng Việt Nam.",
+      "D": "Vừa cấp bách vừa lâu dài, có ý nghĩa chiến lược."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "“Hết lòng hết sức phục vụ nhân dân. Phải yêu kính nhân dân. Phải thật sự tôn trọng quyền làm chủ của nhân dân. Tuyệt đối không được lên mặt “quan cách mạng” ra lệnh, ra oai”. Luận điểm trên tư tưởng Hồ Chí Minh đề cập đến nội dung nào trong những chuẩn mực đạo đức cách mạng?",
+    "options": {
+      "A": "Hiếu với dân.",
+      "B": "Yêu thương con người.",
+      "C": "Trung với nước.",
+      "D": "Cần, kiệm, liêm, chính, chí công vô tư."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Theo Hồ Chí Minh, đối với các dân tộc Phương Đông, một tấm gương trong tu dưỡng đạo đức có ý nghĩa như thế nào?",
+    "options": {
+      "A": "Bằng một trăm bài diễn văn tuyên truyền.",
+      "B": "Bằng mười bài diễn văn tuyên truyền.",
+      "C": "Hơn một trăm bài diễn văn tuyên truyền.",
+      "D": "Bằng năm mươi bài diễn văn tuyên truyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Theo quan điểm Hồ Chí Minh, chữ Kiệm được hiểu như thế nào?",
+    "options": {
+      "A": "Tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân mình.",
+      "B": "Có ý thức trong việc sử dụng tài sản của nhà nước.",
+      "C": "Tiết kiệm tiền của, để dành tiền của bản thân không nên tiêu xài.",
+      "D": "Tiết kiệm sức lao động, không nên làm những việc nặng nhọc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Vận dụng tư tưởng Hồ Minh trong xây dựng và phát triển văn hóa, con người hiện nay, Đảng ta xác định xây dựng nền văn hóa Việt Nam như thế nào?",
+    "options": {
+      "A": "Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+      "B": "Nền văn hóa mang tính dân tộc và khoa học.",
+      "C": "Nền văn hóa mang bản sắc dân tộc.",
+      "D": "Nền văn hóa mang tính đại chúng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Cho biết vai trò của tác phẩm văn nghệ trong lĩnh vực văn hóa văn nghệ theo tư tưởng Hồ Chí Minh?",
+    "options": {
+      "A": "Là cơ sở để đánh giá tài năng của người nghệ sỹ.",
+      "B": "Là vũ khí sắc bén trong đấu tranh cách mạng, xây dựng xã hội mới, con người mới.",
+      "C": "Là món ăn tinh thần của mọi người trong cuộc sống.",
+      "D": "Kết tinh trí tuệ, tâm hồn của văn nghệ sĩ."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Theo Hồ Chí Minh, tình yêu thương con người được xây dựng trên lập trường của giai cấp nào?",
+    "options": {
+      "A": "Giai cấp công nhân.",
+      "B": "Giai cấp nông dân.",
+      "C": "Giai cấp công nhân và giai cấp nông dân.",
+      "D": "Tầng lớp trí thức."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Trong Di chúc, Hồ Chí Minh đã căn dặn Đảng phải chăm lo giáo dục đạo đức cách mạng cho thế hệ trẻ trở thành những con người như thế nào?",
+    "options": {
+      "A": "Vừa có tài vừa có đức.",
+      "B": "Có đạo đức cách mạng.",
+      "C": "Có tài năng.",
+      "D": "Vừa “hồng” vừa “chuyên”."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 20,
+    "question": "Tác phẩm đầu tiên của Hồ Chí Minh đề cập đến đạo đức cách mạng?",
+    "options": {
+      "A": "Đường Cách mệnh (1927).",
+      "B": "Đạo đức cách mạng (1955).",
+      "C": "Thường thức chính trị (1953).",
+      "D": "Bản án chế độ thực dân Pháp (1925)."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Theo quan điểm Hồ Chí Minh, vai trò của con người được thể hiện như thế nào?",
+    "options": {
+      "A": "Con người là mục tiêu, là động lực của sự phát triển.",
+      "B": "Con người là chủ thể của sự phát triển.",
+      "C": "Con người giữ vai trò trung tâm của sự phát triển xã hội.",
+      "D": "Con người là lực lượng chính thúc đẩy sự phát triển xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Hồ Chí Minh được tổ chức UNESCO ghi nhận danh hiệu anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất của Việt Nam vào năm nào?",
+    "options": {
+      "A": "1986",
+      "B": "1990",
+      "C": "1988",
+      "D": "1987"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 23,
+    "question": "Theo Hồ Chí Minh, phẩm chất yêu thương con người được thể hiện với những đối tượng nào?",
+    "options": {
+      "A": "Yêu thương những người nông dân Việt Nam.",
+      "B": "Yêu thương giai cấp công nhân.",
+      "C": "Yêu thương những người già không nơi nương tựa.",
+      "D": "Yêu thương những người nghèo khổ, bị mất nhân quyền, những người bị bóc lột không phân biệt màu da, dân tộc."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 24,
+    "question": "Các phẩm chất đạo đức Cần, Kiệm, Liêm, Chính được Hồ Chí Minh ví như:",
+    "options": {
+      "A": "Bốn mùa của trời, bốn phương của đất.",
+      "B": "Bốn lĩnh vực chính của đời sống xã hội.",
+      "C": "Bốn trụ cột trong các phẩm chất đạo đức cách mạng.",
+      "D": "Bốn hướng của ngôi nhà."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Vai trò của đạo đức được thể hiện như thế nào theo tư tưởng Hồ Chí Minh?",
+    "options": {
+      "A": "Thước đo lòng yêu nước của con người.",
+      "B": "Là thước đo lòng cao thượng của con người.",
+      "C": "Thước đo lòng dũng cảm của con người.",
+      "D": "Là thước đo nhân cách của con người."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "Theo quan điểm Hồ Chí Minh, động lực của văn hóa chính trị được thể hiện như thế nào?",
+    "options": {
+      "A": "Bảo dân chủ, trật tự, kỷ cương, phép nước.",
+      "B": "Soi đường cho quốc dân đi, lãnh đạo quốc dân để thực hiện độc lập tự chủ, tự cường.",
+      "C": "Nâng cao lòng yêu nước, lý tưởng cách mạng, sự lạc quan, ý chí quyết tâm và niềm tin vào thắng lợi cuối cùng của cách mạng.",
+      "D": "Nâng cao dân trí, góp phần hiểu biết quy luật phát triển của xã hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Theo tư tưởng Hồ Chí Minh, có mấy chuẩn mực đạo đức cách mạng?",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "5",
+      "D": "3"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "“Quan sơn muôn dặm một nhà. Bốn phương vô sản đều là anh em”. Câu thơ trên của Hồ Chí Minh có ý nghĩa như thế nào?",
+    "options": {
+      "A": "Phê phán chủ nghĩa đế quốc, thực dân.",
+      "B": "Chủ nghĩa yêu nước chân chính của dân tộc Việt Nam.",
+      "C": "Tình yêu thương với những người cùng khổ.",
+      "D": "Đoàn kết quốc tế theo tinh thần quốc tế trong sáng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 29,
+    "question": "Theo Hồ Chí Minh “hiểu chủ nghĩa Mác - Lênin là phải sống với nhau có tình, có nghĩa. Nếu thuộc bao nhiêu sách mà sống với nhau không có tình có nghĩa thì sao gọi là chủ nghĩa Mác - Lênin được”. Quan điểm này của Hồ Chí Minh nói lên điều gì?",
+    "options": {
+      "A": "Phương pháp học tập chủ nghĩa Mác - Lênin.",
+      "B": "Tình yêu thương con người, sống có tình nghĩa.",
+      "C": "Tinh thần quốc tế trong sáng.",
+      "D": "Vai trò của chủ nghĩa Mác - Lênin."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "question": "Theo quan điểm Hồ Chí Minh, con người được hiểu như thế nào?",
+    "options": {
+      "A": "Con người là một chỉnh thể, thống nhất về trí lực, tâm lực, thể lực, đa dạng bởi mối quan hệ giữa cá nhân và xã hội.",
+      "B": "Con người là thực thể mang tính xã hội.",
+      "C": "Con người là một thực thể sinh học.",
+      "D": "Con người là do thượng đế sinh ra."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Chọn phương án đúng theo tư tưởng Hồ Chí Minh:",
+    "options": {
+      "A": "Văn hóa là một lĩnh vực nghệ thuật, nghệ sĩ phải phát huy khả năng sáng tạo.",
+      "B": "Văn hóa là lĩnh vực độc lập, không có tác động tới sự phát triển xã hội.",
+      "C": "Văn hóa là một mặt trận, nghệ sĩ là chiến sĩ.",
+      "D": "Văn hóa thúc đẩy sự nghiệp giải phóng dân tộc."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 32,
+    "question": "“Đối với mình - chớ tự kiêu, tự đại. Đối với người… Chớ nịnh hót người trên. Chớ xem khinh người dưới. Thái độ phải chân thành, khiêm tốn… Đối với việc - phải để công việc nước lên trên, trước việc tư, việc nhà”. Luận điểm trên của Hồ Chí Minh đề cập đến chuẩn mực đạo đức cách mạng nào?",
+    "options": {
+      "A": "Liêm.",
+      "B": "Chính.",
+      "C": "Kiệm.",
+      "D": "Cần."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "question": "Luận điểm: “Con người là trung tâm của chiến lược phát triển, đồng thời là chủ thể phát triển. tôn trọng và bảo vệ quyền con người, gắn quyền con người với quyền và lợi ích của dân tộc, đất nước và quyền làm chủ của nhân dân” được trích trong văn kiện nào của Đảng?",
+    "options": {
+      "A": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội năm 1991.",
+      "B": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội năm 2011.",
+      "C": "Văn kiện Đại hội đại biểu toàn quốc lần thứ XII của Đảng.",
+      "D": "Văn kiện Đại hội đại biểu toàn quốc lần thứ X của Đảng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "question": "“Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì có tài giỏi mấy cũng không lãnh đạo được nhân dân”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+    "options": {
+      "A": "Sửa đổi lối làm việc.",
+      "B": "Tinh thần trách nhiệm.",
+      "C": "Thư gửi các đồng chí Bắc Bộ.",
+      "D": "Di chúc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "“Làm cách mạng để cải tạo xã hội cũ thành xã hội mới là một sự nghiệp rất vẻ vang, nhưng nó cũng là một nhiệm vụ rất nặng nề, một cuộc đấu tranh rất phức tạp, lâu dài, gian khổ. Sức có mạnh mới gánh được nặng và đi được xa. Người cách mạng phải có đạo đức cách mạng làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+    "options": {
+      "A": "Sửa đổi lối làm việc.",
+      "B": "Đạo đức cách mạng.",
+      "C": "Di chúc.",
+      "D": "Thường thức chính trị."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 36,
+    "question": "Nói về vai trò của đạo đức, Hồ Chí Minh viết: “Trước mặt quần chúng, không phải ta cứ viết lên trán chữ “cộng sản” mà ta được họ yêu mến. Quần chúng chỉ quý mến nhữngngười có tư cách đạo đức”. Luận điểm trên được Người viết trong tác phẩm nào sau đây?",
+    "options": {
+      "A": "Tinh thần trách nhiệm.",
+      "B": "Cần tẩy sạch bệnh quan liêu mệnh lệnh.",
+      "C": "Bài nói trong buổi bế mạc Hội nghị cán bộ của Đảng lần thứ sáu.",
+      "D": "Thực hành tiết kiệm, chống tham ô lãng phí, chống bệnh quan liêu."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 37,
+    "question": "“Người cán bộ cách mạng phải có đạo đức cách mạng… Mọi việc thành hay là bại, chủ chốt là do cán bộ cách mạng có thấm nhuần đạo đức, hay là không”. Luận điểm trên của Hồ Chí Minh được trích trong tác phẩm nào?",
+    "options": {
+      "A": "Sửa đổi lối làm việc.",
+      "B": "Thường thức chính trị.",
+      "C": "Đạo đức cách mạng.",
+      "D": "Người cán bộ cách mạng."
+    },
+    "correctAnswer": "D"
+  }
+]
