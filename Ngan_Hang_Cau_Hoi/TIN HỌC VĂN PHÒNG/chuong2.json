@@ -1,0 +1,531 @@
+[
+  {
+    "id": 1,
+    "question": "Trong MS Word, Để đánh số trang cho văn bản thực hiện như thế nào?",
+    "options": {
+      "A": "Vào Home/ Chọn Page Number",
+      "B": "Vào Page Layout/ Chọn Page Number",
+      "C": "Vào References/ Chọn Page Number",
+      "D": "Vào Insert/ Chọn Page Number"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 2,
+    "question": "Để chèn một bảng (Table) vào văn bản ta làm thế nào?",
+    "options": {
+      "A": "Vào Tab Insert/ Insert Table/ Gõ số hàng số cột",
+      "B": "Vào Tab View/ Table/ Insert Table/ Gõ số hàng số cột",
+      "C": "Vào Tab Insert/ Table/ Insert Table/ Gõ số hàng số cột",
+      "D": "Vào Tab Home/ Table/ Insert Table/ Gõ số hàng số cột"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Trong soạn thảo MS Word, công dụng của tổ hợp phím Ctrl + O có chức năng gì?",
+    "options": {
+      "A": "Mở một file mới",
+      "B": "Lưu file",
+      "C": "Mở một file đã lưu trên máy",
+      "D": "Đóng file đang mở"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 4,
+    "question": "Để chèn được dấu ≥ vào văn bản, ta thực hiện?",
+    "options": {
+      "A": "Dấu ≥ được tích hợp sẵn trên bàn phím, chỉ cần gõ",
+      "B": "Vào thanh Quick Access Toolbar/ Spelling and Grammar",
+      "C": "Không có đáp án đúng",
+      "D": "Chọn Insert/ Symbol"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 5,
+    "question": "Trong MS Wordd, hãy cho biết chức năng của tổ hợp phím Ctrl + E?",
+    "options": {
+      "A": "Căn thẳng lề trên văn bản",
+      "B": "Căn thẳng ở giữa văn bản",
+      "C": "Căn thẳng lề phải văn bản",
+      "D": "Căn thẳng lề trái văn bản"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 6,
+    "question": "Thanh Zoom hiển thị 100% có nghĩa là:",
+    "options": {
+      "A": "Văn bản đang được hiển thị ở chế độ Full Screen Reading",
+      "B": "Văn bản được hiển thị như khi được in ra giấy",
+      "C": "Văn bản đang được hiển thị ở chế độ Website.",
+      "D": "Văn bản được phóng to gấp đôi so với ban đầu"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Tên văn bản đang làm việc được hiển thị trên thanh công cụ nào?",
+    "options": {
+      "A": "Thanh trạng thái",
+      "B": "Thanh truy cập nhanh",
+      "C": "Thanh menu bar",
+      "D": "Thanh tiêu đề"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 8,
+    "question": "Trong MS Word,để chèn được ký hiệu ® ta thực hiện các bước?",
+    "options": {
+      "A": "Insert/ Picture/ More Symbols/ Webdings",
+      "B": "Insert/ Table/ More Symbols/ Wingdings",
+      "C": "Insert/ Symbol/ tìm ký hiệu ®",
+      "D": "Insert/ Word Art/ More Symbols/ Symbol/ Special Character"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Trong MS Word, Chức năng Lower Case có tác dụng?",
+    "options": {
+      "A": "Viết thường ký tự đầu tiên",
+      "B": "Viết thường ký tự đầu tiên và viết hoa các ký tự còn lại",
+      "C": "Viết thường toàn bộ đoạn văn được chọn",
+      "D": "Viết hoa ký tự đầu tiên và viết thường các ký tự còn lại"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "question": "Trong MS Word, Để đổ màu cho một ô trong bảng ta thực hiện?",
+    "options": {
+      "A": "Chọn ô cần đổ màu/Vào Table Tools/ Layout/ Chọn biểu tượng Shading",
+      "B": "Chọn ô cần đổ màu/Vào Home/ Design/ Chọn biểu tượng Shading",
+      "C": "Chọn ô cần đổ màu/Vào Table Tools/ Design/ Chọn biểu tượng Shading",
+      "D": "Chọn ô cần đổ màu/Vào Home/ Layout/ Chọn biểu tượng Shading"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 11,
+    "question": "Trong MS Word, Để loại bỏ các hiệu ứng điều chỉnh tự động (AutoCorrect) có sẵn trong phần mềm soạn thảo văn bản tiếng Việt ta thức hiện như sau?",
+    "options": {
+      "A": "Vào File/ Option/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete/OK",
+      "B": "Vào Home /Proofing/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete/OK",
+      "C": "Vào File/ Option/ Proofing/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete/OK",
+      "D": "Vào File/ Proofing/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 12,
+    "question": "Tổ hợp phím Ctrl+K có tác dụng gì?",
+    "options": {
+      "A": "Mở hộp thoại tìm kiếm",
+      "B": "Mở hộp thoại Font",
+      "C": "Mở hộp thoại tạo các liên kết (Hyperlink)",
+      "D": "Mở hộp thoại Paragraph"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 13,
+    "question": "Để thay đổi độ rộng của một ô trong bảng thực hiện như thế nào?",
+    "options": {
+      "A": "Chọn ô cần thay đổi độ rộng/Vào Table Tools/ Design/ Trong nhóm Cell Size chọn Width",
+      "B": "Chọn ô cần thay đổi độ rộng/ Table Tools/ Layout/ Trong nhóm Cell Size chọn Width",
+      "C": "Chọn ô cần thay đổi độ rộng/Vào View/ Layout/ Trong nhóm Cell Size chọn Width",
+      "D": "Chọn ô cần thay đổi độ rộng/Vào Home/ Layout/ Trong nhóm Cell Size chọn Width"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Trong MS Word, thao tác nào sau đây giúp định dạng văn bản thành hai cột như hình dưới?",
+    "options": {
+      "A": "(Page) Layout > Two Columns",
+      "B": "(Page) Layout > Page setup > Columns > Two",
+      "C": "Design > Columns > Two",
+      "D": "Insert > Columns > Two"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 15,
+    "question": "Trong soạn thảo Microsoft word, công dụng của tổ hợp phím Ctrl+H là?",
+    "options": {
+      "A": "Mở hộp thoại Font",
+      "B": "Mở hộp thoại Paragraph",
+      "C": "Mở hộp thoại tìm kiếm và thay thế văn bản",
+      "D": "Mở hộp thoại Tab"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 16,
+    "question": "Để thay đổi hướng chữ trong một ô trong bảng ta làm thế nào?",
+    "options": {
+      "A": "Chọn ô cần thay đổi hướng chữ/Vào Tab Table Tools/ Design/ Chọn Text Direction",
+      "B": "Chọn ô cần thay đổi hướng chữ/Vào Tab Insert/ Layout/ Text Direction",
+      "C": "Chọn ô cần thay đổi hướng chữ/Vào Tab Table Tools/ Layout/ Chọn Text Direction",
+      "D": "Chọn ô cần thay đổi hướng chữ/Vào Tab Insert/ Design/ Chọn Text Direction"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 17,
+    "question": "Để tạo bảng dữ liệu như trên hình ta cần bảng kích thước như thế nào?",
+    "options": {
+      "A": "Tất cả đều sai",
+      "B": "5x6",
+      "C": "5x5",
+      "D": "6x5"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 18,
+    "question": "Để di chuyển đến một trang bất kì trong văn bản ta làm thế nào?",
+    "options": {
+      "A": "Bấm tổ hợp phím Ctrl+G, trong mục Enter Page Number nhập số trang cần đến.",
+      "B": "Bấm tổ hợp phím Ctrl+F, trong mục Enter Page Number nhập số trang cần đến.",
+      "C": "Tất cả đều đúng",
+      "D": "Bấm tổ hợp phím Ctrl+H, trong mục Enter Page Number nhập số trang cần đến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Trong MS Word, Chế độ nào cho phép hiển thị màn hình với kích thước hiển thị lớn nhất?",
+    "options": {
+      "A": "Draft",
+      "B": "Outline",
+      "C": "Web Layout",
+      "D": "Full Screen Reading"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 20,
+    "question": "Để sắp xếp các cửa sổ văn bản trên màn hình Word theo thứ tự nào đó ta thực hiện như thế nào?",
+    "options": {
+      "A": "Vào Insert/ Trong nhóm Window chọn kiểu sắp xếp thích hợp",
+      "B": "Vào Home/ Trong nhóm Window chọn kiểu sắp xếp thích hợp",
+      "C": "Vào Review/ Trong nhóm Window chọn kiểu sắp xếp thích hợp",
+      "D": "Vào View/ Trong nhóm Window chọn kiểu sắp xếp thích hợp"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Trong chế độ tạo bảng (Table), hãy nêu cách để chia 1 ô thành nhiều ô?",
+    "options": {
+      "A": "Table Tool/Layout/ Split Cells/nhập số cột số dòng cần chia.",
+      "B": "Table Tool/Layout/ Merge Cells",
+      "C": "Table Tool/ Split Cells",
+      "D": "Table Tools/ Merge Cells"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Trong Microsoft Word để tăng khoảng cách giữa các ký tự, ta thực hiện?",
+    "options": {
+      "A": "Chọn Tab Home/Chọn nhóm Font/Advance/Trong mục Spacing chọn Expanded",
+      "B": "Chọn Tab Insert/Advance/Trong mục By chọn Expanded hoặc Condensed",
+      "C": "Chọn Tab Home/Chọn nhóm Paragrap/Trong mục Number form chọn Expanded hoặc Condensed",
+      "D": "Chọn Tab Home/Advance/Trong mục Spacing chọn Expanded hoặc Condensed"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Bảng có kích thước 5x6 có nghĩa là?",
+    "options": {
+      "A": "Bảng gồm 30 cột",
+      "B": "Bảng gồm 5 dòng 6 cột",
+      "C": "Bảng gồm 30 dòng",
+      "D": "Bảng gồm 5 cột 6 dòng"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 24,
+    "question": "Khi soạn thảo văn bản trong MS Word, muốn di chuyển từ 1 ô này sang ô kế tiếp về bên phải của một bảng (Table) sử dụng phím nào?",
+    "options": {
+      "A": "Tab",
+      "B": "CapsLock",
+      "C": "Ctrl",
+      "D": "ESC"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Trong soạn thảo Word, muốn chèn các kí tự đặc biệt vào văn bản thực hiện như thế nào?",
+    "options": {
+      "A": "Chọn menu Insert/ Symbol",
+      "B": "Chọn menu View/ Symbol",
+      "C": "Chọn menu Format/ Symbol",
+      "D": "Chọn menu Tools/ Symbol"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Trong hộp thoại Find and Replace/Find, phần Find what dùng để?",
+    "options": {
+      "A": "Tùy chọn nâng cao tìm kiếm",
+      "B": "Đảm bảo tìm kiếm chính xác",
+      "C": "Điền từ cần thay thế",
+      "D": "Điền từ cần tìm kiếm"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Trong MS Word, Muốn hiển thị đường biên văn bản ta thực hiện?",
+    "options": {
+      "A": "Hierarchy",
+      "B": "Cycle",
+      "C": "Process",
+      "D": "Relationship"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Trong MS Word, tùy chọn Collated giúp thiết lập chế độ nào khi đặt lệnh in (print) văn bản?",
+    "options": {
+      "A": "Chọn Tab Home/Chọn nhóm Paragrap/Trong mục Number form chọn Expanded hoặc Condensed",
+      "B": "Chọn Tab Home/Advance/Trong mục Spacing chọn Expanded hoặc Condensed",
+      "C": "Chọn Tab Home/Chọn nhóm Font/Advance/Trong mục Spacing chọn Expanded",
+      "D": "Chọn Tab Insert/Advance/Trong mục By chọn Expanded hoặc Condensed"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 29,
+    "question": "Trong Micrsoft Word để bật/tắt thanh thước kẻ trên cửa sổ soạn thảo, ta thực hiện?",
+    "options": {
+      "A": "Chọn View/ Outline",
+      "B": "Chọn File/ Word Option/ Ruler",
+      "C": "Chọn Insert / đánh dấu vào mục Ruler",
+      "D": "Chọn View/ Show / đánh dấu/bỏ đánh dấu vào mục Ruler"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 30,
+    "question": "Khi đang soạn thảo văn bản trên Ms-word muốn xác định tổng số trang của văn bản hiện hành ta quan sát ở?",
+    "options": {
+      "A": "Thanh trạng thái",
+      "B": "Thanh tiêu đề",
+      "C": "Thanh thước kẻ",
+      "D": "Thanh menu"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Trong MS Word, tùy chọn Only Print Odd Pages trong mục thiết lập tùy chọn (setting) khi đặt lệnh in (print) có ý nghĩa gì?",
+    "options": {
+      "A": "Chỉ in các trang không được đánh dấu trong văn bản",
+      "B": "Chỉ in các trang lẻ trong văn bản",
+      "C": "Chỉ in các trang được đánh dấu trong văn bản",
+      "D": "Chỉ in các trang chẵn trong văn bản"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Để đặt mật khẩu cho văn bản ta làm thế nào?",
+    "options": {
+      "A": "Vào View/ Info/Chọn Protect Document/ Encrypt with Password",
+      "B": "Vào File/ Info/Chọn Protect Document/ Encrypt with Password",
+      "C": "Vào Insert/ Info/Chọn Protect Document/ Encrypt with Password",
+      "D": "Vào Home/ Info/Chọn Protect Document/ Encrypt with Password"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "question": "Trong MS Word, để loại bỏ các đường gạch chân màu đỏ hoặc màu xanh xuất hiện trong văn bản tiếng Việt ta làm như sau?",
+    "options": {
+      "A": "Vào File/ Proofing/Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn",
+      "B": "Vào Home/ Option/Proofing/ Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn",
+      "C": "Vào File/ Option/Proofing/ Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn",
+      "D": "Vào File/ Option/ Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 34,
+    "question": "Trong văn bản dưới đây, chữ cái lớn đầu đoạn văn được tạo với chế độ DropCap nào?",
+    "options": {
+      "A": "In Margin",
+      "B": "Dropped",
+      "C": "DropCap",
+      "D": "Three lines"
+    },
+    "correctAnswer": "C",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/34_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/3b114b5e-6050-4056-b10d-b39da63831f4-v2"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Trong MS Word, thao tác nào sau đây giúp chèn sơ đồ như hình dưới vào văn bản?",
+    "options": {
+      "A": "Insert > Cycle > chọn sơ đồ",
+      "B": "Insert > SmartArt > Process > chọn sơ đồ",
+      "C": "Insert > SmartArt > Cycle > chọn sơ đồ",
+      "D": "Insert > Process > chọn sơ đồ"
+    },
+    "correctAnswer": "C",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/35_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/6dfe0f38-eac6-467b-b782-0c63a62511d4-v2"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Để tạo được đường kẻ giữa hai cột trong đoạn văn bản trên trong khi chia cột ta phải thiết lập cho tham số nào?",
+    "options": {
+      "A": "Tích chọn Spacing trong thẻ Columns",
+      "B": "Thay đổi tham số Spacing trong thẻ Columns",
+      "C": "Tất cả đều sai",
+      "D": "Tích chọn Line between trong thẻ Columns"
+    },
+    "correctAnswer": "D",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/36_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/098ae0c5-80b7-417b-b74d-efcd3235fecf-v2"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Trong văn bản dưới đây, hình ảnh con ốc sên được chèn vào văn bản với chế độ nào?",
+    "options": {
+      "A": "Through",
+      "B": "Square",
+      "C": "Center",
+      "D": "Rectangle"
+    },
+    "correctAnswer": "B",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/37_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/594e9db7-48b6-4f0b-ab11-70091a8b88da-v2"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Quan sát bảng mẫu trên hãy cho biết cách thay đổi hướng của dữ liệu hiện thị tại cột thứ hai trong bảng như thế nào?",
+    "options": {
+      "A": "Chọn menu Layout Table\\Cell\\Margins",
+      "B": "Chọn menu Layout Table\\Sort",
+      "C": "Chọn menu Layout Table\\Text Direction",
+      "D": "Tất cả đều đúng"
+    },
+    "correctAnswer": "C",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/38_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/6bebc470-5b2f-43f6-be35-5fcfdf32b65b-v2"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Trong MS Word, thao tác nào cho phép căn chỉnh chữ Word như hình dưới đây?",
+    "options": {
+      "A": "Home \\ Paragraph \\ Alignment \\ Vertical",
+      "B": "Layout \\ Alignment \\ Text Direction",
+      "C": "Layout \\ Alignment \\ Vertical",
+      "D": "Table Design \\ Alignment \\ Text Direction"
+    },
+    "correctAnswer": "B",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/39_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/69cab178-5834-4c6a-baff-0005d90d14c4-v2"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Trong MS Word, loại sơ đồ nào được sử dụng trong sơ đồ dưới đây?",
+    "options": {
+      "A": "Hierarchy",
+      "B": "Cycle",
+      "C": "Process",
+      "D": "Relationship"
+    },
+    "correctAnswer": "B",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/40_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/7161eb06-2664-4c0e-8f79-3c5b7a34666d-v2"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Trong đoạn văn bản trên hiệu ứng .... được tạo ra bằng định dạng gì?",
+    "options": {
+      "A": "Tba",
+      "B": "Symbol",
+      "C": "Tab",
+      "D": "Không có đáp án đúng"
+    },
+    "correctAnswer": "C",
+    "images": [
+      {
+        "target": "question",
+        "path": "images/65feb897765026fbd1640de1/41_question_1.webp",
+        "url": "https://media.quizizz.com/_mdserver/main/media/resource/gs/quizizz-media/quizzes/b806b858-d594-426c-8364-742fadb3a2d6-v2"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Học lại?",
+    "options": {
+      "A": "Yeppp",
+      "B": "Yess",
+      "C": "Cóa",
+      "D": "Kó"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách",
+    "options": {
+      "A": "Trà sữa nè",
+      "B": "Ngô nướng (trừ cổng trường :)) )",
+      "C": "Lời kẹm ưn so ciuu",
+      "D": "Chia sẻ tài liệu với chúng tớ"
+    },
+    "correctAnswer": "A"
+  }
+]

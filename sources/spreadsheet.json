@@ -1,0 +1,667 @@
+{
+  "created_time": "2025-04-08T13:07:00.993Z",
+  "modified_time": "2026-06-24T08:56:16.277Z",
+  "spreadsheetId": "1hXYaeEOI6aOQprly2yYuPz-OfCtO0y9N9uOUSlfM3JA",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1hXYaeEOI6aOQprly2yYuPz-OfCtO0y9N9uOUSlfM3JA/edit",
+  "properties": {
+    "title": "QUIZZ",
+    "locale": "en_US",
+    "timeZone": "Asia/Bangkok"
+  },
+  "sheets": [
+    {
+      "properties": {
+        "sheetId": 0,
+        "title": "Sheet1",
+        "index": 0,
+        "sheetType": "GRID",
+        "gridProperties": {
+          "rowCount": 1000,
+          "columnCount": 26
+        }
+      },
+      "data": [
+        {
+          "rowData": [
+            {},
+            {
+              "values": [
+                {
+                  "formattedValue": "MÔN",
+                  "userEnteredValue": {
+                    "stringValue": "MÔN"
+                  }
+                },
+                {
+                  "formattedValue": "LINK GỐC",
+                  "userEnteredValue": {
+                    "stringValue": "LINK GỐC"
+                  }
+                },
+                {
+                  "formattedValue": "© Copyright by HW ☞ Do not Reup",
+                  "userEnteredValue": {
+                    "stringValue": "© Copyright by HW ☞ Do not Reup"
+                  },
+                  "textFormatRuns": [
+                    {},
+                    {
+                      "startIndex": 15,
+                      "format": {
+                        "foregroundColor": {
+                          "red": 0.06666667,
+                          "green": 0.33333334,
+                          "blue": 0.8
+                        },
+                        "underline": true,
+                        "foregroundColorStyle": {
+                          "rgbColor": {
+                            "red": 0.06666667,
+                            "green": 0.33333334,
+                            "blue": 0.8
+                          }
+                        },
+                        "link": {
+                          "uri": "https://www.facebook.com/hw7002"
+                        }
+                      }
+                    },
+                    {
+                      "startIndex": 17
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "PHÁP LUẬT ĐẠI CƯƠNG",
+                  "userEnteredValue": {
+                    "stringValue": "PHÁP LUẬT ĐẠI CƯƠNG"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/660ed5a414bb9b74a62c5ccf?source=quiz_share"
+                },
+                {
+                  "formattedValue": "NẾU LỖI, TRUY CẬP LINK",
+                  "userEnteredValue": {
+                    "stringValue": "NẾU LỖI, TRUY CẬP LINK"
+                  }
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/660ed5cdb05003cd3ec77438?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/660ed5e586d1ab4afd7547dd?source=quiz_share"
+                },
+                {
+                  "formattedValue": "hw07.netlify.app/blog/quizz",
+                  "userEnteredValue": {
+                    "stringValue": "hw07.netlify.app/blog/quizz"
+                  },
+                  "hyperlink": "http://hw07.netlify.app/blog/quizz"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/660ed5fbd1c0bc2a4e628eae?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 5",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 5"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/660ed6591ec729613c63145d?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 6",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 6"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/660ed67865d4752bce900294?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "QUẢN TRỊ HỌC",
+                  "userEnteredValue": {
+                    "stringValue": "QUẢN TRỊ HỌC"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1+2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1+2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb9b5d191c66d6f58a52a?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb9cae916f786524b39ac?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb9dc4b46c43f38833d8b?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 5",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 5"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb9f073f5082b739ccd89?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 6",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 6"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feba034b46c46044833d93?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 7",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 7"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feba0fb65b0052bf5d0980?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "TIN HỌC VĂN PHÒNG",
+                  "userEnteredValue": {
+                    "stringValue": "TIN HỌC VĂN PHÒNG"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb8826135f85c8b5711e2?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb897765026fbd1640de1?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb8b064d81bf6be287314?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb8c0d191c6fcfe58a4e6?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 5",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 5"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb91b673f151a425d2cfc?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "TEST",
+                  "userEnteredValue": {
+                    "stringValue": "TEST"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb92e50403f136949331b?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "TEST 1",
+                  "userEnteredValue": {
+                    "stringValue": "TEST 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/65feb943f977426e7aa7ce0b?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "KỸ NĂNG KHỞI NGHIỆP & LÃNH ĐẠO",
+                  "userEnteredValue": {
+                    "stringValue": "KỸ NĂNG KHỞI NGHIỆP & LÃNH ĐẠO"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/6676c4f372aa59c5afe90ceb?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/6676c549002ce33da5b1c2cd?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/668aa7c44aeece60fd075970?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66913dd49939339849ef27ac?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "KINH TẾ CHÍNH TRỊ MÁC - LÊNIN",
+                  "userEnteredValue": {
+                    "stringValue": "KINH TẾ CHÍNH TRỊ MÁC - LÊNIN"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1+2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1+2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/668e92270720f8177bf87119?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3+4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3+4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/668eb08cfb388721c00ce862?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 5+6",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 5+6"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66b4767396f2231be7e830a1?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "TRIẾT HỌC MÁC - LÊNIN",
+                  "userEnteredValue": {
+                    "stringValue": "TRIẾT HỌC MÁC - LÊNIN"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/665967b0dc31b78470eca884?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66596857ca3511ddd7d8a971?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66596ae701a911fb9b7b9af7?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3.1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3.1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66596b17ce13bb0a87252898?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "CHỦ NGHĨA XÃ HỘI KHOA HỌC",
+                  "userEnteredValue": {
+                    "stringValue": "CHỦ NGHĨA XÃ HỘI KHOA HỌC"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66ecca526b258c2471f09166?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66ecca928651a1d9b0c2dc2e?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66eccad1a18300208a8c5c19?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66efde1e6179353aa98b2f98?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 5",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 5"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/6728bf2cfd68a7aaa9600a60?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 6",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 6"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/6718277a0d09294fab1ea5a2?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 7",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 7"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/6728e1b8b9b93018d29c325a?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM",
+                  "userEnteredValue": {
+                    "stringValue": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM"
+                  }
+                },
+                {
+                  "formattedValue": "INTRO",
+                  "userEnteredValue": {
+                    "stringValue": "INTRO"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66fec1361e297246920cb1dd?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 1",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66fec19c09491d374049e9dd?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/67ab61704cee3db373c87208?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/653207d8ec830aa03c4de6db?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {
+                  "formattedValue": "TƯ TƯỞNG HỒ CHÍ MINH",
+                  "userEnteredValue": {
+                    "stringValue": "TƯ TƯỞNG HỒ CHÍ MINH"
+                  }
+                },
+                {
+                  "formattedValue": "CHƯƠNG 1+2",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 1+2"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66f3b362620307384ddfcdcd?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 3+4",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 3+4"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66f3b37613c731f1e034ae5d?source=quiz_share"
+                }
+              ]
+            },
+            {
+              "values": [
+                {},
+                {
+                  "formattedValue": "CHƯƠNG 5+6",
+                  "userEnteredValue": {
+                    "stringValue": "CHƯƠNG 5+6"
+                  },
+                  "hyperlink": "https://quizizz.com/admin/quiz/66f3b38185563397d874a392?source=quiz_share"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

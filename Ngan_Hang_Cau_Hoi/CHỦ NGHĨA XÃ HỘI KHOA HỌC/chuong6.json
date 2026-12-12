@@ -1,0 +1,398 @@
+[
+  {
+    "id": 1,
+    "question": "Đâu KHÔNG phải là nội dung trong cương lĩnh dân tộc của chủ nghĩa Mác – Lênin?",
+    "options": {
+      "A": "Các dân tộc thuộc địa liên hiệp lại với nhau.",
+      "B": "Các dân tộc hoàn toàn bình đẳng.",
+      "C": "Các dân tộc được quyền tự quyết.",
+      "D": "Liên hiệp công nhân các dân tộc lại."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Tôn giáo ra đời dựa trên những nguồn gốc nào?",
+    "options": {
+      "A": "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức và nguồn gốc tâm lý.",
+      "B": "Nguồn gốc nhận thức và nguồn gốc tâm lý.",
+      "C": "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức.",
+      "D": "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc tâm lý."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Dân tộc là gì?",
+    "options": {
+      "A": "Là một hình thức cộng đồng người ra đời trên cơ sở quan hệ lãnh thổ, kinh tế, chính trị, văn hóa, ngôn ngữ…",
+      "B": "Là một hình thức cộng đồng người ra đời trên cơ sở hôn nhân.",
+      "C": "Là một hình thức cộng đồng người ra đời trên cơ sở huyết thống.",
+      "D": "Là một hình thức cộng đồng người ra đời trên cơ sở hòa bình giữa người và người."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Nước ta có bao nhiêu dân tộc cùng nhau chung sống?",
+    "options": {
+      "A": "54",
+      "B": "56",
+      "C": "52",
+      "D": "50"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Khái niệm dân tộc thường được hiểu theo mấy nghĩa?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "1"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của yếu tố nào?",
+    "options": {
+      "A": "tín ngưỡng truyền thống.",
+      "B": "các chức sắc tôn giáo.",
+      "C": "các tổ chức giáo hội.",
+      "D": "các tôn giáo bên ngoài."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Theo quan điểm chủ nghĩa Mác – Lênin, quyền bình đẳng dân tộc được thể hiện như thế nào?",
+    "options": {
+      "A": "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau trên tất cả các lĩnh vực của đời sống xã hội, không dân tộc nào được giữ đặc quyền, đặc lợi về kinh tế, chính trị, văn hóa.",
+      "B": "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau về chính trị.",
+      "C": "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau về kinh tế.",
+      "D": "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau về kinh tế và chính trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Một trong những đặc trưng nổi bật trong quan hệ giữa các dân tộc ở nước ta là?",
+    "options": {
+      "A": "Các dân tộc thiểu số ở Việt Nam cư trú phân bố chủ yếu ở địa bàn có vị trí chiến lược quan trọng.",
+      "B": "Các dân tộc ở Việt Nam có sự phát triển đồng đều nhau.",
+      "C": "Các dân tộc ở Việt Nam không có sự chênh lệch về số dân giữa các tộc người.",
+      "D": "Các dân tộc thiểu số ở Việt Nam cư trú chủ yếu ở vùng đồng bằng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Đặc điểm của tôn giáo ở Việt Nam được thể hiện như thế nào?",
+    "options": {
+      "A": "Việt Nam là quốc gia có nhiều tôn giáo, tín đồ, phần lớn là nhân dân lao động, có lòng yêu nước.",
+      "B": "Các tôn giáo ở Việt Nam độc lập, không có quan hệ với các tổ chức tôn giáo nước ngoài.",
+      "C": "Các tôn giáo ở Việt Nam chủ yếu có nguồn gốc từ Việt Nam.",
+      "D": "Các tôn giáo ở Việt Nam thường xuyên có mâu thuẫn, xung đột tôn giáo."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Tính lịch sử của tôn giáo được biểu hiện như thế nào?",
+    "options": {
+      "A": "Tôn giáo luôn có vận động và phát triển cùng với sự vận động và phát triển của xã hội.",
+      "B": "Tôn giáo sẽ mất đi hoàn toàn trong xã hội xã hội chủ nghĩa.",
+      "C": "Tôn giáo không có vận động và phát triển cùng với sự vận động và phát triển của xã hội.",
+      "D": "Tôn giáo chỉ tồn tại trong xã hội có giai cấp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo ở Việt Nam được Đảng ta xác định như thế nào?",
+    "options": {
+      "A": "Là vấn đề chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam.",
+      "B": "Là vấn đề chiến lược lâu dài của cách mạng Việt Nam.",
+      "C": "Là vấn đề cấp bách của cách mạng Việt Nam.",
+      "D": "Là vấn đề cơ bản và cấp bách của cách mạng Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Thị tộc là hình thức cộng đồng người xuất hiện trong thời đại nào?",
+    "options": {
+      "A": "Công xã nguyên thủy.",
+      "B": "Phong kiến.",
+      "C": "Chiếm hữu nô lệ.",
+      "D": "Tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Luận điểm: “Chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới khỏi ách nô lệ.” là của ai?",
+    "options": {
+      "A": "Hồ Chí Minh.",
+      "B": "V.I. Lênin.",
+      "C": "Ph. Ăngghen.",
+      "D": "C.Mác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Luận điểm: “Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo – vào đầu óc của con người…” là của ai?",
+    "options": {
+      "A": "Ph. Ăngghen.",
+      "B": "V.I. Lênin.",
+      "C": "Hồ Chí Minh.",
+      "D": "C.Mác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Tác phẩm nào của V.I.Lênin đã giúp Hồ Chí Minh tìm thấy con đường giải phóng cho dân tộc Việt Nam?",
+    "options": {
+      "A": "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa.",
+      "B": "Về quyền tự quyết dân tộc.",
+      "C": "Vè chính sách kinh tế mới.",
+      "D": "Nhà nước và cách mạng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Xét về bản chất, tôn giáo là gì?",
+    "options": {
+      "A": "Tôn giáo là một hiện tượng xã hội – văn hóa do con người sáng tạo ra.",
+      "B": "Tôn giáo phản ánh trung thực thế giới khách quan.",
+      "C": "Tôn giáo là hiện tượng tự nhiên có trước con người.",
+      "D": "Tôn giáo mang thế giới quan duy vật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Hai xu hướng khách quan của sự phát triển dân tộc là gì?",
+    "options": {
+      "A": "Các cộng đồng dân cư muốn tách ra để thành lập cộng đồng quốc gia dân tộc độc lập; Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.",
+      "B": "Các dân tộc vừa hợp tác vừa đấu tranh với nhau.",
+      "C": "Các dân tộc hòa nhập với nhau và hoàn toàn bình đẳng với nhau.",
+      "D": "Các dân tộc mâu thuẫn với nhau và thống nhất với nhau."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Theo quan điểm chủ nghĩa Mác – Lênin, giải quyết vấn đề tôn giáo phải dựa trên quan điểm nào sau đây?",
+    "options": {
+      "A": "Quan điểm lịch sử – cụ thể.",
+      "B": "Quan điểm khách quan.",
+      "C": "Quan điểm toàn diện.",
+      "D": "Quan điểm thực tiễn."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Hai xu hướng khách quan của sự phát triển dân tộc là gì?",
+    "options": {
+      "A": "Các cộng đồng dân cư muốn tách ra để thành lập cộng đồng quốc gia dân tộc độc lập; Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.",
+      "B": "Các dân tộc vừa hợp tác vừa đấu tranh với nhau.",
+      "C": "Các dân tộc hòa nhập với nhau và hoàn toàn bình đẳng với nhau.",
+      "D": "Các dân tộc mâu thuẫn với nhau và thống nhất với nhau."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Nguồn gốc tự nhiên, kinh tế - xã hội của tôn giáo là gì?",
+    "options": {
+      "A": "Từ sự bất lực của con người trước các lực lượng tự nhiên và xã hội.",
+      "B": "Từ sự phân chia giai cấp trong xã hội.",
+      "C": "Từ nhu cầu của các lực lượng chính trị.",
+      "D": "Từ sự xuất hiện của các cộng đồng dân tộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Luận điểm: “Dân tộc cách mệnh chưa phân giai cấp nghĩa là sĩ, nông, công thương đều nhất trí chống lại cường quyền” được Hồ Chí Minh khẳng định trong tác phẩm nào?",
+    "options": {
+      "A": "Đường Kách mệnh.",
+      "B": "Bản án chế độ thực dân Pháp.",
+      "C": "Đông Dương.",
+      "D": "Tuyên ngôn độc lập."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Dân tộc thiểu số nào ở Việt Nam có số lượng ít nhất?",
+    "options": {
+      "A": "Ơ Đu.",
+      "B": "Si La.",
+      "C": "B Râu.",
+      "D": "Cống."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Theo nghĩa rộng, dân tộc bao gồm mấy đặc trưng?",
+    "options": {
+      "A": "5.",
+      "B": "1.",
+      "C": "3.",
+      "D": "7."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Nội dung nào dưới đây không phải là đặc trưng của dân tộc theo nghĩa mở rộng?",
+    "options": {
+      "A": "Mỗi vùng miền sử dụng một ngôn ngữ riêng.",
+      "B": "Có chung một vùng lãnh thổ ổn định.",
+      "C": "Có chung nền văn hóa và tâm lý.",
+      "D": "Có chung phương thức sinh hoạt kinh tế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Nguyên tắc đầu tiên trong cương lĩnh dân tộc của chủ nghĩa Mác - Lênin là gì?",
+    "options": {
+      "A": "Các dân tộc hoàn toàn bình đẳng.",
+      "B": "Các dân tộc có quyền tự quyết.",
+      "C": "Các dân tộc có quyền tự do.",
+      "D": "Liên hệ công nhân tất cả các dân tộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Đảng Cộng sản Việt Nam xác định rõ: Đoàn kết các dân tộc có vị trí chiến lược trong sự nghiệp cách mạng của nước ta là tại Đại hội nào dưới đây?",
+    "options": {
+      "A": "Đại hội XII.",
+      "B": "Đại hội IX.",
+      "C": "Đại hội X.",
+      "D": "Đại hội XI."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Công tác tôn giáo ở Việt Nam là trách nhiệm của tổ chức nào?",
+    "options": {
+      "A": "Của cả hệ thống chính trị.",
+      "B": "Của Đảng Cộng sản Việt Nam.",
+      "C": "Của các tổ chức giáo hội.",
+      "D": "Của Nhà nước xã hội chủ nghĩa Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Đâu KHÔNG phải là nguồn gốc dẫn tới sự ra đời của tôn giáo?",
+    "options": {
+      "A": "Giáo dục.",
+      "B": "Nhận thức.",
+      "C": "Tự nhiên, kinh tế - xã hội.",
+      "D": "Tâm lý."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Nội dung nào dưới đây KHÔNG là đặc điểm cơ bản của tình hình tôn giáo ở Việt Nam?",
+    "options": {
+      "A": "Đa dạng, đan xen, có xung đột, đấu tranh tôn giáo.",
+      "B": "Tín đồ các tôn giáo Việt Nam phần lớn là nhân dân lao động, có lòng yêu nước, tinh thần dân tộc.",
+      "C": "Đa tôn giáo.",
+      "D": "Có quan hệ với các tổ chức, cá nhân tôn giáo ở nước ngoài."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Chọn phương án đúng.",
+    "options": {
+      "A": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của tín ngưỡng truyền thống.",
+      "B": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của các tôn giáo bên ngoài.",
+      "C": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của các tổ chức giáo hội.",
+      "D": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của các chức sắc tôn giáo."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo ở Việt Nam được Đảng ta xác định:",
+    "options": {
+      "A": "Là vấn đề chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam.",
+      "B": "Là vấn đề chiến lược lâu dài của cách mạng Việt Nam.",
+      "C": "Là vấn đề cơ bản và cấp bách của cách mạng Việt Nam",
+      "D": "Là vấn đề cấp bách của cách mạng Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Luận điểm nào đúng?",
+    "options": {
+      "A": "Việt Nam là một quốc gia đa dân tộc, đa tôn giáo; quan hệ dân tộc và tôn giáo được thiết lập và củng cố trên cơ sở cộng đồng quốc gia - dân tộc thống nhất.",
+      "B": "Quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ bởi các tôn giáo bên ngoài.",
+      "C": "Các tôn giáo ở Việt Nam đều không có quan hệ với các tổ chức, cá nhân tôn giáo ở nước ngoài.",
+      "D": "Các hiện tượng tôn giáo mới có xu hướng phát triển chậm, không tác động đến đời sống cộng đồng và khối đại đoàn kết dân tộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo, củng cố khối đại đoàn kết toàn dân tộc và đoàn kết tôn giáo là vấn đề như thế nào?",
+    "options": {
+      "A": "chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam.",
+      "B": "thực tiễn, phức tạp, lâu dài và cần thiết của cách mạng Việt Nam.",
+      "C": "chiến lược, phức tạp, lâu dài và khẩn cấp của cách mạng Việt Nam.",
+      "D": "cần thiết, lâu dài, thực tiễn và khẩn cấp của cách mạng Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 34,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách ...",
+    "options": {
+      "A": "Trà sữa nè ☕🥛",
+      "B": "Trà đào nè ☕🍑",
+      "C": "Lời kẹm ưn so ciuuu 🥰",
+      "D": "Share tài liệu với chúng tớ 🥹"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Mục tiêu của cậu là gì 🙄",
+    "options": {
+      "A": "Lấy chồng đại gia 😇",
+      "B": "Phú bà săn hồng hài nhi 🙄",
+      "C": "Bạch nguyệt quang 🌸",
+      "D": "Có người iêu trước mùa đông năm nay 😊"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Ai là người xink đẹp nhất 🙄",
+    "options": {
+      "A": "Crush 🥰",
+      "B": "Mẹ 🌸",
+      "C": "Tớ 😊",
+      "D": "Người iêu 🙄"
+    },
+    "correctAnswer": "A"
+  }
+]

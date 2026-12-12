@@ -1,0 +1,826 @@
+[
+  {
+    "id": 1,
+    "question": "Nguyên nhân cốt lõi của sự ra đời nhà nước là gì?",
+    "options": {
+      "A": "Nhu cầu về sự cần thiết phải có một tổ chức thay thế thị tộc - bộ lạc.",
+      "B": "Kết quả của 03 lần phân công lao động trong lịch sử.",
+      "C": "Sự hình thành chế độ tư hữu, giai cấp và lợi ích giai cấp đối lập nhau.",
+      "D": "Kết quả của nền sản xuất hàng hoá cùng những hoạt động thương nghiệp."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 2,
+    "question": "Quốc hội nước CHXHCN Việt Nam được bầu bởi:",
+    "options": {
+      "A": "Công dân Việt Nam từ đủ 18 tuổi trở lên.",
+      "B": "Công dân Việt Nam từ đủ 21 tuổi trở lên.",
+      "C": "Công dân Việt Nam từ 18 tuổi trở lên.",
+      "D": "Công dân Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Chế độ chính trị được hiểu như thế nào?",
+    "options": {
+      "A": "Là đường lối, chính sách của Đảng đã được nhà nước thể chế hóa thành pháp luật.",
+      "B": "Là tổng thể các phương pháp và biện pháp để thực hiện quyền lực nhà nước.",
+      "C": "Là toàn bộ đường lối, chính sách mà Đảng chính trị cầm quyền đề ra.",
+      "D": "Là tất cả các thiết chế chính trị trong xã hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Nhà nước Nhật Bản thuộc hình thức cấu trúc nào?",
+    "options": {
+      "A": "Nhà nước liên bang.",
+      "B": "Nhà nước đơn nhất.",
+      "C": "Nhà nước liên minh.",
+      "D": "Nhà nước xã hội chủ nghĩa."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Hình thức cấu trúc nhà nước liên bang có đặc điểm nào dưới đây?",
+    "options": {
+      "A": "Có một hệ thống cơ quan nhà nước và hai hệ thống pháp luật.",
+      "B": "Có hai hệ thống cơ quan nhà nước và một hệ thống pháp luật.",
+      "C": "Có một hệ thống cơ quan nhà nước và một hệ thống pháp luật.",
+      "D": "Có hai hệ thống cơ quan nhà nước và hai hệ thống pháp luật."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 6,
+    "question": "Việc phối hợp với lực lượng an ninh các quốc gia trong khu vực giải quyết vấn đề tội phạm xuyên quốc gia, là hoạt động thể hiện điều gì của nhà nước?",
+    "options": {
+      "A": "Chức năng đối ngoại của Nhà nước.",
+      "B": "Chức năng đối nội của Nhà nước.",
+      "C": "Bản chất của Nhà nước.",
+      "D": "Nhiệm vụ của Nhà nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Quyền hành pháp được hiểu là quyền làm gì?",
+    "options": {
+      "A": "Ban hành và triển khai thực hiện pháp luật.",
+      "B": "Soạn thảo và ban hành pháp luật.",
+      "C": "Tổ chức thực hiện pháp luật.",
+      "D": "Bảo vệ pháp luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Tổ chức nào trong số các tổ chức sau có quyền phân chia lãnh thổ thành các đơn vị hành chính?",
+    "options": {
+      "A": "Mặt trận Tổ quốc.",
+      "B": "Nhà nước.",
+      "C": "Công đoàn."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 9,
+    "question": "Cơ quan quyền lực cao nhất của Nhà nước CHXHCN Việt Nam là:",
+    "options": {
+      "A": "Tòa án nhân dân tối cao.",
+      "B": "Chủ tịch nước.",
+      "C": "Chính phủ.",
+      "D": "Quốc hội."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Xác định tiền đề dẫn đến sự xuất hiện của Nhà nước theo quan điểm của chủ nghĩa Mác - Lênin?",
+    "options": {
+      "A": "Xuất hiện chế độ công hữu và có sự phân công lao động giữa các thành viên trong xã hội.",
+      "B": "Xuất hiện chế độ tư hữu và phân chia giai cấp mà mâu thuẫn giai cấp đối kháng không thể điều hòa được.",
+      "C": "Xuất hiện chế độ công hữu và phân chia giai cấp mà mâu thuẫn giai cấp đối kháng không thể điều hòa được.",
+      "D": "Xuất hiện chế độ công hữu và phân chia giai cấp mà mâu thuẫn giai cấp đối kháng không thể điều hòa được."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 11,
+    "question": "Vận dụng kiến thức đã học lựa chọn: Nhà nước nào dưới đây là nhà nước đơn nhất?",
+    "options": {
+      "A": "Singapore.",
+      "B": "Nga.",
+      "C": "Đức.",
+      "D": "Australia."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Bản chất chung của Nhà nước gồm bản chất nào?",
+    "options": {
+      "A": "Tính xã hội và tính dân tộc.",
+      "B": "Tính nhân dân và tính dân tộc.",
+      "C": "Tính giai cấp và tính quốc tế.",
+      "D": "Tính giai cấp và tính xã hội."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "Đâu là khẳng định đúng khi nói về quyền hạn của Quốc hội?",
+    "options": {
+      "A": "Lập hiến, lập quy.",
+      "B": "Lập pháp, lập quy.",
+      "C": "Lập quy, giám sát.",
+      "D": "Lập hiến, lập pháp."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 14,
+    "question": "Khi nghiên cứu về chức năng, nhiệm vụ của các cơ quan trong bộ máy nhà nước Việt Nam, thì khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Chính phủ là cơ quan hành pháp.",
+      "B": "Quốc hội là cơ quan duy nhất có quyền lập pháp.",
+      "C": "Tòa án là cơ quan có quyền xét xử và thi hành án.",
+      "D": "Viện kiểm sát là cơ quan có quyền truy tố người phạm tội."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Quyền lực trong bộ máy nhà nước CHXHCN Việt Nam là thống nhất nhưng có sự:",
+    "options": {
+      "A": "Phân công, phối hợp.",
+      "B": "Phân quyền, đối trọng.",
+      "C": "Phân chia quyền lực.",
+      "D": "Phân công lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Khi nghiên cứu về nguồn gốc Nhà nước, học thuyết cho rằng sự ra đời của nhà nước là kết quả của một hợp đồng được ký kết giữa những con người sống trong trạng thái tự nhiên không có nhà nước là quan điểm của học thuyết nào?",
+    "options": {
+      "A": "Thuyết thần học.",
+      "B": "Thuyết gia trưởng.",
+      "C": "Thuyết khế ước xã hội.",
+      "D": "Học thuyết Mác - Lênin."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 17,
+    "question": "Khi nghiên cứu về nguồn gốc Nhà nước, học thuyết cho rằng sự ra đời của nhà nước là do nhu cầu tâm lý của con người nguyên thủy luôn luôn mong muốn phụ thuộc vào thủ lĩnh, giáo sĩ,… là quan điểm của học thuyết nào?",
+    "options": {
+      "A": "Thuyết tâm lý.",
+      "B": "Thuyết khế ước xã hội.",
+      "C": "Thuyết bạo lực.",
+      "D": "Thuyết thần học."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Trong một quốc gia, xác định tổ chức có quyền thu thuế?",
+    "options": {
+      "A": "Tổ chức kinh tế.",
+      "B": "Tổ chức chính trị.",
+      "C": "Tổ chức xã hội.",
+      "D": "Nhà nước."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 19,
+    "question": "Chức năng của Nhà nước nhằm làm gì?",
+    "options": {
+      "A": "Thực hiện chính sách của Nhà nước.",
+      "B": "Duy trì đường lối của Đảng.",
+      "C": "Thực hiện những nhiệm vụ đặt ra trước Nhà nước.",
+      "D": "Đảm bảo thực hiện những mục đích của Nhà nước."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 20,
+    "question": "Đề cập về mối quan hệ giữa các chức năng của Nhà nước, thì khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Chức năng đối nội là cơ sở cho việc thực hiện chức năng đối ngoại.",
+      "B": "Chức năng đối nội có vai trò quan trọng hơn chức năng đối ngoại.",
+      "C": "Kết quả của việc thực hiện chức năng đối ngoại có tác động đến việc thực hiện chức năng đối nội.",
+      "D": "Chức năng đối nội và chức năng đối ngoại không liên quan đến nhau."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Hình thức chính thể cộng hòa dân chủ được hiểu như thế nào?",
+    "options": {
+      "A": "Quyền lực nhà nước được trao cho một cơ quan được thành lập theo chế độ bầu cử phổ thông.",
+      "B": "Quyền lực nhà nước được trao cho một cơ quan được thành lập theo chế độ bầu cử nhưng chỉ tầng lớp quý tộc mới được tham gia bầu cử.",
+      "C": "Bên cạnh nhà vua (nữ hoàng) có một cơ quan được thành lập theo quy định của hiến pháp để hạn chế quyền lực của nhà vua (nữ hoàng).",
+      "D": "Toàn bộ quyền lực nhà nước tập trung vào tay một người đứng đầu là vua hoặc nữ hoàng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Cơ quan thực hành quyền công tố trong bộ máy nhà nước của Việt Nam là?",
+    "options": {
+      "A": "Hội đồng nhân dân.",
+      "B": "Ủy ban nhân dân.",
+      "C": "Tòa án nhân dân.",
+      "D": "Viện kiểm sát nhân dân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 23,
+    "question": "Người đứng đầu cơ quan hành pháp trong bộ máy nhà nước của Việt Nam là?",
+    "options": {
+      "A": "Thủ tướng Chính phủ.",
+      "B": "Chủ tịch Quốc hội.",
+      "C": "Tổng bí thư.",
+      "D": "Chủ tịch nước."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 24,
+    "question": "Hội đồng nhân dân trong bộ máy nhà nước Việt Nam là cơ quan?",
+    "options": {
+      "A": "Do nhân dân địa phương bầu ra.",
+      "B": "Do Quốc hội bầu ra.",
+      "C": "Do Ủy ban nhân dân bầu ra.",
+      "D": "Do Chính phủ bầu ra."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Quyền lực của vua trong hình thức chính thể quân chủ tuyệt đối luôn như thế nào?",
+    "options": {
+      "A": "Không có quyền hạn.",
+      "B": "Vô hạn.",
+      "C": "Cao nhất trong các cơ quan nhà nước.",
+      "D": "Bị hạn chế."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "Cơ quan nhà nước nào sau đây là cơ quan xét xử cao nhất của nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Chính phủ.",
+      "B": "Tòa án nhân dân tối cao.",
+      "C": "Quốc hội.",
+      "D": "Chủ tịch nước."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Trong bộ máy nhà nước CHXHCN Việt Nam, cơ quan nào có quyền tư pháp?",
+    "options": {
+      "A": "Viện kiểm sát nhân dân và Chính phủ.",
+      "B": "Tòa án nhân dân và Viện kiểm sát nhân dân.",
+      "C": "Quốc hội và Tòa án.",
+      "D": "Chính phủ và Quốc hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Chế độ chính trị của nhà nước Việt Nam là chế độ nào sau đây?",
+    "options": {
+      "A": "Dân chủ quý tộc.",
+      "B": "Phản dân chủ.",
+      "C": "Dân chủ chủ nô.",
+      "D": "Dân chủ xã hội chủ nghĩa."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 29,
+    "question": "Việc tổ chức, thực hiện quyền lực nhà nước Cộng hòa XHCN Việt Nam theo nguyên tắc nào?",
+    "options": {
+      "A": "Tam quyền phân lập.",
+      "B": "Quyền lực nhà nước tập trung, có sự phân quyền, đối trọng.",
+      "C": "Tập quyền XHCN.",
+      "D": "Quyền lực nhà nước tập trung, có sự phân công, phối hợp."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 30,
+    "question": "Theo quan điểm của Chủ nghĩa Mác - Lênin thì nguyên nhân chủ yếu làm xuất hiện Nhà nước là?",
+    "options": {
+      "A": "Do có sự phân chia giai cấp và đấu tranh giai cấp trong xã hội.",
+      "B": "Do có sự phân hóa lao động trong xã hội.",
+      "C": "Do các thành viên trong xã hội có mong muốn lập ra.",
+      "D": "Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Khi nghiên cứu về bộ máy nhà nước Việt Nam thì khẳng định nào sau đây là đúng?",
+    "options": {
+      "A": "Hội đồng nhân dân do nhân dân trực tiếp bầu ra.",
+      "B": "Chính phủ có quyền giám sát toàn bộ hoạt động của nhà nước.",
+      "C": "Ủy ban nhân dân do nhân dân trực tiếp bầu ra.",
+      "D": "Quốc hội là cơ quan nắm giữ và thực hiện cả ba quyền: lập pháp, hành pháp và tư pháp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Nhà nước do giai cấp thống trị lập nên để bảo vệ quyền và lợi ích của giai cấp mình là quan điểm của học thuyết nào?",
+    "options": {
+      "A": "Thuyết gia trưởng.",
+      "B": "Thuyết khế ước xã hội.",
+      "C": "Thuyết thần học.",
+      "D": "Học thuyết Mác - Lênin."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 33,
+    "question": "Ủy ban nhân dân trong bộ máy nhà nước Việt Nam là cơ quan?",
+    "options": {
+      "A": "Do Quốc hội bầu ra.",
+      "B": "Do nhân dân địa phương bầu ra.",
+      "C": "Do Chính phủ bầu ra.",
+      "D": "Do Hội đồng nhân dân bầu ra."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 34,
+    "question": "Hình thức chính thể quân chủ chuyên chế được hiểu như thế nào?",
+    "options": {
+      "A": "Bên cạnh nhà vua (nữ hoàng) có một cơ quan được thành lập theo quy định của hiến pháp để hạn chế quyền lực của nhà vua (nữ hoàng).",
+      "B": "Toàn bộ quyền lực nhà nước tập trung vào tay một người đứng đầu là vua hoặc nữ hoàng.",
+      "C": "Quyền lực nhà nước được trao cho một cơ quan được thành lập theo chế độ bầu cử phổ thông.",
+      "D": "Quyền lực nhà nước được trao cho một cơ quan được thành lập theo chế độ bầu cử nhưng chỉ tầng lớp quý tộc mới được tham gia bầu cử."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 35,
+    "question": "Xem xét yếu tố nào dưới đây là đặc trưng của Nhà nước?",
+    "options": {
+      "A": "Thiết lập quyền lực công gắn liền với xã hội.",
+      "B": "Tiến hành thu các loại thuế.",
+      "C": "Phân phối bình đẳng của cải làm ra.",
+      "D": "Phân chia và quản lý dân cư theo huyết thống."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 36,
+    "question": "Bộ Giáo dục và Đào tạo trong bộ máy nhà nước Việt Nam là cơ quan thuộc?",
+    "options": {
+      "A": "Hệ thống cơ quan Kiểm sát.",
+      "B": "Hệ thống cơ quan Quyền lực nhà nước.",
+      "C": "Hệ thống cơ quan Xét xử.",
+      "D": "Hệ thống cơ quan Hành chính nhà nước."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 37,
+    "question": "Khi nghiên cứu về nguồn gốc Nhà nước, học thuyết quan niệm quyền lực nhà nước về bản chất cũng giống như quyền lực của người đứng đầu gia đình là quan điểm của học thuyết nào?",
+    "options": {
+      "A": "Thuyết khế ước xã hội.",
+      "B": "Thuyết gia trưởng.",
+      "C": "Thuyết thần học.",
+      "D": "Học thuyết Mác - Lênin."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 38,
+    "question": "Chức năng nào dưới đây không phải là chức năng chính của Quốc hội?",
+    "options": {
+      "A": "Chức năng công tố.",
+      "B": "Chức năng lập pháp.",
+      "C": "Chức năng quyết định các vấn đề quan trọng của đất nước.",
+      "D": "Chức năng giám sát tối cao."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 39,
+    "question": "Khi nghiên cứu về tổ chức thị tộc thì khẳng định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Trong thị tộc đã có sự phân công lao động chuyên môn hóa ngành nghề.",
+      "B": "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy.",
+      "C": "Thị tộc là gia đình trong xã hội Cộng sản nguyên thủy.",
+      "D": "Tổ chức thị tộc gắn liền với nền kinh tế sản xuất."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 40,
+    "question": "Quyền lực trong xã hội Cộng sản nguyên thủy có đặc điểm nào?",
+    "options": {
+      "A": "Đứng trên xã hội, tách khỏi xã hội và phục vụ lợi ích cho các thành viên trong xã hội.",
+      "B": "Đứng trên xã hội, tách khỏi xã hội và phục vụ lợi ích cho Hội đồng thị tộc, tù trưởng.",
+      "C": "Hòa nhập vào xã hội và phục vụ lợi ích cho các thành viên trong xã hội.",
+      "D": "Hòa nhập vào xã hội và phục vụ cho lợi ích của Hội đồng thị tộc, tù trưởng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 41,
+    "question": "Nhận định nào sau đây là sai?",
+    "options": {
+      "A": "Xã hội cộng sản nguyên thủy đã tồn tại quyền lực Nhà nước",
+      "B": "Hội đồng thị tộc là tổ chức quyền lực cao nhất của thị tộc",
+      "C": "Cơ sở kinh tế đặc trưng của xã hội cộng sản nguyên thủy là chế độ sở hữu chung về tư liệu sản xuất và sản phẩm lao động",
+      "D": "Quyền lực trong xã hội cộng sản nguyên thủy là quyền lực xã hội, chưa mang tính giai cấp"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 42,
+    "question": "Đề cập về mối quan hệ giữa các chức năng của Nhà nước, thì khẳng định nào sau đây là sai?",
+    "options": {
+      "A": "Chức năng đối nội và chức năng đối ngoại không liên quan đến nhau",
+      "B": "Chức năng đối nội là cơ sở cho việc thực hiện chức năng đối ngoại",
+      "C": "Kết quả của việc thực hiện chức năng đối ngoại có tác động đến việc thực hiện chức năng đối nội",
+      "D": "Chức năng đối nội có vai trò quan trọng hơn chức năng đối ngoại"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Việt Nam phối hợp với lực lượng an ninh các quốc gia trong khu vực giải quyết vấn đề tội phạm xuyên quốc gia, đây là hoạt động thể hiện",
+    "options": {
+      "A": "Chức năng của Nhà nước",
+      "B": "Chức năng đối ngoại của Nhà nước",
+      "C": "Nhiệm vụ của Nhà nước",
+      "D": "Mối quan hệ của Nhà nước Việt Nam"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 44,
+    "question": "Nguyên nhân dẫn đến sự thay thế các kiểu Nhà nước trong lịch sử là",
+    "options": {
+      "A": "Do ý chí của giai cấp thống trị xã hội",
+      "B": "Do sự phát triển tự nhiên của xã hội",
+      "C": "Do mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất trong xã hội",
+      "D": "Do sự vận động, phát triển, thay thế các hình thái kinh tế - xã hội mà nhân tố làm nên sự thay thế đó là các cuộc cách mạng xã hội"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 45,
+    "question": "Kiểu Nhà nước đầu tiên trong lịch sử là",
+    "options": {
+      "A": "Chính thể quân chủ và cộng hòa dân chủ",
+      "B": "Chính thể quân chủ và cộng hòa",
+      "C": "Chính thể cộng hòa tổng thống và cộng hòa đại nghị",
+      "D": "Chính thể quân chủ tuyệt đối và quân chủ tương đối"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 46,
+    "question": "Hình thức chính thể nào là phổ biến trên thế giới?",
+    "options": {
+      "A": "Cộng hòa tổng thống",
+      "B": "Quân chủ lập hiến",
+      "C": "Cộng hòa đại nghị",
+      "D": "Cộng hòa dân chủ"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 47,
+    "question": "Hình thức Nhà nước được tạo thành từ các yếu tố",
+    "options": {
+      "A": "Hình thức kinh tế; chế độ kinh tế - chính trị; cấu trúc lãnh thổ",
+      "B": "Chế độ chính trị; chế độ kinh tế; chế độ văn hóa",
+      "C": "Hình thức chính thể; hình thức cấu trúc Nhà nước; chế độ chính trị",
+      "D": "Hình thức cấu trúc; hình thức chính thể; chế độ kinh tế - chính trị"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 48,
+    "question": "Quyền tư pháp được hiểu là",
+    "options": {
+      "A": "Xét xử",
+      "B": "Ban hành",
+      "C": "Tổ chức thực hiện",
+      "D": "Bảo vệ"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 49,
+    "question": "Quyền hành pháp được hiểu là",
+    "options": {
+      "A": "Tổ chức",
+      "B": "Bảo vệ",
+      "C": "Ban hành",
+      "D": "Xét xử"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 50,
+    "question": "Người đứng đầu cơ quan kiểm sát trong bộ máy nhà nước của Việt Nam là:",
+    "options": {
+      "A": "Viện trưởng Viện kiểm sát nhân dân tối cao.",
+      "B": "Chủ tịch nước.",
+      "C": "Chánh án Tòa án nhân dân tối cao.",
+      "D": "Chủ tịch Quốc hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Người đứng đầu cơ quan lập pháp trong bộ máy nhà nước của Việt Nam là:",
+    "options": {
+      "A": "Tổng bí thư.",
+      "B": "Thủ tướng Chính phủ.",
+      "C": "Chủ tịch Quốc hội.",
+      "D": "Chủ tịch nước."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 52,
+    "question": "Khi nghiên cứu về chức năng, nhiệm vụ của các cơ quan trong bộ máy nhà nước thì khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Quốc hội là cơ quan duy nhất có quyền ban hành văn bản quy phạm pháp luật.",
+      "B": "Chính phủ là cơ quan hành pháp.",
+      "C": "Tòa án là cơ quan duy nhất có quyền xét xử.",
+      "D": "Viện kiểm sát là cơ quan duy nhất có quyền buộc tội người phạm tối."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 53,
+    "question": "Việc tổ chức, thực hiện quyền lực nhà nước ở nước CHXHCN Việt Nam theo nguyên tắc nào?",
+    "options": {
+      "A": "Tam quyền phân lập.",
+      "B": "Phân quyền.",
+      "C": "Tập quyền.",
+      "D": "Phân công, phân nhiệm và phối hợp trong việc thực hiện quyền lực nhà nước."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 54,
+    "question": "Cách thức và trình tự thành lập ra các cơ quan quyền lực tối cao của nhà nước được gọi là gì?",
+    "options": {
+      "A": "Hình thức chính thể.",
+      "B": "Hình thức cấu trúc.",
+      "C": "Hình thức nhà nước.",
+      "D": "Chế độ chính trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 55,
+    "question": "Đẩy mạnh cải cách thủ tục hành chính, tăng cường hiệu quả hoạt động của bộ máy nhà nước là hoạt động thể hiện điều gì của nhà nước?",
+    "options": {
+      "A": "Bản chất của Nhà nước.",
+      "B": "Chức năng đối ngoại của Nhà nước.",
+      "C": "Quyền hạn của Nhà nước.",
+      "D": "Chức năng đối nội của Nhà nước."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 56,
+    "question": "Chế độ chính trị của nhà nước Việt Nam là chế độ:",
+    "options": {
+      "A": "Phương pháp dân chủ đại diện.",
+      "B": "Phương pháp dân chủ.",
+      "C": "Phương pháp dân chủ trực tiếp.",
+      "D": "Phương pháp phản dân chủ."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 57,
+    "question": "Tòa án nhân dân trong bộ máy nhà nước Việt Nam là cơ quan thuộc:",
+    "options": {
+      "A": "Hệ thống cơ quan Kiểm sát.",
+      "B": "Hệ thống cơ quan Quyền lực nhà nước.",
+      "C": "Hệ thống cơ quan Xét xử.",
+      "D": "Hệ thống cơ quan Hành chính nhà nước."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 58,
+    "question": "Kho bạc nhà nước trong bộ máy nhà nước Việt Nam là cơ quan thuộc:",
+    "options": {
+      "A": "Hệ thống cơ quan Quyền lực nhà nước.",
+      "B": "Hệ thống cơ quan Xét xử.",
+      "C": "Hệ thống cơ quan Hành chính nhà nước.",
+      "D": "Hệ thống cơ quan Kiểm sát."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 59,
+    "question": "Ủy ban thường vụ quốc hội là cơ quan thuộc hệ thống nào trong bộ máy nhà nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hệ thống cơ quan quyền lực nhà nước.",
+      "B": "Hệ thống cơ quan xét xử.",
+      "C": "Hệ thống cơ quan quản lý hành chính nhà nước.",
+      "D": "Hệ thống cơ quan Kiểm sát."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 60,
+    "question": "Bản chất xã hội của Nhà nước được thể hiện như thế nào?",
+    "options": {
+      "A": "Nhà nước là bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác.",
+      "B": "Nhà nước là công cụ sắc bén để duy trì sự thống trị giai cấp.",
+      "C": "Nhà nước bảo đảm trật tự an toàn xã hội và giải quyết công việc chung của xã hội.",
+      "D": "Nhà nước là một bộ máy cưỡng chế đặc biệt nằm trong tay giai cấp cầm quyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 61,
+    "question": "Chính thể cộng hòa đại nghị còn được gọi là gì?",
+    "options": {
+      "A": "Chính thể quân chủ đại nghị.",
+      "B": "Chính thể cộng hòa tổng thống.",
+      "C": "Chính thể cộng hòa nghị viện.",
+      "D": "Chính thể cộng hòa lưỡng tính."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 62,
+    "question": "Chủ tịch nước CHXHCN Việt Nam có quyền:",
+    "options": {
+      "A": "Lập hiến và lập pháp.",
+      "B": "Quyết định mọi vấn đề quan trọng của đất nước.",
+      "C": "Thay mặt nhà nước để quyết định mọi vấn đề đối nội và đối ngoại.",
+      "D": "Công bố Hiến pháp, luật và pháp lệnh."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 63,
+    "question": "Các nhà nước đều có chức năng nào sau đây:",
+    "options": {
+      "A": "Đối nội, đối ngoại.",
+      "B": "Đảm bảo trật tự an toàn xã hội.",
+      "C": "Tổ chức và quản lý nền kinh tế.",
+      "D": "Thiết lập mối quan hệ ngoại giao."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 64,
+    "question": "Hình thái kinh tế xã hội nào chưa có nhà nước?",
+    "options": {
+      "A": "Hình thái kinh tế - Xã hội chủ nghĩa.",
+      "B": "Hình thái kinh tế - Cộng sản nguyên thủy.",
+      "C": "Hình thái kinh tế - Tư bản chủ nghĩa.",
+      "D": "Hình thái kinh tế - Xã hội chiếm hữu nô lệ."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 65,
+    "question": "Nhà nước thu thuế để làm gì?",
+    "options": {
+      "A": "Chứng tỏ quyền lực nhà nước.",
+      "B": "Phục vụ các hoạt động chi tiêu công của nhà nước.",
+      "C": "Phục vụ các hoạt động từ thiện.",
+      "D": "Để đầu tư ngân hàng sinh lãi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 66,
+    "question": "Cơ sở phân chia các kiểu nhà nước là?",
+    "options": {
+      "A": "Chế độ kinh tế.",
+      "B": "Học thuyết Mac- Lenin về hình thái kinh tế xã hội.",
+      "C": "Chế độ chính trị.",
+      "D": "Chế độ chiếm hữu tư sản."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 67,
+    "question": "Nhà nước cộng hòa xã hội chủ nghĩa Việt Nam mang bản chất nào?",
+    "options": {
+      "A": "Bản chất giai cấp.",
+      "B": "Bản chất xã hội.",
+      "C": "Bản chất Nhân đạo.",
+      "D": "Bản chất giai cấp và bản chất xã hội."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 68,
+    "question": "Nguyên tắc đảm bảo sự lãnh đạo của Đảng cộng sản Việt Nam đối với việc tổ chức và hoạt động của bộ máy nhà nước được hiểu là:",
+    "options": {
+      "A": "Đảng xây dựng pháp luật để các cơ quan nhà nước thực thi.",
+      "B": "Chỉ các Đảng viên mới là người lãnh đạo trong bộ máy nhà nước.",
+      "C": "Đảng xây dựng chủ trương, nhà nước cụ thể hóa chủ trương đó.",
+      "D": "Đảng toàn quyền xây dụng và ban hành luật pháp."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 69,
+    "question": "Cơ quan quyền lực cao nhất trong bộ máy quản lý nhà nước là cơ quan nào?",
+    "options": {
+      "A": "Quốc Hội.",
+      "B": "Chính phủ.",
+      "C": "Thủ tướng.",
+      "D": "Chủ tịch nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 70,
+    "question": "Khi nghiên cứu về bộ máy nhà nước Việt Nam thì khẳng định nào sau đây là đúng?",
+    "options": {
+      "A": "Chính phủ là cơ quan quyền lực nhà nước cao nhất.",
+      "B": "Chính phủ là cơ quan chấp hành và điều hành.",
+      "C": "Quốc hội có quyền ban hành tất cả các văn bản pháp luật.",
+      "D": "Hội đồng nhân dân là cơ quan hành chính nhà nước ở địa phương, đại diện cho nhân dân địa phương."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 71,
+    "question": "Bộ giáo dục và đào tạo thuộc cơ quan quyền lực nào của bộ máy nhà nước Việt Nam?",
+    "options": {
+      "A": "Hệ thống cơ quan hành chính nhà nước.",
+      "B": "Hệ thống cơ quan xét xử.",
+      "C": "Hệ thống cơ quan quyền lực nhà nước.",
+      "D": "Hệ thống cơ quan kiểm sát."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin thì nguyên nhân chủ yếu làm xuất hiện Nhà nước là?",
+    "options": {
+      "A": "Do có sự phân hóa lao động trong xã hội.",
+      "B": "Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội.",
+      "C": "Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất.",
+      "D": "Do các thành viên trong xã hội lập ra."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 73,
+    "question": "Tổ chức thị tộc trong xã hội Cộng sản nguyên thủy là?",
+    "options": {
+      "A": "Một tổ chức kinh tế.",
+      "B": "Một tập đoàn người có cùng quan hệ huyết thống.",
+      "C": "Một xã hội độc lập.",
+      "D": "Một đơn vị độc lập."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 74,
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin về Nhà nước thì?",
+    "options": {
+      "A": "Nhà nước là hiện tượng tự nhiên.",
+      "B": "Nhà nước là hiện tượng xã hội mang tính lịch sử.",
+      "C": "Nhà nước là hiện tượng xuất hiện và tồn tại cùng với sự xuất hiện, tồn tại của lịch sử xã hội loài người.",
+      "D": "Nhà nước là hiện tượng xã hội."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 75,
+    "question": "Trong các quan điểm phi mácxít về nguồn gốc Nhà nước thì quan điểm nào được coi là tiến bộ nhất?",
+    "options": {
+      "A": "Quan điểm của những nhà nghiên cứu theo thuyết thần học.",
+      "B": "Quan điểm của những nhà nghiên cứu theo thuyết gia trưởng.",
+      "C": "Quan điểm của những nhà nghiên cứu theo thuyết khế ước xã hội.",
+      "D": "Quan điểm của những nhà nghiên cứu theo thuyết bạo lực."
+    },
+    "correctAnswer": "C"
+  }
+]

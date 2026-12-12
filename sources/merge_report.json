@@ -1,0 +1,5140 @@
+{
+  "summary": {
+    "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM": {
+      "old_count": 205,
+      "duplicates_skipped": 204,
+      "added": 1,
+      "final_count": 254
+    },
+    "TƯ TƯỞNG HỒ CHÍ MINH": {
+      "old_count": 207,
+      "duplicates_skipped": 203,
+      "added": 4,
+      "final_count": 224
+    }
+  },
+  "old_count": 412,
+  "duplicates_skipped": 407,
+  "added": 5,
+  "bank_duplicates_removed": 2,
+  "final_total": 2381,
+  "answer_differences": [
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 20,
+      "question": "Hội Việt Nam cách mạng thanh niên thực hiện chủ trương “vô sản hóa” khi nào?",
+      "old_answer": "Cuối ăm 1928 đầu năm 1929.",
+      "new_answer": "Cuối năm 1928 đầu năm 1929.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 43
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 24,
+      "question": "Quốc dân Đại hội Tân trào tháng 8-1945 đã KHÔNG quyết định những nội dung nào dưới đây:",
+      "old_answer": "Quyết định thành lập Uỷ ban giải phóng ở Hà Nội. Các bài giảng của Nguyễn Ái Quốc ở Hội Việt Nam Cách mạng Thanh niên được tập hợp xuất bản thành cuốn sách nào?",
+      "new_answer": "Quyết định thành lập Uỷ ban giải phóng ở Hà Nội.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 2,
+      "question": "Khái niệm tư tưởng Hồ Chí Minh được Đảng ta chính thức sử dụng vào thời gian nào?",
+      "old_answer": "Năm 1991.",
+      "new_answer": "d. Năm 1991",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 4,
+      "question": "Nguyễn Tất Thành lên con tàu Amiran Latusơ Tơrơvin để ra đi tìm đường cứu nước tại đâu? Vào thời gian nào?",
+      "old_answer": "5/6/1911 tại Bến cảng Nhà Rồng.",
+      "new_answer": "c. 5/6/1911 tại Bến cảng Nhà Rồng",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 21,
+      "question": "Giai đoạn vượt qua khó khăn thử thách, giữ vững đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo là giai đoạn nào?",
+      "old_answer": "Thời kỳ 1930 - 1941.",
+      "new_answer": "Giai đoạn 1930 - 1941.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 52,
+      "question": "Theo Hồ Chí Minh, đặc điểm lớn nhất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+      "old_answer": "Từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không phải trải qua giai doạn phát triển tư bản chủ nghĩa",
+      "new_answer": "Từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không phải trải qua giai đoạn phát triển tư bản chủ nghĩa",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 45
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 66,
+      "question": "Luận điểm: “Tôi chỉ có một sự ham muốn, ham muốn tột bậc là làm sao cho nước ta được hoàn toàn độc lập, dân ta hoàn toàn được tự do, đồng bào ai cũng có cơm ăn, áo mặc, ai cũng dược học hành” được Hồ Chí Minh nói vào thời gian nào?",
+      "old_answer": "21/01/1946",
+      "new_answer": "21/11/1946",
+      "decision": "keep_new_source_answer",
+      "difference_type": "answer_conflict"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 61
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 64,
+      "question": "Hồ Chí Minh khẳng định: Chỉ có trong chế độ xã hội chủ nghĩa, con người mới được thực hiện điều gì?",
+      "old_answer": "Có điều kiện để cải thiện đời sống riêng của minh, phát huy tính cách và sở trường riêng của mình.",
+      "new_answer": "Có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách và sở trường riêng của mình.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "format_or_typo"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 62,
+      "question": "Luận điểm: Đại đoàn kết toàn dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc” được khẳng định tại Đại hội lần thứ mấy của Đảng?",
+      "old_answer": "Đại hội Đại biểu toàn quốc lần thứ XII.",
+      "new_answer": "Đại hội Đại biểu toàn quốc lần thứ XIII.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "answer_conflict"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 44,
+      "question": "“Tinh thần quốc tế là đoàn kết với cá nước bạn và nhân dân các nước khác để giữ gìn hòa bình thế giới, chống chính sách xâm lược và chính sách chiến tranh của đế quốc…”. Luận điểm này của Hồ Chí Minh được trích trong tác phẩm nào?",
+      "old_answer": null,
+      "new_answer": "Thường thức chính trị.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "missing_old_answer"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 14,
+      "question": "Theo Hồ Chí Minh, xây dựng con người cần chú ý mấy nội dung?",
+      "old_answer": "4",
+      "new_answer": "3",
+      "decision": "keep_new_source_answer",
+      "difference_type": "answer_conflict"
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 51,
+      "question": "“Làm cách mạng để cải tạo xã hội cũ thành xã hội mới là một sự nghiệp rất vẻ vang, nhưng nó cũng là một nhiệm vụ rất nặng nề, một cuộc đấu tranh rất phức tạp, lâu dài, gian khổ. Sức có mạnh mới gánh được nặng và đi được xa. Người cách mạng phải có đạo đức cách mạng làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+      "old_answer": "Đạo đức cách mạng.",
+      "new_answer": "Di chúc.",
+      "decision": "keep_new_source_answer",
+      "difference_type": "answer_conflict"
+    }
+  ],
+  "records": [
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 10,
+      "question": "Trong những điểm sau đây nói về chính sách thống trị của thực dân Pháp đã tác động mạnh mẽ tới xã hội Việt Nam điểm nào SAI?",
+      "target_id": 10
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 60,
+      "question": "Phong trào của vua Hàm Nghi thuộc khuynh hướng nào trong các khuynh hướng sau?",
+      "target_id": 60
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 34,
+      "question": "Thời gian diễn ra cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp ở Việt Nam?",
+      "target_id": 34
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 38,
+      "question": "Trong những điểm sau đây nói về “hoàn cảnh quốc tế cuối thế kỷ XIX đầu thế kỷ XX đã tác động đến sự ra đời của Đảng Cộng sản Việt Nam”, điểm tác động nào nói đến hậu quả của chủ nghĩa tư bản?",
+      "target_id": 38
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 54,
+      "question": "Trong những điểm sau đây nói về chính sách cai trị của thực dân Pháp, điểm nào thuộc về chính sách kinh tế?",
+      "target_id": 54
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 52,
+      "question": "Phong trào do Phan Bội Châu khởi xướng thuộc khuynh hướng nào trong các khuynh hướng sau?",
+      "target_id": 52
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 53,
+      "question": "Phong trào do Phan Châu Trinh lãnh đạo thuộc khuynh hướng nào trong các khuynh hướng sau?",
+      "target_id": 53
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 39,
+      "question": "Thực dân Pháp xâm lược Việt Nam vào thời gian nào?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 5,
+      "question": "Trong những điểm sau đây nói về chính sách thống trị của thực dân Pháp đã tác động mạnh mẽ tới xã hội Việt Nam, điểm nào nói về phân hoá giai cấp ở nước ta?",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 8,
+      "question": "Phong trào do Việt Nam Quốc dân Đảng khởi xướng thuộc khuynh hướng nào trong các khuynh hướng sau?",
+      "target_id": 8
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 4,
+      "question": "Bản hiệp ước cuối cùng mà triều đình nhà Nguyễn kí với thực dân Pháp, chính thức biến Việt Nam thành thuộc địa nửa phong kiến là:",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 44,
+      "question": "Trước chiến tranh thế giới thứ nhất, ở Việt Nam có những giai cấp nào?",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 35,
+      "question": "Luận cương Chính trị do đồng chí Trần Phú khởi thảo ra đời vào thời gian nào?",
+      "target_id": 35
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 25,
+      "question": "Ban thường vụ Trung ương Đảng ra chỉ thị thành lập Hội phản đế đồng minh vào lúc nào?",
+      "target_id": 25
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 40,
+      "question": "Đoạn văn sau đây được Nguyễn Ái Quốc trình bày lúc nào:“Nếu không giải quyết được vấn đề dân tộc giải phóng, không đòi được độc lập tự do cho toàn thể dân tộc, thì chẳng những toàn thể quốc gia dân tộc còn chịu mãi kiếp ngựa trâu, mà quyền lợi của bộ phận giai cấp đến vạn năm sau cũng không đòi được”?",
+      "target_id": 40
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 42,
+      "question": "Được sự chỉ đạo của Quốc tế Cộng sản, ban lãnh đạo của đảng ở nước ngoài do ai đứng đầu?",
+      "target_id": 42
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 11,
+      "question": "Trong các nhà yêu nước tiêu biểu cho phong trào yêu nước cuối thế kỷ XIX đầu thế kỷ XX được kể sau đây, ai là người tiêu biểu cho phong trào Cần Vương?",
+      "target_id": 11
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 6,
+      "question": "Trong những điểm sau đây nói về “hoàn cảnh quốc tế cuối thế kỷ XIX đầu thế kỷ XX đã tác động đến sự ra đời của Đảng Cộng sản Việt Nam”, điểm tác động nào nói đến ảnh hưởng của chủ nghĩa Mác - Lênin?",
+      "target_id": 6
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 7,
+      "question": "Trong các nhà yêu nước tiêu biểu cho phong trào yêu nước cuối thế kỷ XIX đầu thế kỷ XX được kể sau đây, ai là người đứng đầu nghĩa quân Yên Thế?",
+      "target_id": 7
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 1,
+      "question": "Trong những điểm sau đây nói về chính sách cai trị của thực dân Pháp, điểm nào thuộc về chính sách cai trị về chính trị?",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 12,
+      "question": "Trong cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp, giai cấp nào mới được hình thành?",
+      "target_id": 12
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 14,
+      "question": "Mặt trận Việt Minh chính thức thành lập ngày nào?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 20,
+      "question": "Hội Việt Nam cách mạng thanh niên thực hiện chủ trương “vô sản hóa” khi nào?",
+      "target_id": 20
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 2,
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng 5/1941 họp ở đâu? Do ai chủ trì?",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 36,
+      "question": "Mặt trận dân chủ Đông dương chính thức thành lập vào năm nào?",
+      "target_id": 36
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 13,
+      "question": "Tổ chức cộng sản nào ra đời đầu tiên ở Việt Nam?",
+      "target_id": 13
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 15,
+      "question": "Hội liên hiệp các dân tộc thuộc địa được thành lập năm nào?",
+      "target_id": 15
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 82,
+      "question": "Nguyễn Ái Quốc lựa chọn con đường giải phóng dân tộc theo khuynh hướng chính trị vô sản vào thời gian nào?",
+      "target_id": 82
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 22,
+      "question": "Tổ chức cộng sản Đông Dương Cộng sản Liên đoàn gia nhập Đảng Cộng sản Việt Nam vào thời gian nào?",
+      "target_id": 22
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 17,
+      "question": "Cao trào 1930-1931 diễn ra đỉnh cao ở địa phương nào?",
+      "target_id": 17
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 31
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 16,
+      "question": "Hội nghị thành lập Đảng đầu năm 1930 có tất cả bao nhiêu đại biểu tham dự?",
+      "target_id": 16
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 23,
+      "question": "Theo chỉ thị của đồng chí Nguyễn Ai Quốc đội Việt Nam tuyên truyền Giải phóng quân được thành lập khi nào?",
+      "target_id": 23
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 33
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 49,
+      "question": "Cụm từ sau để nói về địa danh nào trong kháng chiến chống Pháp: “pháo đài khổng lồ không thể công phá”; “một cỗ máy để nghiền Việt Minh”.",
+      "target_id": 49
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 34
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 61,
+      "question": "Ba cuộc khởi nghĩa Bắc Sơn, Nam Kì, binh biến Đô Lương đã để lại bài học kinh nghiệm lớn nhất là gì?",
+      "target_id": 61
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 30,
+      "question": "Trong những ý nghĩa lịch sử của sự ra đời Đảng Cộng sản Việt Nam, ý nghĩa nào sau đây thể hiện Nguyễn Ái Quốc đã vận dụng và phát triển sáng tạo học thuyết Mác Lênin về Đảng Cộng sản?",
+      "target_id": 30
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 36
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 26,
+      "question": "Tờ báo nào là cơ quan ngôn luận của Hội Việt Nam Cách mạng Thanh niên?",
+      "target_id": 26
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 37
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 63,
+      "question": "Sự kiện đánh dấu bước ngoặt trong cuộc đời hoạt động của Nguyễn Ái Quốc là:",
+      "target_id": 63
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 38
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 62,
+      "question": "Ba tư tưởng sau đây được trình bày trong tác phẩm nào của Nguyễn Ái Quốc?- Cách mạng là sự nghiệp của quân chúng.- Cách mạng phải do đảng theo chủ nghĩa Mác - Lênin lãnh đạo.- Cách mạng Việt Nam phải gắn bó và đoàn kết với cách mạng thế giới.",
+      "target_id": 62
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 39
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 33,
+      "question": "Phong trào Đông Kinh Nghĩa Thục thuộc khuynh hướng nào trong các khuynh hướng sau?",
+      "target_id": 33
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 40
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 19,
+      "question": "Hội nghị nào của Ban chấp hành Trung ương Đảng nhấn mạnh giải phóng dân tộc là nhiệm vụ bức thiết nhất?",
+      "target_id": 19
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 41
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 55,
+      "question": "Đại hội Đảng lần thứ nhất diễn ra ở đâu?",
+      "target_id": 55
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 42
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 46,
+      "question": "Cao trào kháng Nhật cứu nước đã diễn ra ở vùng rừng núi và trung du Bắc kỳ với hình thức nào là chủ yếu?",
+      "target_id": 46
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 43
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 24,
+      "question": "Quốc dân Đại hội Tân trào tháng 8-1945 đã KHÔNG quyết định những nội dung nào dưới đây:",
+      "target_id": 24
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 44
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 79,
+      "question": "Nguyễn Ái Quốc gửi bản yêu sách của nhân dân An Nam tới hội nghị Véc - xây vào thời gian nào?",
+      "target_id": 79
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 45
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 43,
+      "question": "Hội nghị thành lập Đảng Cộng sản Việt Nam diễn ra vào thời gian nào?",
+      "target_id": 43
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 46
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 29,
+      "question": "Từ năm 1936, những chính sách tích cực của chính phủ mặt trận nhân Pháp ở Đông Dương là:",
+      "target_id": 29
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 47
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 80,
+      "question": "Đề cương văn hoá Việt nam được đảng xây dựng vào năm nào?",
+      "target_id": 80
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 48
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 27,
+      "question": "Trong những hoạt động sau đây của Nguyễn Ái Quốc, hoạt động nào chuẩn bị trực tiếp điều kiện về chính trị và tư tưởng cho việc thành lập Đảng Cộng sản Việt Nam?",
+      "target_id": 27
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 49
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 85,
+      "question": "Vì sao cuối năm 1928 đầu năm 1929, những người cộng sản Việt Nam thấy cần thiết phải thành lập một Đảng Cộng sản để lãnh đạo phong trào đấu tranh giành độc lập, tự do cho dân tộc?",
+      "target_id": 85
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 50
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 50,
+      "question": "Nhận xét nào sau đây là đúng về các mặt trận dân tộc thống nhất ở Việt Nam trong những năm 1930 - 1945?",
+      "target_id": 50
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 51
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 9,
+      "question": "Dưới chế độ thực dân phong kiến, giai cấp nông dân có yêu cầu bức thiết nhất là gì?",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 52
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 81,
+      "question": "Thời gian diễn ra cuộc khai thác thuộc địa lần thứ hai của thực dân Pháp ở Việt Nam?",
+      "target_id": 81
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 53
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 18,
+      "question": "Hội nghị lần 6 (tháng 11 - 1939) của Ban chấp hành Trung ương Đảng đã xác định nhiệm vụ của cách mạng Đông Dương lúc này là gì?",
+      "target_id": 18
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 54
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 45,
+      "question": "Đại hội Đảng Cộng sản Đông Dương lần thứ nhất bầu đồng chí nào làm Tổng bí thư?",
+      "target_id": 45
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 55
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 47,
+      "question": "Tổ chức An Nam Cộng sản Đảng được thành lập khi nào và ở đâu?",
+      "target_id": 47
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 56
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 41,
+      "question": "Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp ở Tân Trào trong thời gian nào?",
+      "target_id": 41
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 57
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 78,
+      "question": "Đoạn trích sau trong văn bản nào:“Trong giai đoạn này, quyền lợi của giai cấp công nhân và nhân dân lao động và của dân tộc là một. Chính vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam”?",
+      "target_id": 78
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 58
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 83,
+      "question": "Khẩu hiệu “Đả đảo chủ nghĩa đế quốc”, “Đả đảo phong kiến”; “Thả tù chính trị” trong phong trào cách mạng 1930-1931 ở Việt Nam phản ánh:",
+      "target_id": 83
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 59
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 84,
+      "question": "Hội nghị Ban chấp hành Trung ương Đảng Cộng sản Đông Dương lần thứ 8 đề ra khẩu hiệu gì?",
+      "target_id": 84
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 60
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 21,
+      "question": "Nguyễn Ái Quốc đọc bản “Sơ thảo luận cương về vấn đề dân tộc và thuộc địa” của Lênin khi nào và ở đâu?",
+      "target_id": 21
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 61
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 57,
+      "question": "Tác phẩm ‘Tự chỉ trích’ của đồng chí Nguyễn Văn Cừ được phát hành vào thời gian nào?",
+      "target_id": 57
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 62
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 58,
+      "question": "Sự kiện nào được đánh giá là “như chim én nhỏ báo hiệu mùa xuân”?",
+      "target_id": 58
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 63
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 32,
+      "question": "Nét nổi bật nhất của cuộc vận động dân chủ 1936 - 1939 là gì?",
+      "target_id": 32
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 64
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 28,
+      "question": "Điểm giống nhau về ý nghĩa của ba sự kiện: khởi nghĩa Bắc Sơn, khởi nghĩa Nam Kì và binh biến Đô Lương là gì?",
+      "target_id": 28
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 65
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 3,
+      "question": "Trong các nhà yêu nước tiêu biểu cho phong trào yêu nước cuối thế kỷ XIX đầu thế kỷ XX được kể sau đây, ai là người tiêu biểu cho xu hướng bạo động cách mạng?",
+      "target_id": 3
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong1.json",
+        "id": 66
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong1.json",
+      "target_original_id": 31,
+      "question": "Chủ trương của Đảng Cộng sản Đông Dương về “cuộc cách mạng giải phóng dân tộc không nhất định phải kết hợp chặt chẽ với cách mạng điền địa” trong giai đoạn 1936 - 1939 thực chất là:",
+      "target_id": 31
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 20,
+      "question": "Vị trí của cách mạng miền Bắc được xác định trong Đại hội đại biểu toàn quốc lần thứ III (9/1960) là:",
+      "target_id": 20
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 15,
+      "question": "Hai nhiệm vụ chiến lược của Đảng để giữ vững thành quả cách mạng 1945 là gì?",
+      "target_id": 15
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 21,
+      "question": "Nội dung của đường lối kháng chiến chống thực dân Pháp của ta KHÔNG được thể hiện trong văn kiện nào sau đây?",
+      "target_id": 21
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 48,
+      "question": "Kịp thời chuyển hướng phương châm tác chiến từ “đánh nhanh, thắng nhanh” sang “đánh chắc, tiến chắc”, “đánh chắc thắng” là chủ trương của ta trong chiến dịch:",
+      "target_id": 48
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 47,
+      "question": "Nội dung nào sau đây KHÔNG phải là chủ trương của Đảng ta trong chiến dịch Biên giới thu đông năm 1950?",
+      "target_id": 47
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 18,
+      "question": "Quân và dân ta thực hiện được khẩu hiệu “đánh cho Mĩ cút” thông qua thắng lợi nào dưới đây?",
+      "target_id": 18
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 53,
+      "question": "Quyết định cơ bản của Hội nghị Ban chấp hành Trung ương lần thứ 15 (1-1959) là gì?",
+      "target_id": 53
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 23,
+      "question": "Ban Chấp hành Trung ương Đảng họp Hội nghị lần thứ 21 (7/1973) đã nêu rõ nhiệm vụ cơ bản của cách mạng miền Nam là:",
+      "target_id": 23
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 6,
+      "question": "Biện pháp của Đảng để đối phó với quân Trung Hoa Dân Quốc và bọn phản cách mạng ở miền Bắc là nhân nhượng cho chúng một số yêu sách về:",
+      "target_id": 6
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 7,
+      "question": "Tổ chức chính trị được ra đời từ trong phong trào Đồng Khởi là:",
+      "target_id": 7
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 17,
+      "question": "Để khắc phục tình trạng khó khăn về tài chính sau Cách mạng tháng Tám, Đảng, Chính phủ đã có chủ trương trước mắt nào sau đây?",
+      "target_id": 17
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 43,
+      "question": "Chính phủ và Chủ tịch Hồ Chí Minh kêu gọi đồng bào thực hiện “Tuần lễ vàng”, “Quỹ độc lập” nhằm mục đích gì?",
+      "target_id": 43
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 39,
+      "question": "Chính sách nhân nhượng quân Trung Hoa Dân quốc của Chính phủ Việt Nam Dân chủ Cộng hòa có tác dụng như thế nào đối với công cuộc chống thù trong giặc ngoài sau Cách mạng tháng Tám năm 1945?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 28,
+      "question": "Trên cơ sở phân tích tình hình Điện Biên Phủ, Trung ương Đảng quyết định mở Chiến dịch Điện Biên Phủ, biến Điện Biên Phủ thành điểm:",
+      "target_id": 28
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 34,
+      "question": "Khẩu hiệu mà ta nêu ra trong Chiến dịch Điện Biên Phủ là:",
+      "target_id": 34
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 49,
+      "question": "Văn kiện nào sau đây có ý nghĩa to lớn như lời hịch cứu quốc, như mệnh lệnh chiến đấu của nhân dân ta trong cuộc kháng chiến chống thực dân Pháp?",
+      "target_id": 49
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 42,
+      "question": "Đảng chủ trương trường kì kháng chiến vì:",
+      "target_id": 42
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 27,
+      "question": "Để bồi dưỡng sức dân, đặc biệt là nông dân, năm 1953, Đảng và Chính phủ đã:",
+      "target_id": 27
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 66,
+      "question": "Tác dụng của việc nhân nhượng với Trung Hoa Dân quốc ở miền Bắc nước ta?",
+      "target_id": 66
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 29,
+      "question": "Nguyên nhân quan trọng nhất khiến Đảng ta chủ trương khi tạm thời hòa hoãn với Tưởng để chống Pháp, khi hoà hoãn với Pháp để đuổi Tưởng là:",
+      "target_id": 29
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 2,
+      "question": "Sách lược đối ngoại của Đảng ta từ tháng 9/1945 đến tháng 2/1946 là:",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 54,
+      "question": "Năm 1951, Đảng ta chủ trương thành lập Liên minh nhân dân Việt - Miên - Lào nhằm:",
+      "target_id": 54
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 57,
+      "question": "Đặc điểm lớn nhất, độc đáo nhất của cách mạng Việt Nam thời kì 1954-1975 là:",
+      "target_id": 57
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 44,
+      "question": "Bộ Chính trị Trung ương Đảng đề ra kế hoạch giải phóng hoàn toàn miền Nam trong điều kiện lịch sử:",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 76,
+      "question": "Thành công của cuộc Tổng tuyển cử bầu Quốc hội (1946) ở Việt Nam chứng tỏ:",
+      "target_id": 76
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 61,
+      "question": "Đọc đoạn trích và trả lời câu hỏi: Ngày 01/4/1975, Bộ Chính trị nhận định: Cách mạng nước ta đang phát triển với nhịp độ “một ngày bằng hai mươi năm”.Do vậy, Bộ Chính trị quyết định: \"chúng ta phải nắm vững thời cơ chiến lược, quyết tâm thực hiện tổng tiến công và nổi dậy, kết thúc thắng lợi chiến tranh giải phóng trong thời gian ngắn nhất. Tốt hơn cả là bắt đầu và kết thúc trong tháng 4 năm nay, không để chậm” (Đảng Cộng sản Việt Nam, Văn kiện Đảng Toàn tập, Tập 36, Nxb Chính trị Quốc gia, Hà Nội, 2004, tr.95).Nội dung đoạn trích trên phản ánh chủ trương nào của Bộ Chính trị Trung ương Đảng Cộng sản Việt Nam?",
+      "target_id": 61
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 62,
+      "question": "Trong cuộc kháng chiến chống Pháp (1945-1954), Đảng Cộng sản Đông Dương đề ra đường lối kháng chiến tự lực cánh sinh đã chứng tỏ điều gì?",
+      "target_id": 62
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 69,
+      "question": "Trong những năm 1945 -1946, chính phủ Việt Nam dân chủ Cộng hòa chủ trương hòa hoãn với quân Trung Hoa Dân quốc và thực dân Pháp dựa trên nguyên tắc nào?",
+      "target_id": 69
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 45,
+      "question": "Công cụ xây dựng và bảo vệ đất nước Việt Nam Dân chủ Cộng hòa sau năm 1945 là:",
+      "target_id": 45
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 16,
+      "question": "Phương châm chiến lược trong hai cuộc kháng chiến chống Pháp và chống Mĩ xâm lược (1945-1975) của nhân dân Việt Nam có điểm chung nào?",
+      "target_id": 16
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 31
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 65,
+      "question": "Bài học cơ bản cho cách mạng Việt Nam được rút ra từ việc tổ chức thành công Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9/1960) là gì?",
+      "target_id": 65
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 25,
+      "question": "Phương châm tác chiến của quân dân ta trong chiến dịch Hồ Chí Minh (4/1975) là:",
+      "target_id": 25
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 33
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 24,
+      "question": "Tháng 02-1951, tại Vinh Quang (Chiêm Hóa- Tuyên Quang) đã diễn ra sự kiện nào sau đây?",
+      "target_id": 24
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 34
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 19,
+      "question": "Trong cuộc kháng chiến chống Mĩ, cứu nước (1954-1975) địa bàn Tây Nguyên là nơi được Đảng Lao động Việt Nam chọn để mở đầu cho sự kiện trọng đại nào?",
+      "target_id": 19
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 26,
+      "question": "Sự kiện trực tiếp nào đưa đến quyết định toàn quốc kháng chiến của Đảng và Chính phủ?",
+      "target_id": 26
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 36
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 22,
+      "question": "Đại hội đại biểu toàn quốc lần thứ III (9/1960) xác định “tiền tuyến lớn” trong cuộc kháng chiến chống Mĩ xâm lược là:",
+      "target_id": 22
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 37
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 78,
+      "question": "Trước cuộc tấn công mùa đông của giặc Pháp 1947, Đảng ta quyết tâm bảo vệ căn cứ địa Việt Bắc vì:",
+      "target_id": 78
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 38
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 40,
+      "question": "Sự kiện nào dưới đây chứng tỏ nhân dân Việt Nam đã được thực hiện quyền công dân sau Cách mạng tháng Tám?",
+      "target_id": 40
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 39
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 52,
+      "question": "Quyền dân tộc cơ bản mà nhân dân Việt Nam được ghi nhận trong nội dung Hiệp định Giơ-ne-vơ năm 1954 về Đông Dương là:",
+      "target_id": 52
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 40
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 55,
+      "question": "Tháng 9/1953, Bộ Chính trị Trung ương Đảng đề ra chủ trương tập trung lực lượng mở những cuộc tiến công vào những hướng quan trọng về chiến lược mà địch tương đối yếu nhằm:",
+      "target_id": 55
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 41
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 35,
+      "question": "Đại hội nào dưới đây của Đảng được xem là “Đại hội kháng chiến thắng lợi”?",
+      "target_id": 35
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 42
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 36,
+      "question": "Nội dung nào KHÔNG phản ánh rõ đường lối chiến tranh nhân dân của Đảng Lao động Việt Nam được triển khai ở miền Nam Việt Nam trong kháng chiến chống Mĩ?",
+      "target_id": 36
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 43
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 63,
+      "question": "Chiến dịch nào dưới đây thể hiện cách đánh diệt viện của ta?",
+      "target_id": 63
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 44
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 60,
+      "question": "Cuối năm 1974 đầu năm 1975, Bộ Chính trị Trung ương Đảng đề ra chủ trương, kế hoạch giải phóng miền Nam Việt Nam dựa trên cơ sở quan trọng nào?",
+      "target_id": 60
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 45
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 32,
+      "question": "Đọc đoạn tư liệu và trả lời câu hỏi: “Muốn củng cố nền tự do, độc lập, chúng ta cần sức hy sinh phấn đấu của toàn quốc đồng bào; nhưng chúng ta cũng rất cần sự quyên giúp của nhân dân, nhất là những nhà giầu có. Ý nghĩa của Tuần lễ vàng là ở đó” (Hồ Chí Minh toàn tập, tập 4, trang 16).Việc tổ chức thành công Tuần lễ vàng năm 1945 ở Việt Nam đã chứng tỏ điều gì?",
+      "target_id": 32
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 46
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 9,
+      "question": "Văn kiện nào dưới đây được thông qua tại Đại hội đại biểu toàn quốc lần II (2/1951)?",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 47
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 74,
+      "question": "Ngày 8/9/1945, Chủ tịch Hồ Chí Minh kí sắc lệnh gì dưới đây?",
+      "target_id": 74
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 48
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 50,
+      "question": "“…Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa…”. Đoạn trích trong “Lời kêu gọi toàn quốc kháng chiến” của Chủ tịch Hồ Chí Minh đã phản ánh:",
+      "target_id": 50
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 49
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 59,
+      "question": "Nguyên nhân chủ quan cơ bản nhất dẫn đến thắng lợi của cuộc kháng chiến chống Mĩ cứu nước là:",
+      "target_id": 59
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 50
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 33,
+      "question": "Đảng và Chính phủ quyết định kêu gọi toàn dân kháng chiến chống thực dân Pháp vào 12/1946 vì:",
+      "target_id": 33
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 51
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 75,
+      "question": "Đảng ta đã phát động cuộc kháng chiến toàn quốc chống thực dân Pháp xuất phát từ lí do chủ yếu nào?",
+      "target_id": 75
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 52
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 38,
+      "question": "Sách lược đấu tranh chống ngoại xâm của ta trong năm đầu sau Cách mạng tháng Tám chứng tỏ:",
+      "target_id": 38
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 53
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 71,
+      "question": "Phương hướng cách mạng miền Nam trong chiến đấu trong chiến lược “chiến tranh đặc biệt” được Đảng xác định như thế nào?",
+      "target_id": 71
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 54
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 72,
+      "question": "Một trong những nhiệm vụ xuyên suốt của cách mạng miền Bắc từ năm 1960 đến năm 1975 là:",
+      "target_id": 72
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 55
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 58,
+      "question": "Hội nghị Bộ chính trị Trung ương Đảng (9-1953) đề ra kế hoạch Đông - Xuân (1953-1954) với quyết tâm giữ vững quyền chủ động đánh địch trên cả hai mặt trận nào?",
+      "target_id": 58
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 56
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 1,
+      "question": "Chỉ thị “Kháng chiến kiến quốc” (25/11/1945) của Ban Chấp hành Trung ương Đảng xác định kẻ thù chính của ta lúc này là?",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 57
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 5,
+      "question": "Nhiệm vụ của Cách mạng miền Nam Việt Nam sau 1954 là:",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 58
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 73,
+      "question": "Bộ Chính trị Trung ương Đảng đã lựa chọn địa bàn nào là hướng tiến công chủ yếu trong năm 1975?",
+      "target_id": 73
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 59
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 56,
+      "question": "Sự kiện nào sau đây khiến Đảng ta thay đổi chiến lược từ hoà hoãn với Tưởng để chống Pháp sang hòa hoãn với Pháp để đuổi Tưởng?",
+      "target_id": 56
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 60
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 46,
+      "question": "Đông Khê được chọn là nơi mở đầu chiến dịch Biên giới thu - đông năm 1950 của quân dân Việt Nam, vì đó là vị trí:",
+      "target_id": 46
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 61
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 77,
+      "question": "Lời kêu gọi toàn quốc kháng chiến của chủ tịch Hồ Chí Minh (19/12/1946) đã?",
+      "target_id": 77
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 62
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 37,
+      "question": "Thời cơ chiến lược đã đến, ta có điều kiện hoàn thành sớm quyết tâm giải phóng miền Nam… Đó là Nghị quyết nào của Đảng ta?",
+      "target_id": 37
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 63
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 80,
+      "question": "Nguyên tắc quan trọng nhất của Đảng, Chính phủ và nhân dân Việt Nam trong việc kí Hiệp định Sơ bộ (06/3/1946) và Hiệp định Giơnevơ (21/7/1954) là:",
+      "target_id": 80
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 64
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 70,
+      "question": "Hội nghị lần thứ 15 Ban chấp hành Trung ương Đảng (01/1959) đã để lại bài học kinh nghiệm nào cho Đảng trong quá trình lãnh đạo cách mạng Việt Nam?",
+      "target_id": 70
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 65
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 41,
+      "question": "Vì sao Bộ Chính trị Trung ương Đảng lựa chọn Tây Nguyên là hướng tiến công chiến lược đầu tiên trong cuộc Tổng tiến công và nổi dậy Xuân 1975?",
+      "target_id": 41
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 66
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 51,
+      "question": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (1- 1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng là vì:",
+      "target_id": 51
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong2.json",
+        "id": 67
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong2.json",
+      "target_original_id": 64,
+      "question": "Nhận xét nào sau đây là đúng về bản Hiệp định Sơ bộ (6/3/1946)?",
+      "target_id": 64
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 53,
+      "question": "Nội dung của Ba chương trình kinh tế lớn từ năm 1986 là:",
+      "target_id": 52
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 19,
+      "question": "Nội dung nào là một trong những quyết định của kì họp thứ nhất Quốc hội khóa VI nước Việt Nam thống nhất (24/6 đến 3/7/1976)?",
+      "target_id": 19
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 4,
+      "question": "Tại Đại hội lần thứ IX (4-2001), Đảng chủ trương thực hiện nhất quán và lâu dài mô hình kinh tế tổng quát của Việt Nam trong thời kì quá độ đi lên CNXH là:",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 9,
+      "question": "Tên nước Cộng hòa xã hội chủ nghĩa Việt Nam được thông qua tại sự kiện chính trị nào/",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 1,
+      "question": "Hội nghị Hiệp thương chính trị thống nhất đất nước được tổ chức tại Sài Gòn (11-1975) đã:",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 17,
+      "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ đi lên chủ nghĩa xã hội được thông qua tại Đại hội:",
+      "target_id": 17
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 52,
+      "question": "Việc hoàn thành thống nhất đất nước về mặt nhà nước ở Việt Nam (1976) đã:",
+      "target_id": 51
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 6,
+      "question": "Sự kiện nào đánh dấu công cuộc thống nhất đất nước về mặt nhà nước đã hoàn thành?",
+      "target_id": 6
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 60,
+      "question": "Từ sau năm 1975 tới nay, sự kiện nào đã đánh dấu bước ngoặt mới cho sự phát triển của lịch sử dân tộc Việt Nam?",
+      "target_id": 59
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 25,
+      "question": "Nguyện vọng, tình cảm thiêng liêng của nhân dân hai miền Nam – Bắc Việt Nam sau đại thắng mùa Xuân 1975 là:",
+      "target_id": 25
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 40,
+      "question": "Một trong những khó khăn, yếu kém của công cuộc đổi mới từ năm 1986 đến năm 1990 là:",
+      "target_id": 40
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 26,
+      "question": "Trong mục tiêu tổng quát, Nghị quyết Đại hội lần thứ XII đã thống nhất cần: Đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; phát triển kinh tế nhanh, bền vững, phấn đấu sớm đưa nước ta…",
+      "target_id": 26
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 27,
+      "question": "Nội dung nào KHÔNG nói lên ý nghĩa của việc hoàn thành thống nhất về mặt Nhà nước sau đại thắng mùa Xuân 1975?",
+      "target_id": 27
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 36,
+      "question": "Một trong những quan điểm được đề ra trong Chiến lược phát triển kinh tế - xã hội 2011 - 2020?",
+      "target_id": 36
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 41,
+      "question": "Những thành tựu Việt Nam đạt được trong việc thực hiện kế hoạch 5 năm 1986-1990 chứng tỏ điều gì?",
+      "target_id": 41
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 14,
+      "question": "Sự kiện nào là quan trọng nhất trong quá trình thống nhất đất nước về mặt nhà nước sau năm 1975?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 63,
+      "question": "Phát biểu nào sau đây không đúng về đường lối đổi mới trên lĩnh vực chính trị:",
+      "target_id": 62
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 21,
+      "question": "Vì sao nói đổi mới đất nước là một tất yếu khách quan.",
+      "target_id": 21
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 23,
+      "question": "Đại hội nào của Đảng khẳng định: Tư tưởng Hồ Chí Minh không chỉ là kết quả của sự vận dụng sáng tạo mà còn phát triển  sáng tạo chủ nghĩa Mác - Lênin?",
+      "target_id": 23
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 37,
+      "question": "Năm 1986, Đảng và Nhà nước Việt Nam tiến hành đổi mới đất nước nhằm:",
+      "target_id": 37
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 29,
+      "question": "Thành tựu quan trọng nhất trong bước đầu thực hiện công cuộc đổi mới (12-1986) là:",
+      "target_id": 29
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 33,
+      "question": "Văn kiện Đại hội XIII định hướng bảo vệ Tổ quốc giai đoạn 2021-2030 như thế nào?",
+      "target_id": 33
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 47,
+      "question": "Nhận định nào đúng về Đại hội đại biểu toàn quốc lần thứ VI của Đảng?",
+      "target_id": 46
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 11,
+      "question": "Về công tác xây dựng Đảng nhiệm kỳ 2021 – 2026, Nghị quyết Đại hội XIII của Đảng xác định có bao nhiêu nhiệm vụ trọng tâm và giải pháp đột phá?",
+      "target_id": 11
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 46,
+      "question": "Đâu là điểm chung trong quyết định của Quốc hội khóa VI và Quốc Hội khóa I?",
+      "target_id": 45
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 61,
+      "question": "Đâu là nhận xét đúng về Cương lĩnh 2011 của Đảng?",
+      "target_id": 60
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 34,
+      "question": "So với Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam (1991), Cương lĩnh bổ sung phát triển năm 2011 nêu thêm đặc trưng của chủ nghĩa xã hội mà nhân dân Việt Nam xây dựng là:",
+      "target_id": 34
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 2,
+      "question": "Nội dung nào là một trong những quyết định của kì họp thứ nhất Quốc hội khóa VI nước Việt Nam thống nhất (24/6 - 3/7/1976)?",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 20,
+      "question": "Trong đường lối đổi mới đất nước (12-1986), Đảng Cộng sản Việt Nam xác định trọng tâm của công cuộc đổi mới là:",
+      "target_id": 20
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 18,
+      "question": "Đường lối đổi mới được thông qua lần đầu tiên tại:",
+      "target_id": 18
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 31
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 16,
+      "question": "Đại hội nào của Đảng được gọi là Đại hội “Trí tuệ- đổi mới, dân chủ - kỉ cương - đoàn kết”.",
+      "target_id": 16
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 7,
+      "question": "Đại hội Đại biểu toàn quốc lần thứ IV của Đảng (12/1976) đề ra đường lối:",
+      "target_id": 7
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 33
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 5,
+      "question": "Sau ngày đất nước thống nhất 1975, các kì Đại hội Đảng sẽ được tổ chức ở đâu?",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 34
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 39,
+      "question": "Nguyên nhân khách quan nào sau đây thúc đẩy Đảng và Nhà nước ta phải tiến hành đổi mới?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 35,
+      "question": "“Việt Nam là bạn, đối tác tin cậy của các nước trong cộng đồng quốc tế, tham gia tích cực vào tiến trình hợp tác quốc tế và khu vực” là chủ trương của đại hôi X trên lĩnh vực nào?",
+      "target_id": 35
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 36
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 50,
+      "question": "Tại đại hội lần thứ VI (12-1986) Đảng tổng kết một trong nhữngg bài học kinh nghiệm rút ra trong toàn bộ hoạt động của mình là Đảng cần phải quán triệt tư tưởng:",
+      "target_id": 49
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 37
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 28,
+      "question": "Cho các dữ liệu sau:1. Hội nghị lần thứ 24 của Đảng đề ra nhiệm vụ hoàn thành thống nhất đất nước về mặt nhà nước.2. Hội nghị Hiệp thương chính trị thống nhất đất nước tổ chức tại Sài Gòn.3. Quốc hội khóa VI nước Việt Nam thống nhất họp kì đầu tiên tại Hà Nội.Sắp xếp các dữ liệu theo thứ tự thời gian thể hiện quá trình thống nhất đất nước về mặt nhà nước.”",
+      "target_id": 28
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 38
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 31,
+      "question": "Nội dung đổi mới về kinh tế ở Việt Nam (12-1986) và Chính sách kinh tế mới (NEP, 1921) ở nước Nga có điểm tương đồng là:",
+      "target_id": 31
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 39
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 44,
+      "question": "Thành tựu nổi bật về lương thực-thực phẩm trong kế hoạch Nhà nước 5 năm 1986-1990 ở Việt Nam là gì?",
+      "target_id": 43
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 40
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 13,
+      "question": "Đại hội XIII nhận định chung về tình hình đất nước sau 35 năm đổi mới:",
+      "target_id": 13
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 41
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 3,
+      "question": "Hội nghị lần thứ 24 Ban chấp hành Trung ương Đảng Lao Động Việt Nam (9/1975) đã đề ra nhiệm vụ gì?",
+      "target_id": 3
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 42
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 22,
+      "question": "Tình hình thế giới và trong nước những năm 80 của thế kỉ XX đã đặt ra yêu cầu cấp bách nào đối với Việt Nam?",
+      "target_id": 22
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 43
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 38,
+      "question": "Sau khi cuộc kháng chiến chống Mĩ cứu nước kết thúc, yếu tố nào còn tồn tại trái với nguyện vọng, tình cảm thiêng liêng của nhân dân Việt Nam?",
+      "target_id": 38
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 44
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 30,
+      "question": "Tinh thần gì được phát huy qua hai cuộc Tổng tuyển cử bầu Quốc hội năm 1946 và 1976?",
+      "target_id": 30
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 45
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 45,
+      "question": "“Đoàn kết – Dân chủ – Kỷ cương – Sáng tạo – Phát triển” là gì của Đại hội XIII của Đảng?",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 46
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 62,
+      "question": "Trong 15 năm (1986-2000) thực hiện đường lối đổi mới, những thành tựu về kinh tế- xã hội mà người Việt Nam đạt được có ý nghĩa như thế nào?",
+      "target_id": 61
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 47
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 51,
+      "question": "Bài học kinh nghiệm lớn nhất được rút ra từ thắng lợi của cuộc Tổng tuyển cử bầu Quốc hội khóa I và khóa VI ở nước ta là gì?",
+      "target_id": 50
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 48
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 8,
+      "question": "Đại hội nào coi nông nghiệp là mặt trận hàng đầu?",
+      "target_id": 8
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 49
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 15,
+      "question": "Khẩu hiệu “Đoàn kết - Dân chủ - Kỉ cương - Đổi mới” lần đầu tiên xuất hiện tại:",
+      "target_id": 15
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 50
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 42,
+      "question": "Lần đầu tiên, Đại hội đại biểu toàn quốc lần thứ V (3/1982) của Đảng xác định thời kì quá độ đi lên CNXH ở Việt Nam là khó khăn, phức tạp, lâu dài, phải trải qua:",
+      "target_id": 42
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 51
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 24,
+      "question": "Nội dung nào không nằm trong đường lối đổi mới về kinh tế của Đảng Cộng sản Việt Nam từ Đại hôi VI (12/1986).",
+      "target_id": 24
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 52
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 10,
+      "question": "Khoán 100 đã ra đời sau bước đột phát nào của Đảng về kinh tế?",
+      "target_id": 10
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 53
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 12,
+      "question": "Nhận định nào đúng về ý nghĩa của Đại hội đại biểu toàn quốc lần thứ VI của Đảng cộng sản Việt Nam (12/1986)?",
+      "target_id": 12
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 54
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 48,
+      "question": "Vấn đề hoàn thành thống nhất đất nước về mặt Nhà nước ở Việt Nam sau đại thắng mùa Xuân 1975 trở nên cấp thiết do:",
+      "target_id": 47
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 55
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 59,
+      "question": "Kế hoạch nhà nước 5 năm (1976-1980) nhân dân Việt Nam là: vừa xây dựng chủ nghĩa xã hội vừa:",
+      "target_id": 58
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 56
+      },
+      "action": "add",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "question": "Phát biểu ý kiến của anh (chị) về nhận định sau: “thống nhất đất nước vừa là nguyện vọng tha thiết bậc nhất của nhân dân, vừa là quy luật khách quan của lịch sử Việt Nam”?",
+      "target_id": 67
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuong3.json",
+        "id": 57
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+      "target_original_id": 32,
+      "question": "Đâu là nhận xét đúng về chủ trương mở rộng, đa dạng hoá và đa phương hoá quan hệ đối ngoại của Đảng?",
+      "target_id": 32
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 4,
+      "question": "Là một ngành của khoa học lịch sử, lịch sử Đảng có các chức năng của khoa học lịch sử đồng thời có chức năng nổi bật là:",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 2,
+      "question": "Đối tượng nghiên cứu của Khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 3,
+      "question": "Khoa học lịch sử Đảng có mấy nhiệm vụ trọng tâm:",
+      "target_id": 3
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 1,
+      "question": "Một trong những nhiệm vụ hàng đầu khi nghiên cứu khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 6,
+      "question": "Trong phương pháp nghiên cứu, học tập môn học Lịch sử Đảng Cộng sản Việt Nam cần phải dựa trên phương pháp luận khoa học Mácxít, đồng thời phải nắm vững chủ nghĩa nào dưới đây để xem xét và nhận thức lịch sử một cách khách quan, trung thực và đúng quy luật?",
+      "target_id": 6
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 5,
+      "question": "Cần phải coi trọng phương pháp tổng kết thực tiễn lịch sử gắn với nghiên cứu lý luận trong nghiên cứu lịch sử Đảng để:",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 9,
+      "question": "Nghiên cứu, học tập lịch sử Đảng cần quán triệt tính đảng và tính khoa học. Vậy “tính khoa học” trong nghiên cứu lịch sử Đảng là gì?",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 10,
+      "question": "Nghiên cứu, học tập lịch sử Đảng cần quán triệt tính đảng và tính khoa học. Vậy “tính đảng” là gì?",
+      "target_id": 10
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 7,
+      "question": "Việc tiến hành thảo luận, trao đổi các vấn đề do giảng viên đưa ra để có thể hiểu rõ hơn nội dung của môn học lịch sử Đảng Cộng sản Việt Nam thì được gọi là:",
+      "target_id": 7
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 8,
+      "question": "Trong nghiên cứu lịch sử Đảng, khi xem xét, đối chiếu các hiện tượng lịch sử trong hình thức tổng quát nhằm vạch ra bản chất, quy luật trong sự vận động của sự vật thì đó là phương pháp nghiên cứu nào?",
+      "target_id": 8
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 12,
+      "question": "Đảng lãnh đạo cách mạng giải phóng dân tộc, xây dựng đất nước bằng…",
+      "target_id": 12
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 14,
+      "question": "Bản cương lĩnh đầu tiên của Đảng Cộng sản Việt Nam ra đời năm bao nhiêu?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 13,
+      "question": "Điền vào chỗ trống: “Đảng lấy chủ nghĩa Mác - Lênin, … làm nền tảng tư tưởng, kim chỉ nam cho hành động”",
+      "target_id": 13
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 15,
+      "question": "Năm 1933, tác phẩm “Sơ thảo lịch sử phong trào Đông Dương” là bản nghiên cứu tổng hợp đầu tiên về lịch sử Đảng. Tác phẩm này của ai?",
+      "target_id": 15
+    },
+    {
+      "source": {
+        "file": "MOT/LSDCS/chuongnhapmon.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/intro.json",
+      "target_original_id": 11,
+      "question": "Tại sao khi nghiên cứu khoa học lịch sử Đảng Cộng sản Việt Nam lại cần phải nhận thức và vận dụng chủ nghĩa duy vật lịch sử?",
+      "target_id": 11
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 30,
+      "question": "Thuật ngữ “tư tưởng Hồ Chí Minh” được dùng theo nghĩa nào?",
+      "target_id": 29
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 13,
+      "question": "Khái niệm Tư tưởng Hồ Chí Minh đã chỉ ra nội dung nào sau đây?",
+      "target_id": 13
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 28,
+      "question": "Luận điểm: “Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động” được nêu ra tại Văn kiện Đại hội lần thứ mấy của Đảng?",
+      "target_id": 27
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 1,
+      "question": "Luận điểm: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, là kết quả của sự vận dụngvà phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại” được nêu ra tại Văn kiện Đại hội lần thứ mấy của Đảng?",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 35,
+      "question": "Tư tưởng Hồ Chí Minh có vị trí như thế nào trong hệ thống tư tưởng Đảng Cộng sản Việt Nam?",
+      "target_id": 34
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 34,
+      "question": "Phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+      "target_id": 33
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 15,
+      "question": "Đối tượng nghiên cứu của Tư tưởng Hồ Chí Minh là gì?",
+      "target_id": 15
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 37,
+      "question": "Một trong những phương pháp quan trọng khi nghiên cứu tư tưởng Hồ Chí Minh là?",
+      "target_id": 36
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 17,
+      "question": "Học tập môn Tư tưởng Hồ Chí Minh có ý nghĩa như thế nào đối với sinh viên?",
+      "target_id": 17
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 36,
+      "question": "Mục đích tư tưởng Hồ Chí Minh là gì?",
+      "target_id": 35
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 40,
+      "question": "Luận điểm: “Có kinh nghiệm mà không có lý luận, cũng như một mắt sáng, một mắt mờ” của Hồ Chí Minh nói lên điều gì?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 2,
+      "question": "Khái niệm tư tưởng Hồ Chí Minh được Đảng ta chính thức sử dụng vào thời gian nào?",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 39,
+      "question": "Tính đảng trong nguyên tắc phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+      "target_id": 38
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 41,
+      "question": "Theo Hồ Chí Minh, học chủ nghĩa Mác- Lênin là để làm gì?",
+      "target_id": 40
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 46,
+      "question": "Hồ Chí Minh đã tiếp thu được giá trị tư tưởng nào sau đây trong Đại cách mạng Pháp 1789?",
+      "target_id": 45
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 43,
+      "question": "Khi thực dân Pháp xâm lược Việt Nam, mâu thuẫn cơ bản chi phối đời sống xã hội Việt Nam lúc bấy giờ là mâu thuẫn nào?",
+      "target_id": 42
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 50,
+      "question": "Một trong những giá trị của văn hoá phương Tây được Hồ Chí Minh tiếp thu góp phần hình thành tư tưởng của Người là:",
+      "target_id": 49
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 4,
+      "question": "Nguyễn Tất Thành lên con tàu Amiran Latusơ Tơrơvin để ra đi tìm đường cứu nước tại đâu? Vào thời gian nào?",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 42,
+      "question": "Cách mạng tháng Mười Nga diễn ra năm nào?",
+      "target_id": 41
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 27,
+      "question": "Nguyễn Ái Quốc gửi “Bản yêu sách của nhân dân An Nam” tới Hội nghị Vécxây, đòi chính phủ Pháp thừa nhận các quyền tự do, dân chủ và bình đẳng của nhân dân Việt Nam vào thời gian nào?",
+      "target_id": 26
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 49,
+      "question": "Chí sĩ yêu nước Phan Bội Châu khởi xướng phong trào nào sau đây?",
+      "target_id": 48
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 53,
+      "question": "Hồ Chí Minh đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa của Lênin vào thời gian nào?",
+      "target_id": 52
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 52,
+      "question": "Đầu năm 1930. Tại Hương Cảng, Trung Quốc, Hồ Chí Minh đã chủ trì Hội nghị sáng lập tổ chức nào sau đây?",
+      "target_id": 51
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 51,
+      "question": "Một trong những nhân tố chủ quan hình thành nên tư tưởng Hồ Chí Minh là?",
+      "target_id": 50
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 22,
+      "question": "Trong sự hình thành và phát triển tư tưởng Hồ Chí Minh, thời kỳ trước năm 1911 có ý nghĩa như thế nào?",
+      "target_id": 22
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 56,
+      "question": "Sự ra đời của Đảng Cộng sản Việt Nam với Cương lĩnh chính trị đầu tiên của Đảng có ý nghĩa như thế nào đối với cách mạng Việt Nam?",
+      "target_id": 55
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 48,
+      "question": "Luận điểm: “Luận cương của V. I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đày đau khổ? Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng của chúng ta” được trích từ tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 47
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 55,
+      "question": "Nguyễn Tất Thành lấy tên Nguyễn Ái Quốc vào thời gian nào?",
+      "target_id": 54
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 57,
+      "question": "Tác phẩm “Bản án chế độ thực dân Pháp của Hồ Chí Minh được xuất bản năm nào”?",
+      "target_id": 56
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 31,
+      "question": "Khái niệm tư tưởng Hồ Chí Minh: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi” được nêu ra tại Văn kiện Đại hội lần thứ mấy của Đảng?",
+      "target_id": 30
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 31
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 45,
+      "question": "Đặc điểm nổi bật của thực tiễn thế giới cuối thế kỷ XIX đầu thế kỷ XX là gì?",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 21,
+      "question": "Giai đoạn vượt qua khó khăn thử thách, giữ vững đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo là giai đoạn nào?",
+      "target_id": 21
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 33
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 12,
+      "question": "Cơ sở lý luận nào có vai trò quyết định tới việc hình thành tư tưởng Hồ Chí Minh?",
+      "target_id": 12
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 34
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 54,
+      "question": "Nguyễn Ái Quốc hoạt động tại Quảng Châu, Trung Quốc vào thời gian nào?",
+      "target_id": 53
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 47,
+      "question": "Đối với Hồ Chí Minh, ưu điểm lớn nhất trong chủ nghĩa Mác - Lênin là gì?",
+      "target_id": 46
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 36
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 58,
+      "question": "Thời kỳ hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam là thời kỳ nào?",
+      "target_id": 57
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 37
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 23,
+      "question": "Luận điểm: “Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin” được thể hiện trong tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 23
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 38
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 24,
+      "question": "Luận điểm: “Toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới\" được thể hiện trong tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 24
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 39
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 11,
+      "question": "Giá trị truyền thống nào là cơ sở quan trọng nhất giúp Hồ Chí Minh xây dựng hệ thống quan điểm của mình?",
+      "target_id": 11
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 40
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 16,
+      "question": "Có mấy phương pháp cụ thể khi nghiên cứu Tư tưởng Hồ Chí Minh?",
+      "target_id": 16
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 41
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 14,
+      "question": "Khái niệm tư tưởng HCM bao gồm mấy nội dung?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 42
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 20,
+      "question": "Tư tưởng Hồ Chí Minh có ý nghĩa như thế nào đối với sự phát triển tiến bộ của nhân loại?",
+      "target_id": 20
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 43
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 44,
+      "question": "Cơ sở hình thành tư tưởng HCM gồm những cơ sở nào?",
+      "target_id": 43
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 44
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 38,
+      "question": "Có bao nhiêu nguyên tắc và quan điểm phương pháp luận trong nghiên cứu tư tưởng HCM?",
+      "target_id": 37
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 45
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 26,
+      "question": "Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy giai đoạn?",
+      "target_id": 25
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 46
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 31,
+      "question": "Khái niệm tư tưởng Hồ Chí Minh: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi” được nêu ra tại Văn kiện Đại hội lần thứ mấy của Đảng?",
+      "target_id": 30
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 47
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 32,
+      "question": "Khái niệm tư tưởng Hồ Chí Minh được Đảng Cộng sản Việt Nam nêu ra hoàn chỉnh nhất đến nay tại Đại hội lần thứ mấy?",
+      "target_id": 31
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 48
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 33,
+      "question": "Nội dung cơ bản của Hồ Chí Minh về hợp tác quốc tế là?",
+      "target_id": 32
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 49
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 29,
+      "question": "Luận điểm: “Tư tưởng Hồ Chí Minh chính là kết quả sự vận dụng sáng tạo chủ nghĩa Mác Lênin trong điều kiện cụ thể của nước ta và trong thực tế tư tưởng Hồ Chí Minh đã trở thành một tài sản tinh thần quý báu của Đảng ta và của cả dân tộc” được nêu ra tại Văn kiện Đại hội lần thứ mấy của Đảng?",
+      "target_id": 28
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 50
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 19,
+      "question": "Tư tưởng Hồ Chí Minh có ý nghĩa như thế nào đối với sự phát triển tiến bộ của nhân loại?",
+      "target_id": 19
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 51
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 3,
+      "question": "“Hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới” thuộc giai đoạn nào trong quá trình hình thành và phát triển tư tưởng HCM?",
+      "target_id": 3
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 52
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 5,
+      "question": "“Hình thành tư tưởng cứu nước, giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản” thuộc giai đoạn nào trong quá trình hình thành và phát triển tư tưởng HCM?",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 53
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 7,
+      "question": "“Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi sáng cho sự nghiệp cách mạng của Đảng và nhân dân ta” thuộc giai đoạn nào trong quá trình hình thành và phát triển tư tưởng HCM?",
+      "target_id": 7
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 54
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 8,
+      "question": "Giai đoạn nào là thời kỳ phương hướng, mục tiêu cách mạng giải phóng dân tộc Việt Nam được từng bước cụ thể hóa, thể hiện rõ trong Cương lĩnh chính trị đầu tiên?",
+      "target_id": 8
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 55
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 9,
+      "question": "Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn độc lập khai sinh ra nước Việt Nam dân chủ cộng hòa vào ngày tháng năm nào?",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 56
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 10,
+      "question": "Mục tiêu và con đường cách mạng trong Cương lĩnh chính trị đầu tiên của Đảng là gì?",
+      "target_id": 10
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 57
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 14,
+      "question": "Khái niệm Tư tưởng Hồ Chí Minh bao gồm mấy nội dung?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_12.json",
+        "id": 58
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong1+2.json",
+      "target_original_id": 17,
+      "question": "Học tập môn Tư tưởng Hồ Chí Minh có ý nghĩa như thế nào đối với sinh viên?",
+      "target_id": 17
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 71,
+      "question": "Theo quan điểm Hồ Chí Minh, chủ nghĩa xã hội thuộc giai đoạn phát triển nào của hình thái kinh tế - xã hội Cộng sản chủ nghĩa?",
+      "target_id": 71
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 43,
+      "question": "Hình thức của bạo lực cách mạng là gì?",
+      "target_id": 43
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 45,
+      "question": "Theo tư tưởng Hồ Chí Minh, độc lập dân tộc bao gồm mấy nội dung cơ bản?",
+      "target_id": 45
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 42,
+      "question": "Theo tư tưởng Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải do ai lãnh đạo?",
+      "target_id": 42
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 48,
+      "question": "Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc dưa nền tảng nào?",
+      "target_id": 48
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 19,
+      "question": "Theo quan điểm Hồ Chí Minh, có mấy nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ?",
+      "target_id": 19
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 50,
+      "question": "Theo Hồ Chí Minh, mục tiêu về kinh tế của chủ nghĩa xã hội ở Việt Nam là gì?",
+      "target_id": 50
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 63,
+      "question": "Theo quan điểm Hồ Chí Minh, mối quan hệ giữa độc lập dân tộc và chủ ngĩa xã hội được thể hiện như thế nào?",
+      "target_id": 63
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 52,
+      "question": "Theo Hồ Chí Minh, đặc điểm lớn nhất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+      "target_id": 52
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 56,
+      "question": "Theo tư tưởng Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
+      "target_id": 56
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 9,
+      "question": "Vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc gắn liền với chủ nghĩa xã hội trong sự nghiệp cách mạng Việt Nam giai đoạn hiện nay, chúng ta cần phát huy sức mạnh của yếu tố nào sau đây?",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 57,
+      "question": "Luận điểm: “Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản” nói lên nội dung gì?",
+      "target_id": 57
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 67,
+      "question": "Khi nghiên cứu về cách mạng tư sản Mỹ (1776) và cách mạng tư sản Pháp (1789), Hồ Chí Minh xác định đó là những cuộc cách mạng như thế nào?",
+      "target_id": 67
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 65,
+      "question": "Theo Hồ chí Minh, cách mạng giải phóng dân tộc có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc, vì:",
+      "target_id": 65
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 58,
+      "question": "“Bất kì đàn ông, đàn bà, bất kì người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ Quốc”. Luận diểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 58
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 6,
+      "question": "Đảng Cộng sản Việt Nam ra đời vào ngày, tháng, năm nào, tại đâu?",
+      "target_id": 6
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 33,
+      "question": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam phải lấy học thuyết nào làm nền tảng?",
+      "target_id": 33
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 5,
+      "question": "Theo tư tưởng Hồ Chí Minh, đảng là đạo đức có nghĩa là:",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 2,
+      "question": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời dựa quy luật nào?",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 23,
+      "question": "Theo Hồ Chí Minh, để có nhà nước trong sạch, vững mạnh, cần phải làm gì?",
+      "target_id": 23
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 27,
+      "question": "Một trong những đặc điểm của nhà nước pháp quyền theo Hồ Chí Minh là:",
+      "target_id": 27
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 22,
+      "question": "Quốc hội khóa I nước Việt Nam dân chủ cộng hòa họp phiên đầu tiên vào ngày bao nhieu?",
+      "target_id": 22
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 28,
+      "question": "Một trong những nguyên tắc hoạt động của Đảng theo Hồ Chí Minh, đó là:",
+      "target_id": 28
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 17,
+      "question": "Đảng ta có tên gọi là Đảng Lao động Việt Nam từ khi nào?",
+      "target_id": 17
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 82,
+      "question": "“Đoàn kết là một truyền thống cực kỳ quý báu của Đảng và của dân ta. Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình”. Câu viết trên đưuọc trích trong tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 82
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 46,
+      "question": "Theo Hồ Chí Minh, đặc trưng nổi bật về mặt kinh tế của chủ nghĩa xã hội là gì?",
+      "target_id": 46
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 68,
+      "question": "Theo tư tưởng Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải đi theo con đường cách mạng nào?",
+      "target_id": 68
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 54,
+      "question": "Theo Hồ Chí Minh, mục tiêu về quan hệ xã hội của chủ nghĩa xã hội ở Việt Nam được thể hiện như thế nào?",
+      "target_id": 54
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 49,
+      "question": "Theo Hồ Chí Minh, mục tiêu về chính trị của chủ nghĩa xã hội ở Việt Nam là gì?",
+      "target_id": 49
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 62,
+      "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ lên chủ nghĩa xã hội, chúng ta cần thực hiện những nhiệm vụ gì?",
+      "target_id": 62
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 31
+      },
+      "action": "add",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "question": "Chọn đáp án trả lời đúng cho câu hỏi: Điều mong muốn cuối cùng của Hồ Chí Minh được nêu trong Di chúc của Chủ tịch Hồ Chí Minh là gì?",
+      "target_id": 83
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 60,
+      "question": "“Công nông là gốc cách mạng, còn học trò, nhà buôn nhỏ, điền chủ nhỏ là bầu bạn cách mệnh công nông” được Hồ Chí minh đề cập đến điều gì?",
+      "target_id": 60
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 33
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 70,
+      "question": "Theo Hồ Chí Minh, mục đích hoạt động của Đảng là gì?",
+      "target_id": 70
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 34
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 26,
+      "question": "Chọn đáp án trả lời đúng cho câu hỏi: Những căn bệnh nào trong bộ máy nhà nước mà Hồ Chí Minh gọi là “giặc nội xâm”?",
+      "target_id": 26
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 40,
+      "question": "Nhà nước của nhân dân theo tư tưởng Hồ Chí Minh nghĩa là:",
+      "target_id": 40
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 36
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 29,
+      "question": "Theo tư tưởng Hồ Chí Minh, luận điểm: Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước là:",
+      "target_id": 29
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 37
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 25,
+      "question": "Ở cương vị chủ tịch nước, Hồ Chí Minh đã ký bao nhiêu đạo luật để xây dựng nền pháp lý ở Việt Nam",
+      "target_id": 25
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 38
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 31,
+      "question": "Khi mới thành lập, Đảng ta có tên gọi là gì?",
+      "target_id": 31
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 39
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 39,
+      "question": "Theo Hồ Chí Minh, trong công tác xây dựng nhà nước cần xác định rõ cơ chế phân công, phối hợp thi hành quyền lực giữa các cơ quan nào?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 40
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 75,
+      "question": "Theo tư tưởng Hồ Chí Minh, độc lập dân tộc phải gắn với những nội dung nào sau đây?",
+      "target_id": 75
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 41
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 69,
+      "question": "Theo tư tưởng Hồ Chí Minh, động lực quyết định nhất của chủ nghĩa xã hội là gì?",
+      "target_id": 69
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 42
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 73,
+      "question": "“Trong thế giới bây giờ chỉ có cách mệnh Nga là đã thành công và thành công đến nơi…”. Luận điểm này của Hồ Chí Minh khẳng định điều gì?",
+      "target_id": 73
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 43
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 34,
+      "question": "Mục tiêu và con đường cách mạng Hồ Chí Minh đã lựa chọn là gì?",
+      "target_id": 34
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 44
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 53,
+      "question": "Theo Hồ Chí Minh, đặc điểm nổi bật trong quan hệ xã hội của chủ nghĩa xã hội là gì?",
+      "target_id": 53
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 45
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 66,
+      "question": "Luận điểm: “Tôi chỉ có một sự ham muốn, ham muốn tột bậc là làm sao cho nước ta được hoàn toàn độc lập, dân ta hoàn toàn được tự do, đồng bào ai cũng có cơm ăn, áo mặc, ai cũng dược học hành” được Hồ Chí Minh nói vào thời gian nào?",
+      "target_id": 66
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 46
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 36,
+      "question": "Theo tư tưởng Hồ Chí Minh, nhà nước vì dân là nhà nước?",
+      "target_id": 36
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 47
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 15,
+      "question": "Luận điểm: “Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân” được trích từ tác phẩm nào của Hồ chí Minh?",
+      "target_id": 15
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 48
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 74,
+      "question": "Theo Hồ Chí Minh, một trong những nguyên tắc tổ chức và sinh hoạt Đảng cơ bản là gì?",
+      "target_id": 74
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 49
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 37,
+      "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam phải lấy chủ nghĩa Mác - Lênin “làm cốt”, nghĩa là:",
+      "target_id": 37
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 50
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 12,
+      "question": "Quan điểm: “Đảng ta là đạo đức, là văn minh” được Hồ Chí Minh trình bày trong tác phẩm nào?",
+      "target_id": 12
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 51
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 38,
+      "question": "Theo quan điểm Hồ Chí Minh, nhà nước ta mang bản chất của:",
+      "target_id": 38
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 52
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 21,
+      "question": "Luận điểm: “Nước Việt Nam là một nước dân chủ cộng hoà. Tất cả quyền binh trong nước là của toàn thể nhân dân Việt Nam, không phân biệt nòi giống, gái trai, giàu nghèo, giai cấp, tôn giáo” được trích trong tác phẩm nào?",
+      "target_id": 21
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 53
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 18,
+      "question": "Theo Hồ Chí Minh, mối quan hệ giữa cách mạng giải phóng dân tộc và cách mạng vô sản ở chính quốc được thể hiện như thế nào?",
+      "target_id": 18
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 54
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 61,
+      "question": "Theo Hồ Chí Minh, để đảm bảo độc lập dân tộc gắn liền với chủ nghĩa xã hội, phải dựa trên những điều kiện nào?",
+      "target_id": 61
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 55
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 59,
+      "question": "Chủ tịch Hồ Chí Minh ra lời kêu gọi toàn quốc kháng chiến “Thà hy sinh tất cả chứ không chịu mất nước, không chịu làm nô lệ” vào thời điểm nào?",
+      "target_id": 59
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 56
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 20,
+      "question": "“Việc gì lợi cho dân, ta phải hết sức làm. Việc gì hại đến dân, ta phải hết sức tránh. Chúng ta phải yêu dân, kính dân thì dân mới yêu ta, kính ta” Những câu trên trích từ bài viết nào của Hồ Chí Minh?",
+      "target_id": 20
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 57
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 30,
+      "question": "Theo tư tưởng Hồ Chí Minh, “dân là chủ” có nghĩa là:",
+      "target_id": 30
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 58
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 41,
+      "question": "Theo Hồ Chí Minh, đặc trưng về chính trị của chủ nghĩa xã hội là gì?",
+      "target_id": 41
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 59
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 11,
+      "question": "Một nhà nước pháp quyền theo Hồ Chí Minh phải là:",
+      "target_id": 11
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 60
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 4,
+      "question": "Hồ Chí Minh khẳng định: Đảng cộng sản giống như:",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 61
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 64,
+      "question": "Hồ Chí Minh khẳng định: Chỉ có trong chế độ xã hội chủ nghĩa, con người mới được thực hiện điều gì?",
+      "target_id": 64
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 62
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 8,
+      "question": "Theo Hồ Chí Minh, nền văn hóa của chủ nghĩa xã hội ở Việt Nam có tính chất như thế nào?",
+      "target_id": 8
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 63
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 10,
+      "question": "Vận dụng tư tưởng Hồ Chí Minh về độc lập dân tộc gắn liền với chủ nghĩa xã hội trong sự nghiệp cách mạng Việt Nam giai đoạn hiện nay, chúng ta phải thực hiện nội dung nào sau đây?",
+      "target_id": 10
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 64
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 13,
+      "question": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là Đảng của:",
+      "target_id": 13
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 65
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 14,
+      "question": "Quan điểm: “Chính vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam” được Hồ Chí Minh trình bày trong tác phẩm nào?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 66
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 16,
+      "question": "Luận điểm: “Trước hết phải có Đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi...” được trích từ tác phẩm nào của Hồ chí Minh?",
+      "target_id": 16
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 67
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 24,
+      "question": "Theo Hồ Chí Minh, chủ thể xây dựng chủ nghĩa xã hội là ai?",
+      "target_id": 24
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 68
+      },
+      "action": "add",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "question": "Theo tư tưởng Hồ Chí Minh, “dân làm chủ” có nghĩa là:",
+      "target_id": 84
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 69
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 47,
+      "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc phải dựa trên lực lượng nào?",
+      "target_id": 47
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 70
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 51,
+      "question": "Theo Hồ Chí Minh, mục tiêu về văn hóa của chủ nghĩa xã hội ở Việt Nam là gì?",
+      "target_id": 51
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 71
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 55,
+      "question": "Một trong những nguyên tắc hoạt động của Đảng theo Hồ Chí Minh, đó là:",
+      "target_id": 55
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 72
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 44,
+      "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc cần tiến hành bằng phương pháp nào?",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 73
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 76,
+      "question": "Năm 1919, thay mặt những người Việt Nam yêu nước tại Pháp, Hồ Chí Minh gửi tới Hội nghị Véc-xây văn bản nào?",
+      "target_id": 76
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 74
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 77,
+      "question": "Nội dung cơ bản của Bản yêu sách của nhân dân An Nam của Nguyễn Ái Quốc gửi tới Hội nghị Vecxay (Pháp) là?",
+      "target_id": 77
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 75
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 78,
+      "question": "Theo tư tưởng Hồ Chí Minh, một Đảng văn minh có nghĩa là:",
+      "target_id": 78
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 76
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 79,
+      "question": "Theo Hồ Chí Minh, bản chất giai cấp công nhân Nhà nước Việt Nam thống nhất với yếu tố nào?",
+      "target_id": 79
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 77
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_reviewed_option_variations",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 80,
+      "question": "Theo Hồ Chí Minh, nhà nước pháp quyền là nhà nước như thế nào?",
+      "target_id": 80
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 78
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 81,
+      "question": "Có mấy điều kiện bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+      "target_id": 81
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 79
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 72,
+      "question": "Có mấy đặc trưng cơ bản của xã hội xã hội chủ nghĩa?",
+      "target_id": 72
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 80
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 1,
+      "question": "Theo tư tưởng Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi thì phải?",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 81
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 3,
+      "question": "Quy luật hình thành Đảng Cộng sản Việt Nam khác gì so với quy luật hình thành Đảng Cộng sản trên thế giới?",
+      "target_id": 3
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_34.json",
+        "id": 82
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+      "target_original_id": 39,
+      "question": "Theo Hồ Chí Minh, trong công tác xây dựng nhà nước cần xác định rõ cơ chế phân công, phối hợp thi hành quyền lực giữa các cơ quan nào?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 2,
+      "question": "Theo tư tưởng Hồ Chí Minh, đoàn két quốc tế dựa trên nguyên tắc nào sau đây?",
+      "target_id": 2
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 16,
+      "question": "Nền tảng của khối đại đoàn kết toàn dân tộc được Hồ Chí Minh xác định là những giai cấp, tầng lớp nào?",
+      "target_id": 16
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 73,
+      "question": "Theo Hồ Chí Minh, đại đoàn kết dân tộc có ý nghĩa thế nào trong sự nghiệp cách mạng?",
+      "target_id": 73
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 74,
+      "question": "Năm 1941, Mặt trận dân tộc thống nhất có tên gọi là gì?",
+      "target_id": 74
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 7,
+      "question": "Theo Hồ Chí Minh, hình thức tổ chức của khối đại đoàn kết dân tộc là gì?",
+      "target_id": 7
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 69,
+      "question": "Theo Hồ Chí Minh, sự cần thiết thực hiện đoàn kết quốc tế xuất phát từ lý do nào sau đây?",
+      "target_id": 69
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 1,
+      "question": "Theo Hồ Chí Minh, lực lượng đoàn kết quốc tế bao gồm?",
+      "target_id": 1
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 75,
+      "question": "Theo Hồ Chí Minh, sức mạnh của dân tộc là gì?",
+      "target_id": 75
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 6,
+      "question": "Theo Hồ Chí Minh, mục đích của Đảng lao động Việt Nam có thể gồm trong 8 chữ, đó là?",
+      "target_id": 6
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 10
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 56,
+      "question": "Vận dụng tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong giai đoạn hiện nay, chúng ta cần phải làm gì?",
+      "target_id": 56
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 11
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 58,
+      "question": "Một trong những nguyên tắc xây dựng và hoạt động của Mặt trận dân tộc thống nhất là:",
+      "target_id": 58
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 4,
+      "question": "Đối với các dân tộc trên thế giới, Hồ Chí Minh đã giương cao ngọn cờ gì để xây dựng khối đoàn kết quốc tế?",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 54,
+      "question": "Chọn phương án đúng theo tư tưởng Hồ Chí Minh:",
+      "target_id": 54
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 55,
+      "question": "Hồ Chí Minh khẳng định, trong khối đại đoàn kết toàn dân tộc phải đặc biệt coi trong yếu tố “hạt nhân”, đó là yếu tố nào?",
+      "target_id": 55
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 5,
+      "question": "Đối với Phong trào cộng sản và công nhân quốc tế; Hồ Chí Minh đã giương cao ngọn cờ gì để xây dựng khối đoàn kết quốc tế?",
+      "target_id": 5
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 61,
+      "question": "Theo quan điểm Hồ Chí Minh, mối quan hệ giữa nội lực và ngoại lực được thể hiện như thế nào?",
+      "target_id": 61
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 8,
+      "question": "Tháng 9/1947 trả lời nhà báo Mỹ S.Êli-Mâysi, Hồ Chí Minh khẳng định chính sách ngoại giao của Việt Nam là gì?",
+      "target_id": 8
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 9,
+      "question": "Theo Hồ Chí Minh, trong quá trình xây dựng khối đại đoàn kết toàn dân cần phải:",
+      "target_id": 9
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 62,
+      "question": "Luận điểm: Đại đoàn kết toàn dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc” được khẳng định tại Đại hội lần thứ mấy của Đảng?",
+      "target_id": 62
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 10,
+      "question": "Khẩu hiệu chiến lược: “Vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại” là của ai?",
+      "target_id": 10
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 53,
+      "question": "Theo tư tưởng Hồ Chí Minh, chủ thể của khối đại đoàn kết là ai?",
+      "target_id": 53
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 57,
+      "question": "Trong kháng chiến chống Pháp và chống Mỹ, Hồ Chí Minh đã tranh thủ sự ủng hộ của quốc tế bằng việc thành lập Mặt trận nào?",
+      "target_id": 57
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 66,
+      "question": "Mặt trận dân tộc thống nhất được ra đời vào năm nào?",
+      "target_id": 66
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 81,
+      "question": "Mặt trận dân tộc thống nhất được xây dựng và hoạt động dựa trên nền tảng nào?",
+      "target_id": 81
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 63,
+      "question": "Khái niệm “nhân dân” trong tư tưởng Hồ Chí Minh bao gồm những ai?",
+      "target_id": 63
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 64,
+      "question": "Luận điểm: “Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập” được nói vào thời gian nào?",
+      "target_id": 64
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 44,
+      "question": "“Tinh thần quốc tế là đoàn kết với các nước bạn và nhân dân các nước khác để giữ gìn hòa bình thế giới, chống chính sách xâm lược và chính sách chiến tranh của đế quốc…”. Luận điểm này của Hồ Chí Minh được trích trong tác phẩm nào?",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 4,
+      "question": "Đối với các dân tộc trên thế giới; Hồ Chí Minh đã giương cao ngọn cờ gì để xây dựng khối đoàn kết quốc tế?",
+      "target_id": 4
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 73,
+      "question": "Theo Hồ Chí Minh, đại đoàn kết dân tộc có ý nghĩa thế nào trong sự nghiệp cách mạng?",
+      "target_id": 73
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/TuTuongHCM_5.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 44,
+      "question": "“Tinh thần quốc tế là đoàn kết với cá nước bạn và nhân dân các nước khác để giữ gìn hòa bình thế giới, chống chính sách xâm lược và chính sách chiến tranh của đế quốc…”. Luận điểm này của Hồ Chí Minh được trích trong tác phẩm nào?",
+      "target_id": 44
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 1
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 65,
+      "question": "Ba tính chất: ”Dân tộc - Khoa học - Đại chúng” được Đảng ta nêu ra lần đầu tiên trong tác phẩm nào?",
+      "target_id": 65
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 2
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 20,
+      "question": "Quan hệ giữa văn hóa với xã hội được thể hiện như thế nào?",
+      "target_id": 20
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 3
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 12,
+      "question": "Theo tư tưởng Hồ Chí Minh, có mấy nguyên tắc xây dựng đạo đức cách mạng?",
+      "target_id": 12
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 4
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 14,
+      "question": "Theo Hồ Chí Minh, xây dựng con người cần chú ý mấy nội dung?",
+      "target_id": 14
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 5
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 18,
+      "question": "Quan hệ giữa văn hóa với chính trị ở Việt Nam được thể hiện như thế nào?",
+      "target_id": 18
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 6
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 31,
+      "question": "Hồ Chí Minh được tổ chức UNESCO ghi nhận danh hiệu nào sau đây?",
+      "target_id": 31
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 7
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 13,
+      "question": "Theo quan điểm Hồ Chí Minh, vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải làm gì?",
+      "target_id": 13
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 8
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 27,
+      "question": "Theo Hồ Chí Minh, văn hóa được đặt ngang hàng với các lĩnh vực nào của đời sống xã hội?",
+      "target_id": 27
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 9
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 21,
+      "question": "Theo Hồ Chí Minh, để xây dựng nền đạo đức mới, cần có sự kết hợp giữa những yếu tố nào sau đây?",
+      "target_id": 21
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 10
+      },
+      "action": "add",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "question": "Trong cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên Chủ nghĩa xã hội năm 2011, đã khẳng định phải xây dựng một nền văn hóa Việt Nam như thế nào?",
+      "target_id": 82
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 11
+      },
+      "action": "add",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "question": "Theo Hồ Chí Minh, trung với nước có nghĩa là?",
+      "target_id": 83
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 12
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 35,
+      "question": "Theo quan điểm Hồ Chí Minh, việc xây dựng con người được xác định như thế nào?",
+      "target_id": 35
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 13
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 29,
+      "question": "“Hết lòng hết sức phục vụ nhân dân. Phải yêu kính nhân dân. Phải thật sự tôn trọng quyền làm chủ của nhân dân. Tuyệt đối không được lên mặt “quan cách mạng” ra lệnh, ra oai”. Luận điểm trên tư tưởng Hồ Chí Minh đề cập đến nội dung nào trong những chuẩn mực đạo đức cách mạng?",
+      "target_id": 29
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 14
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 26,
+      "question": "Theo Hồ Chí Minh, đối với các dân tộc Phương Đông, một tấm gương trong tu dưỡng đạo đức có ý nghĩa như thế nào?",
+      "target_id": 26
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 15
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 38,
+      "question": "Theo quan điểm Hồ Chí Minh, chữ Kiệm được hiểu như thế nào?",
+      "target_id": 38
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 16
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 36,
+      "question": "Vận dụng tư tưởng Hồ Minh trong xây dựng và phát triển văn hóa, con người hiện nay, Đảng ta xác định xây dựng nền văn hóa Việt Nam như thế nào?",
+      "target_id": 36
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 17
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 76,
+      "question": "Cho biết vai trò của tác phẩm văn nghệ trong lĩnh vực văn hóa văn nghệ theo tư tưởng Hồ Chí Minh?",
+      "target_id": 76
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 18
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 41,
+      "question": "Theo Hồ Chí Minh, tình yêu thương con người được xây dựng trên lập trường của giai cấp nào?",
+      "target_id": 41
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 19
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 45,
+      "question": "Trong Di chúc, Hồ Chí Minh đã căn dặn Đảng phải chăm lo giáo dục đạo đức cách mạng cho thế hệ trẻ trở thành những con người như thế nào?",
+      "target_id": 45
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 20
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 52,
+      "question": "Tác phẩm đầu tiên của Hồ Chí Minh đề cập đến đạo đức cách mạng?",
+      "target_id": 52
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 21
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 28,
+      "question": "Theo quan điểm Hồ Chí Minh, vai trò của con người được thể hiện như thế nào?",
+      "target_id": 28
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 22
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 30,
+      "question": "Hồ Chí Minh được tổ chức UNESCO ghi nhận danh hiệu anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất của Việt Nam vào năm nào?",
+      "target_id": 30
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 23
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 40,
+      "question": "Theo Hồ Chí Minh, phẩm chất yêu thương con người được thể hiện với những đối tượng nào?",
+      "target_id": 40
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 24
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 42,
+      "question": "Các phẩm chất đạo đức Cần, Kiệm, Liêm, Chính được Hồ Chí Minh ví như:",
+      "target_id": 42
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 25
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 22,
+      "question": "Vai trò của đạo đức được thể hiện như thế nào theo tư tưởng Hồ Chí Minh?",
+      "target_id": 22
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 26
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 46,
+      "question": "Theo quan điểm Hồ Chí Minh, động lực của văn hóa chính trị được thể hiện như thế nào?",
+      "target_id": 46
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 27
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 11,
+      "question": "Theo tư tưởng Hồ Chí Minh, có mấy chuẩn mực đạo đức cách mạng?",
+      "target_id": 11
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 28
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 34,
+      "question": "“Quan sơn muôn dặm một nhà. Bốn phương vô sản đều là anh em”. Câu thơ trên của Hồ Chí Minh có ý nghĩa như thế nào?",
+      "target_id": 34
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 29
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 43,
+      "question": "Theo Hồ Chí Minh “hiểu chủ nghĩa Mác - Lênin là phải sống với nhau có tình, có nghĩa. Nếu thuộc bao nhiêu sách mà sống với nhau không có tình có nghĩa thì sao gọi là chủ nghĩa Mác - Lênin được”. Quan điểm này của Hồ Chí Minh nói lên điều gì?",
+      "target_id": 43
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 30
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 23,
+      "question": "Theo quan điểm Hồ Chí Minh, con người được hiểu như thế nào?",
+      "target_id": 23
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 31
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 19,
+      "question": "Chọn phương án đúng theo tư tưởng Hồ Chí Minh:",
+      "target_id": 19
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 32
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 37,
+      "question": "“Đối với mình - chớ tự kiêu, tự đại. Đối với người… Chớ nịnh hót người trên. Chớ xem khinh người dưới. Thái độ phải chân thành, khiêm tốn… Đối với việc - phải để công việc nước lên trên, trước việc tư, việc nhà”. Luận điểm trên của Hồ Chí Minh đề cập đến chuẩn mực đạo đức cách mạng nào?",
+      "target_id": 37
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 33
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 25,
+      "question": "Luận điểm: “Con người là trung tâm của chiến lược phát triển, đồng thời là chủ thể phát triển. tôn trọng và bảo vệ quyền con người, gắn quyền con người với quyền và lợi ích của dân tộc, đất nước và quyền làm chủ của nhân dân” được trích trong văn kiện nào của Đảng?",
+      "target_id": 25
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 34
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 39,
+      "question": "“Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì có tài giỏi mấy cũng không lãnh đạo được nhân dân”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 39
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 35
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 51,
+      "question": "“Làm cách mạng để cải tạo xã hội cũ thành xã hội mới là một sự nghiệp rất vẻ vang, nhưng nó cũng là một nhiệm vụ rất nặng nề, một cuộc đấu tranh rất phức tạp, lâu dài, gian khổ. Sức có mạnh mới gánh được nặng và đi được xa. Người cách mạng phải có đạo đức cách mạng làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+      "target_id": 51
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 36
+      },
+      "action": "skip_duplicate",
+      "reason": "manually_reviewed_typo_or_equivalent_wording",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 33,
+      "question": "Nói về vai trò của đạo đức, Hồ Chí Minh viết: “Trước mặt quần chúng, không phải ta cứ viết lên trán chữ “cộng sản” mà ta được họ yêu mến. Quần chúng chỉ quý mến nhữngngười có tư cách đạo đức”. Luận điểm trên được Người viết trong tác phẩm nào sau đây?",
+      "target_id": 33
+    },
+    {
+      "source": {
+        "file": "MOT/TTHCM/tutuongHCM_6.json",
+        "id": 37
+      },
+      "action": "skip_duplicate",
+      "reason": "same_question_and_options",
+      "target_file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+      "target_original_id": 24,
+      "question": "“Người cán bộ cách mạng phải có đạo đức cách mạng… Mọi việc thành hay là bại, chủ chốt là do cán bộ cách mạng có thấm nhuần đạo đức, hay là không”. Luận điểm trên của Hồ Chí Minh được trích trong tác phẩm nào?",
+      "target_id": 24
+    }
+  ],
+  "answer_conflict_count": 4
+}

@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "Chủ nghĩa xã hội khoa học trải qua mấy giai đoạn phát triển cơ bản?",
+    "options": {
+      "A": "3.0",
+      "B": "4.0",
+      "C": "5.0",
+      "D": "2.0"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Cuộc cách mạng Tháng Mười Nga 1917 do ai lãnh đạo?",
+    "options": {
+      "A": "V.I.Lênin",
+      "B": "Hồ Chí Minh.",
+      "C": "Ph.Ăngghen.",
+      "D": "C.Mác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Chủ nghĩa xã hội khoa học do ai sáng lập?",
+    "options": {
+      "A": "C.Mác và Ph.Ăngghen.",
+      "B": "Ăngghen và Hêghen.",
+      "C": "Mác và V.I.Lênin.",
+      "D": "C.Mác và Hêghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Cơ sở phương pháp luận để nghiên cứu Chủ nghĩa xã hội khoa học là gì?",
+    "options": {
+      "A": "Triết học Mác – Lênin.",
+      "B": "Kinh tế chính trị Mác – Lênin.",
+      "C": "Triết học cổ điển Đức.",
+      "D": "Kinh tế chính trị cổ điển Anh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Chủ nghĩa xã hội khoa học ra đời ở thế kỷ nào?",
+    "options": {
+      "A": "Thế kỷ XIX.",
+      "B": "Thế kỷ XX.",
+      "C": "Thế kỷ XVII.",
+      "D": "Thế kỷ XVIII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Chọn phương án đúng nhất: Những phát minh nào là tiền đề khoa học tự nhiên đưa tới sự ra đời của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Học thuyết tiến hóa; Học thuyết tế bào; Định luật bảo toàn và chuyển hóa năng lượng.",
+      "B": "Học thuyết tế bào; Định luật bảo toàn và chuyển hóa năng lượng.",
+      "C": "Học thuyết tiến hóa; Định luật bảo toàn và chuyển hóa năng lượng.",
+      "D": "Học thuyết tiến hóa; Học thuyết tế bào."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Nhà tư tưởng xã hội chủ nghĩa không tưởng nào đã tiến hành thực nghiệm xã hội cộng sản trong lòng xã hội tư bản?",
+    "options": {
+      "A": "Rôbớt Ôoen.",
+      "B": "Grắccơ Babớp.",
+      "C": "Xanh Ximông.",
+      "D": "Sáclơ Phuriê."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Những nhà tư tưởng tiêu biểu của chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX là ai?",
+    "options": {
+      "A": "Xanh Ximông, Sáclơ Phuriê, Rôbớt Ôoen.",
+      "B": "Xanh Ximông, Sáclơ Phuriê, G. Mably.",
+      "C": "Grắccơ Babớp, Xanh Ximông, Tômát Morơ.",
+      "D": "Grắccơ Babớp, Xanh Ximông, Sáclơ Phuriê."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Có mấy phát kiến của C.Mác và Ph.Ăngghen đưa tới sự ra đời của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "3.0",
+      "B": "4.0",
+      "C": "5.0",
+      "D": "2.0"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "C.Mác sinh ngày tháng năm nào?",
+    "options": {
+      "A": "5/5/1818",
+      "B": "14/4/1818",
+      "C": "1918-03-14 00:00:00",
+      "D": "5/3/1818"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Phát kiến về Chủ nghĩa duy vật lịch sử của C.Mác và Ăngghen đã luận giải sự phát triển của xã hội trên phương diện nào?",
+    "options": {
+      "A": "Phương diện triết học.",
+      "B": "Phương diện chính trị – xã hội.",
+      "C": "Phương diện kinh tế.",
+      "D": "Phương diện văn hóa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học là gì?",
+    "options": {
+      "A": "Những quy luật, tính quy luật chính trị xã hội của quá trình phát sinh, hình thành và phát triển của hình thái kinh tế – xã hội cộng sản chủ nghĩa.",
+      "B": "Quá trình phát triển của hình thái kinh tế – xã hội cộng sản chủ nghĩa.",
+      "C": "Những quy luật chính trị – xã hội của quá trình phát triển hình thái kinh tế – xã hội cộng sản chủ nghĩa.",
+      "D": "Quá trình phát triển của hình thái kinh tế – xã hội tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Nguyên nhân sâu xa dẫn đến sự sụp đổ của mô hình chủ nghĩa xã hội Xô – Viết là do?",
+    "options": {
+      "A": "Duy trì quá lâu nền kinh tế kế hoạch hóa tập trung, quan liêu, bao cấp.",
+      "B": "Sự phản bội của một số lãnh đạo cao nhất trong đảng cộng sản Liên Xô.",
+      "C": "Sai lầm trong đường lối cải tổ ở trong nước.",
+      "D": "Sự chống phá của chủ nghĩa đế quốc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Người đầu tiên đưa chủ nghĩa xã hội từ một học thuyết thành thực tiễn sinh động là ai?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "Ph.Ăngghen",
+      "C": "Mác và Ph.Ăngghen.",
+      "D": "C.Mác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Tác phẩm “Phê phán cương lĩnh Gôta” là của ai ?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "V.I.Lênin.",
+      "C": "Ăngghen.",
+      "D": "Hồ Chí Minh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Phạm trù nào được coi là cơ bản nhất, là xuất phát điểm của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Sứ mệnh lịch sử của giai cấp công nhân.",
+      "B": "Chuyên chính vô sản.",
+      "C": "Giai cấp công nhân.",
+      "D": "Xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Học thuyết Mác bao gồm mấy bộ phận hợp thành?",
+    "options": {
+      "A": "3.0",
+      "B": "1.0",
+      "C": "2.0",
+      "D": "4.0"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Ph. Ăngghen đã luận chứng sự phát triển của chủ nghĩa xã hội không tưởng đến khoa học và đánh giá công lao của các nhà xã hội chủ nghĩa không tưởng Anh, Pháp trong tác phẩm nào?",
+    "options": {
+      "A": "Chống Đuyrinh.",
+      "B": "Bộ \"Tư Bản\".",
+      "C": "Lược thảo khoa kinh tế - chính trị.",
+      "D": "Tình cảnh nước Anh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Đâu là phương pháp đặc thù nghiên cứu chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Phương pháp khảo sát và phân tích về mặt chính trị – xã hội dựa trên các điều kiện kinh tế - xã hội cụ thể.",
+      "B": "Phương pháp có tính liên ngành.",
+      "C": "Phương pháp so sánh.",
+      "D": "Phương pháp tổng kết thực tiễn"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Nội dung cơ bản nhất mà nhờ đó chủ nghĩa xã hội từ không tưởng trở thành khoa học?",
+    "options": {
+      "A": "Phát hiện ra giai cấp công nhân là lực lượng xã hội có thể thủ tiêu chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội.",
+      "B": "Lên án mạnh mẽ chủ nghĩa tư bản.",
+      "C": "Phản ánh đúng khát vọng của nhân dân lao động bị áp bức.",
+      "D": "Chỉ ra sự cần thiết phải thay thế chủ nghĩa tư bản bằng chủ nghĩa xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Ý nghĩa của việc nghiên cứu chủ nghĩa xã hội khoa học là gì?",
+    "options": {
+      "A": "Trang bị cho người học những nhận thức chính trị - xã hội và phương pháp luận khoa học về quá trình tất yếu lịch sử dẫn đến sự hình thành, phát triển hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+      "B": "Là vũ khí sắc bén trong công cuộc đấu tranh chống các học thuyết phản động, phi mácxít.",
+      "C": "Là cơ sở lý luận cho Đảng Cộng sản và công nhân quốc tế.",
+      "D": "Đưa công nhân và nông dân lên nắm chính quyền, xây dựng chủ nghĩa xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách...",
+    "options": {
+      "A": "Trà sữa nè ☕🥛",
+      "B": "Trà đào nè ☕🍑",
+      "C": "Lời kẹm ưn so ciuuu 🥰",
+      "D": "Share tài liệu với chúng tớ 🥹"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Điền từ còn thiếu vào câu sau: \"Tán gái như một ..., yêu như một goodman\".",
+    "options": {
+      "A": "Badboy.",
+      "B": "Goodboy.",
+      "C": "Bắc phoi.",
+      "D": "Foodboy."
+    },
+    "correctAnswer": "A"
+  }
+]

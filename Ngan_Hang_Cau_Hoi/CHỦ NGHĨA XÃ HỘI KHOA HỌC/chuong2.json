@@ -1,0 +1,387 @@
+[
+  {
+    "id": 1,
+    "question": "Trong xã hội tư bản chủ nghĩa, địa vị xã hội của giai cấp công nhân biểu hiện như thế nào?",
+    "options": {
+      "A": "Giai cấp không có tư liệu sản xuất chủ yếu, phải bán sức lao động cho nhà tư bản và bị nhà tư bản bóc lột giá trị thặng dư.",
+      "B": "Là giai cấp thống trị và chiếm đoạt giá trị thặng dư.",
+      "C": "Giai cấp có lợi ích cơ bản thống nhất với lợi ích của giai cấp tư sản.",
+      "D": "Giai cấp có tư liệu sản xuất nên làm chủ giá trị thặng dư."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Giai cấp công nhân lãnh đạo cách mạng thông qua đâu?",
+    "options": {
+      "A": "Đảng Cộng sản.",
+      "B": "Mặt trận dân tộc thống nhất.",
+      "C": "Nhà nước xã hội chủ nghĩa.",
+      "D": "Các tổ chức quần chúng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Điểm giống nhau của giai cấp công nhân hiện đại so với công nhân thế kỷ XIX là gì?",
+    "options": {
+      "A": "Giai cấp công nhân là lực lượng sản xuất hàng đầu của xã hội.",
+      "B": "Giai cấp công nhân không bị bóc lột.",
+      "C": "Giai cấp công nhân có cuộc sống giàu có.",
+      "D": "Giai cấp công nhân nắm giữ tư liệu sản xuất chủ yếu của xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân bao gồm mấy nội dung?",
+    "options": {
+      "A": "3.0",
+      "B": "1.0",
+      "C": "2.0",
+      "D": "4.0"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Khái niệm giai cấp công nhân được xác định trên những phương diện nào?",
+    "options": {
+      "A": "Phương diện kinh tế – xã hội và phương diện chính trị – xã hội.",
+      "B": "Phương diện kinh tế – xã hội và phương diện đạo đức.",
+      "C": "Phương diện kinh tế – xã hội và phương diện văn hóa.",
+      "D": "Phương diện kinh tế – xã hội và phương diện tư tưởng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Luận điểm “Thực hiện sự nghiệp giải phóng thế giới ấy đó là sứ mệnh lịch sử của giai cấp vô sản hiện đại” là của ai?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "V.I.Lênin.",
+      "C": "Mác và Ph.Ăngghen.",
+      "D": "Ph.Ăngghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Luận điểm “Điểm chủ yếu trong học thuyết Mác là ở chỗ nó làm sáng rõ vai trò lịch sử của giai cấp vô sản là người xây dựng xã hội xã hội chủ nghĩa” là của ai?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "C.Mác.",
+      "C": "Ph.Ăngghen.",
+      "D": "Mác và Ph.Ăngghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Trong chủ nghĩa tư bản, giai cấp công nhân có lợi ích cơ bản đối lập trực tiếp với giai cấp nào?",
+    "options": {
+      "A": "Giai cấp tư sản.",
+      "B": "Giai cấp nông dân.",
+      "C": "Giai cấp địa chủ.",
+      "D": "Giai cấp tiểu tư sản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Luận điểm “Tất cả các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản lại là sản phẩm của bản thân nền đại công nghiệp” là của ai?",
+    "options": {
+      "A": "C.Mác và Ph.Ăngghen.",
+      "B": "Ph.Ăngghen.",
+      "C": "V.I.Lênin.",
+      "D": "C.Mác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Nội dung chính trị – xã hội của sứ mệnh lịch sử giai cấp công nhân Việt Nam hiện nay là gì?",
+    "options": {
+      "A": "Giữ vững bản chất giai cấp công nhân của Đảng, vai trò tiên phong, gương mẫu của cán bộ, đảng viên.",
+      "B": "Xây dựng con người mới xã hội chủ nghĩa.",
+      "C": "Xây dựng nền văn hóa Việt Nam tiên tiến đậm đà bản sắc dân tộc.",
+      "D": "Là lực lượng chủ yếu tham gia phát triển kinh tế thị trường hiện đại, là lực lượng đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Giai cấp công nhân Việt Nam xuất thân từ giai cấp nào?",
+    "options": {
+      "A": "Giai cấp nông dân và các tầng lớp lao động khác.",
+      "B": "Giai cấp tư sản.",
+      "C": "Tầng lớp trí thức.",
+      "D": "Giai cấp địa chủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Nhân tố chủ quan nào có ý nghĩa quyết định đối với việc thực hiện sứ mệnh lịch sử của giai cấp công nhân?",
+    "options": {
+      "A": "Vai trò lãnh đạo của Đảng cộng sản.",
+      "B": "Vai trò của tầng lớp trí thức.",
+      "C": "Vai trò của giai cấp công nhân.",
+      "D": "Vai trò của giai cấp tư sản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Mục tiêu cuối cùng của giai cấp công nhân, của cuộc cách mạng xã hội chủ nghĩa là gì?",
+    "options": {
+      "A": "Giải phóng con người, giải phóng xã hội.",
+      "B": "Giành chính quyền.",
+      "C": "Đánh đổ chế độ phong kiến.",
+      "D": "Đánh đổ chủ nghĩa tư bản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Luận điểm “Lực lượng sản xuất hàng đầu của toàn nhân loại là công nhân, là người lao động” là của ai?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "C.Mác và Ph.Ăngghen.",
+      "C": "Mác.",
+      "D": "Ph.Ăngghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Tại sao giai cấp công nhân là giai cấp có khả năng lãnh đạo cách mạng?",
+    "options": {
+      "A": "Là giai cấp bị bóc lột; giai cấp tiên tiến, có tinh thần cách mạng triệt để, có tính kỷ luật, có bản chất quốc tế.",
+      "B": "Là giai cấp tiến tiến, có tinh thần cách mạng triệt để.",
+      "C": "Là giai cấp bị bóc lột; giai cấp tiên tiến, có tinh thần cách mạng triệt để, có tính kỷ luật.",
+      "D": "Là giai cấp tiến tiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Xét về phương diện kinh tế – xã hội, giai cấp công nhân là những người có vị trí, tính chất gì?",
+    "options": {
+      "A": "trực tiếp hoặc gián tiếp vận hành những công cụ sản xuất có tính chất công nghiệp.",
+      "B": "trực tiếp vận hành những công cụ sản xuất có tính chất công nghiệp.",
+      "C": "trực tiếp hoặc gián tiếp vận hành những công cụ sản xuất có tính chất giản đơn.",
+      "D": "gián tiếp vận hành những công cụ sản xuất có tính chất công nghiệp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Nội dung văn hóa, tư tưởng của sứ mệnh lịch sử giai cấp công nhân Việt Nam hiện nay là gì?",
+    "options": {
+      "A": "Xây dựng nền văn hóa Việt Nam tiên tiến đậm đà bản sắc dân tộc với nội dung cốt lõi là xây dựng con người mới xã hội chủ nghĩa.",
+      "B": "Giữ vững bản chất giai cấp công nhân của Đảng, vai trò tiên phong, gương mẫu của cán bộ, đảng viên.",
+      "C": "Là lực lượng chủ yếu tham gia phát triển kinh tế thị trường hiện đại, là lực lượng đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước.",
+      "D": "Xây dựng khối liên minh công – nông – trí thức."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Thực hiện sứ mệnh lịch sử của giai cấp công nhân trên thế giới hiện nay được thể hiện trên mấy nội dung?",
+    "options": {
+      "A": "3.0",
+      "B": "1.0",
+      "C": "2.0",
+      "D": "4.0"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Quy luật ra đời của Đảng Cộng sản Việt Nam là gì?",
+    "options": {
+      "A": "Sự kết hợp giữa chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước.",
+      "B": "Sự kết hợp giữa chủ nghĩa yêu nước với phong trào công nhân.",
+      "C": "Sự kết hợp giữa chủ nghĩa Mác với phong trào công nhân.",
+      "D": "Sự kết hợp giữa chủ nghĩa Mác – Lênin với tư tưởng Hồ Chí Minh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Tại sao giai cấp công nhân có tinh thần cách mạng triệt để?",
+    "options": {
+      "A": "Giai cấp công nhân bị bóc lột trực tiếp nhất, nặng nề nhất.",
+      "B": "Giai cấp công nhân là người nắm giữ tư liệu sản xuất của xã hội.",
+      "C": "Giai cấp công nhân có số lượng đông đảo.",
+      "D": "Giai cấp công nhân có số lượng đông đảo."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Luận điểm “Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp công nhân, đồng thời là đội tiên phong của nhân dân lao động và của dân tộc Việt Nam; đại biểu trung thành lợi ích của giai cấp công nhân, nhân dân lao động và của dân tộc” được thể hiện trong Văn kiện Đại hội lần thứ mấy của Đảng?",
+    "options": {
+      "A": "Văn kiện Đại hội lần thứ X.",
+      "B": "Văn kiện Đại hội lần thứ XI.",
+      "C": "Văn kiện Đại hội lần thứ IX.",
+      "D": "Văn kiện Đại hội lần thứ XII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Sứ mệnh lịch sử của giai cấp công nhân là gì?",
+    "options": {
+      "A": "Lãnh đạo cuộc đấu tranh của nhân dân lao động xóa bỏ chế độ tư bản chủ nghĩa, xóa bỏ mọi chế độ áp bức bóc lột và xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản.",
+      "B": "Ủng hộ nhân dân lao động xóa bỏ chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội",
+      "C": "Ủng hộ giai cấp tư sản xóa bỏ chế độ phong kiến, xây dựng chế độ tư bản chủ nghĩa",
+      "D": "Lãnh đạo nhân dân lao động xóa bỏ chế độ chiếm hữu nô lệ, xây dựng chế độ phong kiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Giai cấp nào sau đây được xem là sản phẩm của bản thân nền đại công nghiệp?",
+    "options": {
+      "A": "Giai cấp công nhân.",
+      "B": "Giai cấp chủ nô.",
+      "C": "Giai cấp nông dân.",
+      "D": "Giai cấp tư sản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân là gì?",
+    "options": {
+      "A": "Do địa vị kinh tế và địa vị chính trị - xã hội của giai cấp công nhân quy định.",
+      "B": "Do địa vị kinh tế của giai cấp công nhân quy định.",
+      "C": "Do địa vị chính trị - xã hội của giai cấp công nhân quy định.",
+      "D": "Do địa vị văn hóa - tư tưởng của giai cấp công nhân quy định."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Chọn phương án sai: Điểm giống nhau của giai cấp công nhân hiện đại so với công nhân thế kỷ XIX đó là:",
+    "options": {
+      "A": "Giai cấp công nhân hiện nay không còn bị bóc lột",
+      "B": "Vẫn đang là lực lượng sản xuất hàng đầu của xã hội hiện đạ",
+      "C": "Vẫn bị giai cấp tư sản và CNTB hiện đại ngày nay bóc lột giá trị thặng dư.",
+      "D": "Vẫn luôn là lực lượng đi đầu trong các cuộc đấu tranh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Điểm giống nhau của giai cấp công nhân hiện đại so với công nhân thế kỷ XIX là gì?",
+    "options": {
+      "A": "Vẫn đang là lực lượng sản xuất hàng đầu của xã hội hiện đại; Vẫn bị giai cấp tư sản và chủ nghĩa tư bản bóc lột giá trị thặng dư; Vẫn luôn là lực lượng đi đầu trong các cuộc đấu tranh.",
+      "B": "Vẫn đang là lực lượng sản xuất hàng đầu của xã hội hiện đại; Vẫn bị giai cấp tư sản và chủ nghĩa tư bản bóc lột giá trị thặng dư; Vẫn giữ vai trò lãnh đạo thông qua Đảng Cộng sản.",
+      "C": "Vẫn luôn là lực lượng đi đầu trong các cuộc đấu tranh; Vẫn tham gia vào sử hữu trung lưu hóa; Vẫn bị giai cấp tư sản và chủ nghĩa tư bản bóc lột giá trị thặng dư.",
+      "D": "Vẫn bị giai cấp tư sản và chủ nghĩa tư bản bóc lột giá trị thặng dư; Vẫn tham gia vào sử hữu trung lưu hóa; Vẫn giữ vai trò lãnh đạo thông qua Đảng Cộng sản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Đâu không phải là điểm khác biệt của giai cấp công nhân hiện đại với công nhân thế kỷ XIX?",
+    "options": {
+      "A": "Giai cấp công nhân là giai cấp đi đầu trong các cuộc đấu tranh.",
+      "B": "Giai cấp công nhân hiện đại có xu hướng \"trí tuệ hóa\".",
+      "C": "Giai cấp công nhân hiện đại có xu hướng \"trung lưu hóa\".",
+      "D": "Giai cấp công nhân là giai cấp giữ vai trò lãnh đạo thông qua tổ chức Đảng Cộng sản ở một số nước xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Thực hiện sứ mệnh lịch sử của giai cấp công nhân trên thế giới hiện nay được thể hiện trên những nội dung nào?",
+    "options": {
+      "A": "Nội dung kinh tế; Nội dung chính trị - xã hội; Nội dung văn hóa - tư tưởng.",
+      "B": "Nội dung kinh tế; Nội dung an ninh quốc phòng; Nội dung văn hóa - xã hội.",
+      "C": "Nội dung kinh tế; Nội dung chính trị - xã hội; Nội dung văn hóa - xã hội.",
+      "D": "Nội dung kinh tế; Nội dung an ninh - quốc phòng; Nội dung văn hóa, tư tưởng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Giai cấp công nhân Việt Nam ra đời trong hoàn cảnh lịch sử nào?",
+    "options": {
+      "A": "Trong cuộc khai thác thuộc địa của Pháp cuối thế kỷ XIX, đầu thế kỷ XX.",
+      "B": "Trong kháng chiến chống thực dân Pháp giai đoạn 1946 - 1954.",
+      "C": "Trong kháng chiến chống Mỹ giai đoạn 1954 - 1975.",
+      "D": "Trong thời kỳ quá độ lên chủ nghĩa xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Nội dung về chính trị – xã hội của sứ mệnh lịch sử của giai cấp công nhân Việt Nam là",
+    "options": {
+      "A": "Cả A và B đều đúng.",
+      "B": "Giữ vững bản chất giai cấp công nhân của Đảng, vai trò tiên phong, gương mẫu của cán bộ đảng viên.",
+      "C": "Tăng cường xây dựng, chỉnh đốn Đảng, ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, “tự diễn biến”, “tự chuyển hóa” trong nội bộ.",
+      "D": "Cả A và B đều sai."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Có mấy giải pháp chủ yếu để xây dựng giai cấp công nhân Việt Nam hiện nay?",
+    "options": {
+      "A": "5.",
+      "B": "1.",
+      "C": "3.",
+      "D": "7."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Đâu không phải đặc điểm chủ yếu của giai cấp công nhân Việt Nam?",
+    "options": {
+      "A": "Giai cấp công nhân Việt Nam ra đời sau giai cấp tư sản vào đầu thể kỷ XIX.",
+      "B": "Đối kháng với tư bản Pháp, liên minh với nông dân và tri thức.",
+      "C": "Chủ yếu là nông dân.",
+      "D": "Tinh thần dân tộc, cách mạng triệt để."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách...",
+    "options": {
+      "A": "Trà sữa nè ☕🥛",
+      "B": "Trà đào nè ☕🍑",
+      "C": "Lời kẹm ưn so ciuuu 🥰",
+      "D": "Share tài liệu với chúng tớ 🥹"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 34,
+    "question": "Ai là người đẹp trai nhất thế giới 🙄",
+    "options": {
+      "A": "HW 🤮",
+      "B": "Người tạo quiz 😇",
+      "C": "Người soạn quiz 😊",
+      "D": "V BTS 🥰"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Môn học yêu thích nhất của cậu là ... 🙄",
+    "options": {
+      "A": "Giải tích 3 🥰",
+      "B": "Giải tích 2 🌸",
+      "C": "Giải tích 1 😍",
+      "D": "Chủ nghĩa xã hội khoa học ⭐"
+    },
+    "correctAnswer": "A"
+  }
+]

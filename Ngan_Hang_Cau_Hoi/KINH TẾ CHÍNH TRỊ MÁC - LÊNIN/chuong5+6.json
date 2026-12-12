@@ -1,0 +1,948 @@
+[
+  {
+    "id": 1,
+    "question": "Lần đầu tiên khái niệm “tập đoàn kinh tế tư nhân” xuất hiện trong Văn kiện Đại hội lần thứ mấy của Đảng?",
+    "options": {
+      "A": "Đại hội XII.",
+      "B": "Đại hội XI.",
+      "C": "Đại hội X.",
+      "D": "Đại hội XIII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Quan hệ nào có vai trò quyết định đến phân phối?",
+    "options": {
+      "A": "Quan hệ sở hữu tư liệu sản xuất.",
+      "B": "Tất cả những quan hệ trên.",
+      "C": "Quan hệ xã hội, đạo đức.",
+      "D": "Quan hệ tổ chức quản lý."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Lý do nào KHÔNG phải là tất yếu trong phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam?",
+    "options": {
+      "A": "Phù hợp với nhiều hình thức sở hữu, nhiều thành phần kinh tế của Việt Nam.",
+      "B": "Phù hợp với nguyện vọng của người dân Việt Nam.",
+      "C": "Phù hợp với xu hướng phát triển khách quan của Việt Nam.",
+      "D": "Mang tính ưu việt, thúc đẩy phát triển đối với Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Hoàn thiện thể chế về giá, cạnh tranh và kiểm soát độc quyền trong kinh doanh phù hợp với nội dung nào dưới đây?",
+    "options": {
+      "A": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường.",
+      "B": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "C": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "D": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Vì sao trong thành phần kinh tế dựa trên sở hữu công cộng phải thực hiện phân phối theo lao động?",
+    "options": {
+      "A": "Tất cả những lý do trên đều đúng.",
+      "B": "Vì lực lượng sản xuất phát triển chưa cao.",
+      "C": "Vì còn phân biệt các loại lao động.",
+      "D": "Vì mọi người bình đẳng đối với lực lượng sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "“Quy định cụ thể về quyền của chủ sở hữu và những người liên quan đối với các loại tài sản” là nội dung phù hợp với chủ trương nào?",
+    "options": {
+      "A": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "B": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường.",
+      "C": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "D": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Việc ban hành pháp luật về quyền sở hữu đối với các tài sản mới như trí tuệ, cổ phiếu, tài nguyên nước,… là phù hợp với nội dung nào dưới đây?",
+    "options": {
+      "A": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "B": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường.",
+      "C": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường.",
+      "D": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Biện pháp “Mở rộng các lĩnh vực độc quyền nhà nước” là trái với nội dung nào dưới đây?",
+    "options": {
+      "A": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "B": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường.",
+      "C": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "D": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Biện pháp “Đổi mới cơ chế quản lý khoa học và công nghệ” phù hợp với nội dung nào dưới đây?",
+    "options": {
+      "A": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường.",
+      "B": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "C": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "D": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Khái niệm “Kinh tế thị trường định hướng xã hội chủ nghĩa” bắt đầu sử dụng trong Văn kiện Đại hội lần thứ mấy của Đảng?",
+    "options": {
+      "A": "Đại hội IX.",
+      "B": "Đại hội VIII.",
+      "C": "Đại hội VI.",
+      "D": "Đại hội VII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Biện pháp “Xử lý triệt để những điểm ô nhiễm môi trường nghiêm trọng và ngăn chặn để không phát sinh thêm” phù hợp với chủ trương nào dưới đây?",
+    "options": {
+      "A": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường.",
+      "B": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "C": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "D": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Kinh tế tư nhân là một thành phần kinh tế trên cơ sở hợp nhất hai thành phần kinh tế: cá thể, tiểu chủ và tư bản tư nhân, chính thức được xác nhận trong Văn kiện Đại hội lần thứ mấy của Đảng?",
+    "options": {
+      "A": "Đại hội X.",
+      "B": "Đại hội VIII.",
+      "C": "Đại hội XI.",
+      "D": "Đại hội IX."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Yếu tố nào trong các yếu tố sau đây không thuộc thể chế kinh tế thị trường?",
+    "options": {
+      "A": "Các quy luật kinh tế tác động trong nền kinh tế thị trường.",
+      "B": "Các thị trường - nơi hàng hoá được giao dịch, trao đổi trên cơ sở yêu cầu, quy định của luật lệ.",
+      "C": "Cách thực hiện các quy tắc nhằm đạt mục tiêu hay kết quả mà các bên tham gia thị trường mong muốn.",
+      "D": "Các quy tắc về hành vi kinh tế diễn ra trên thị trường các bên tham gia thị trường với tư cách là các chủ thể thị trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Quan điểm: “Nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là nền kinh tế vận hành đầy đủ, đồng bộ theo các quy luật của kinh tế thị trường, đồng thời bảo đảm định hướng xã hội chủ nghĩa phù hợp với từng giai đoạn phát triển của đất nước. Đó là nền kinh tế thị trường hiện đại và hội nhập quốc tế; có sự quản lý của nhà nước pháp quyền xã hội chủ nghĩa, do Đảng Cộng sản Việt Nam lãnh đạo, nhằm mục tiêu “dân giàu, nước mạnh, dân chủ, công bằng, văn minh””, được Đảng ta khẳng định trong Đại hội lần thứ mấy?",
+    "options": {
+      "A": "Đại hội XII.",
+      "B": "Đại hội X.",
+      "C": "Đại hội XI.",
+      "D": "Đại hội XIII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam là bạn, đối tác tin cậy của các nước trong cộng đồng quốc tế, tham gia tích cực vào tiến trình hợp tác quốc tế và khu vực”?",
+    "options": {
+      "A": "Đại hội X.",
+      "B": "Đại hội VIII.",
+      "C": "Đại hội IX.",
+      "D": "Đại hội VII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Bắt đầu từ Đại hội nào Đảng ta khẳng định: “Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hoà bình, độc lập và phát triển”?",
+    "options": {
+      "A": "Đại hội IX.",
+      "B": "Đại hội VIII.",
+      "C": "Đại hội X.",
+      "D": "Đại hội VII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Việt Nam tham gia sáng lập Diễn đàn hợp tác Á - Âu (ASEM) vào năm nào?",
+    "options": {
+      "A": "Năm 1996.",
+      "B": "Năm 1995.",
+      "C": "Năm 1993.",
+      "D": "Năm 1994."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Một thực tế không thể đảo ngược của toàn cầu hóa là gì?",
+    "options": {
+      "A": "Những mối liên hệ phụ thuộc lẫn nhau.",
+      "B": "Xu thế đối thoại.",
+      "C": "Xu thế chủ quan.",
+      "D": "Xu thế khách quan."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Việt Nam gia nhập Hiệp hội các quốc gia Đông Nam Á (ASEAN) vào năm nào?",
+    "options": {
+      "A": "Năm 1995.",
+      "B": "Năm 1993.",
+      "C": "Năm 1996.",
+      "D": "Năm 1994."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Nhận thức về công nghiệp hóa ở Việt Nam đã trải qua nhiều mốc phát triển kể từ Đại hội III của Đảng (năm 1960) đến nay. Mốc nhận thức nào dưới đây đã được xuất hiện tại Đại hội X của Đảng (năm 2006)?",
+    "options": {
+      "A": "Công nghiệp hóa được nhận thức là “công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức trong thể chế kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập kinh tế quốc tế”.",
+      "B": "Công nghiệp hóa được nhận thức là “công nghiệp hóa, hiện đại hóa từng bước gắn với phát triển kinh tế tri thức”.",
+      "C": "Công nghiệp hóa được nhận thức là “công nghiệp hóa, hiện đại hóa”.",
+      "D": "Giai đoạn chuẩn bị các tiền đề công nghiệp hóa đất nước đã cơ bản hoàn thành, cho phép nước ta chuyển sang giai đoạn đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Thách thức lớn nhất mà Việt Nam phải đối mặt với toàn cầu hóa là gì?",
+    "options": {
+      "A": "Sự chênh lệch về trình độ khi tham gia hội nhập.",
+      "B": "Sử dụng chưa hiệu quả các nguồn vốn từ bên ngoài.",
+      "C": "Sự cạnh tranh quyết liệt từ thị trường thế giới.",
+      "D": "Sự bất bình đẳng trong quan hệ quốc tế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Sai lầm nào sau đây chứng tỏ tư tưởng chỉ đạo chủ quan, nóng vội trong công nghiệp hóa của Đảng thời kỳ trước đổi mới (12/1986)?",
+    "options": {
+      "A": "Đã chủ trương đẩy mạnh công nghiệp hóa trong khi chưa có đủ các tiền đề cần thiết.",
+      "B": "Chúng ta đã xác định đúng mục tiêu và bước đi về xây dựng cơ sở vật chất - kỹ thuật.",
+      "C": "Trong việc bố trí cơ cấu kinh tế thường chỉ xuất phát từ lòng mong muốn đi nhanh.",
+      "D": "Không tập trung giải quyết vấn đề cơ bản là lương thực, thực phẩm, hàng tiêu dùng và hàng xuất khẩu."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Trong các chuyển dịch mạnh cơ cấu nông nghiệp và phát triển kinh tế nông thôn, chuyển dịch nào dưới đây nhằm đưa nông thôn thoát nghèo trở thành khá giả?",
+    "options": {
+      "A": "Tạo ra giá trị gia tăng ngày càng cao.",
+      "B": "Gắn với công nghiệp chế biến và thị trường.",
+      "C": "Đẩy nhanh tiến bộ khoa học - kỹ thuật và công nghệ sinh học vào sản xuất nông nghiệp.",
+      "D": "Nâng cao năng suất, chất lượng và sức cạnh tranh của nông sản hàng hóa, phù hợp đặc điểm từng vùng, từng địa phương."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Trong các chuyển dịch mạnh cơ cấu nông nghiệp và phát triển kinh tế nông thôn, chuyển dịch nào dưới đây giải quyết tốt đầu ra cho nông nghiệp?",
+    "options": {
+      "A": "Gắn với công nghiệp chế biến và thị trường.",
+      "B": "Tạo ra giá trị gia tăng ngày càng cao.",
+      "C": "Nâng cao năng suất, chất lượng của nông sản hàng hóa.",
+      "D": "Ứng dụng công nghệ sinh học vào sản xuất nông nghiệp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Ở thời kỳ trước đổi mới (12/1986), sai lầm nào sau đây chứng tỏ bệnh chủ quan, duy ý chí trong bố trí cơ cấu kinh tế?",
+    "options": {
+      "A": "Trong việc bố trí cơ cấu kinh tế thường chỉ xuất phát từ lòng mong muốn đi nhanh.",
+      "B": "Đã chủ trương đẩy mạnh công nghiệp hóa trong khi chưa có đủ các tiền đề cần thiết.",
+      "C": "Chúng ta đã xác định đúng mục tiêu và bước đi về xây dựng cơ sở vật chất - kỹ thuật.",
+      "D": "Không tập trung giải quyết vấn đề cơ bản là lương thực, thực phẩm, hàng tiêu dùng và hàng xuất khẩu."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Nội dung nào KHÔNG đúng với chủ trương: “Sản phẩm nghiên cứu khoa học của cơ quan và cá nhân do Nhà nước đặt hàng và Nhà nước nghiệm thu”?",
+    "options": {
+      "A": "Hệ thống thị trường phát triển hoàn hảo.",
+      "B": "Có hệ thống pháp quy kiện toàn.",
+      "C": "Các chủ thể kinh tế phải có tính độc lập.",
+      "D": "Giá cả cơ bản do cung - cầu điều tiết."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Tìm câu trả lời chính xác nhất cho câu hỏi về cơ chế thị trường là gì?",
+    "options": {
+      "A": "Là cơ chế điều tiết nền kinh tế theo các quy luật của kinh tế thị trường.",
+      "B": "Là cơ chế điều tiết nền kinh tế theo các quy luật kinh tế.",
+      "C": "Là cơ chế thị trường do “bàn tay vô hình” chi phối.",
+      "D": "Là cơ chế điều tiết nền kinh tế tự phát."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Yếu tố nào quy định tính lịch sử của quan hệ phân phối?",
+    "options": {
+      "A": "Quan hệ sản xuất.",
+      "B": "Kiến trúc thượng tầng.",
+      "C": "Phương thức sản xuất.",
+      "D": "Lực lượng sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Chính sách “Thực hiện một mặt bằng pháp lý kinh doanh, không phân biệt hình thức sở hữu, thành phần kinh tế” là phù hợp với nội dung nào dưới đây?",
+    "options": {
+      "A": "Hoàn thiện thể chế về sở hữu và các thành phần kinh tế.",
+      "B": "Hoàn thiện thể chế bảo đảm đồng bộ các yếu tố thị trường và phát triển đồng bộ các loại thị trường.",
+      "C": "Thống nhất nhận thức về kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "D": "Hoàn thiện thể chế gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội và bảo vệ môi trường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Trong những đặc điểm chủ yếu sau đây của kinh tế thị trường, đặc điểm nào trái với chủ trương “Giá sản phẩm của doanh nghiệp phải trình Chính phủ phê duyệt”?",
+    "options": {
+      "A": "Giá cả cơ bản do cung - cầu điều tiết.",
+      "B": "Hệ thống thị trường phát triển hoàn hảo.",
+      "C": "Các chủ thể kinh tế phải có tính độc lập.",
+      "D": "Có hệ thống pháp quy kiện toàn."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Đại hội IX của Đảng xác định nền kinh tế nước ta có mấy thành phần?",
+    "options": {
+      "A": "Có 6 thành phần.",
+      "B": "Có 5 thành phần.",
+      "C": "Có 3 thành phần.",
+      "D": "Có 4 thành phần."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Hiện nay ở nước ta đang phát triển mấy thành phần kinh tế?",
+    "options": {
+      "A": "Năm thành phần.",
+      "B": "Ba thành phần.",
+      "C": "Bốn thành phần.",
+      "D": "Sáu thành phần."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Về cơ chế quản lý kinh tế, đặc điểm nào sau đây làm cho các chủ thể kinh tế không có tính độc lập trong thị trường?",
+    "options": {
+      "A": "Các doanh nghiệp không có quyền tự chủ sản xuất kinh doanh. Giá cả do Nhà nước quy định.",
+      "B": "Nhà nước quản lý kinh tế thông qua chế độ “cấp phát – giao nộp” và cơ chế “xin - cho”.",
+      "C": "Bộ máy quản lý cồng kềnh, phong cách cửa quyền, quan liêu.",
+      "D": "Nhà nước quản lý nền kinh tế chủ yếu bằng hệ thống chỉ tiêu pháp lệnh chi tiết áp đặt từ trên xuống dưới."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 34,
+    "question": "Kinh tế thị trường không phải là cái riêng có của chủ nghĩa tư bản, mà nó còn tồn tại trong thời kỳ quá độ lên chủ nghĩa xã hội. Lập luận nào dưới đây là minh chứng chắc chắn nhất cho nhận thức về kinh tế thị trường thời kỳ đổi mới ở Việt Nam?",
+    "options": {
+      "A": "Kinh tế thị trường đã hình thành trong xã hội phong kiến.",
+      "B": "Kinh tế thị trường đã có mầm mống từ trong xã hội nô lệ.",
+      "C": "Kinh tế thị trường vừa có thể liên hệ với chế độ tư hữu, vừa có thể liên hệ với chế độ công hữu và phục vụ cho chế độ ấy.",
+      "D": "Kinh tế thị trường có biểu hiện rõ rệt nhất trong chủ nghĩa tư bản, chi phối toàn bộ cuộc sống con người trong xã hội đó."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Quan điểm: “Kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của nước ta trong thời kỳ quá độ lên chủ nghĩa xã hội. Đó là nền kinh tế thị trường hiện đại, hội nhập quốc tế, vận hành đầy đủ, đồng bộ theo các quy luật của kinh tế thị trường, có sự quản lý của Nhà nước pháp quyền xã hội chủ nghĩa, do Đảng Cộng sản Việt Nam lãnh đạo; bảo đảm định hướng xã hội chủ nghĩa vì mục tiêu “dân giàu, nước mạnh, dân chủ, công bằng, văn minh” phù hợp với từng giai đoạn phát triển của đất nước ”, được Đảng ta khẳng định trong Đại hội lần thứ mấy?",
+    "options": {
+      "A": "Đại hội XIII.",
+      "B": "Đại hội XI.",
+      "C": "Đại hội X.",
+      "D": "Đại hội XII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Việt Nam tham gia Diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương (APEC) vào năm nào?",
+    "options": {
+      "A": "Năm 1998.",
+      "B": "Năm 1995.",
+      "C": "Năm 2001.",
+      "D": "Năm 1996."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 37,
+    "question": "Đặc điểm khác nhau căn bản giữa cuộc cách mạng khoa học kỹ thuật ngày nay với cuộc cách mạng công nghiệp thế kỷ XVIII, IX là gì?",
+    "options": {
+      "A": "Mọi phát minh kỹ thuật dựa trên các nghiên cứu khoa học.",
+      "B": "Mọi phát minh kỹ thuật đều bắt nguồn từ đòi hỏi của cuộc sống.",
+      "C": "Mọi phát minh kỹ thuật dựa trên ngành khoa học cơ bản.",
+      "D": "Mọi phát minh kỹ thuật đều bắt nguồn từ thực tiễn kinh nghiệm."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 38,
+    "question": "Tổ chức nào không phải là biểu hiện của xu thế toàn cầu hóa?",
+    "options": {
+      "A": "Hiệp ước thương mại tự do Bắc Mỹ (NAFTA).",
+      "B": "Diễn đàn hợp tác Á – Âu (ASEM).",
+      "C": "Tổ chức hiệp ước Bắc Đại Tây Dương (NATO).",
+      "D": "Hiệp định thương mại tự do (ASEAN)."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 39,
+    "question": "Vì sao cuộc cách mạng khoa học kỹ thuật giai đoạn thứ hai có thể gọi là cuộc cách mạng khoa học công nghệ?",
+    "options": {
+      "A": "Vì cách mạng công nghiệp trở thành cốt lõi của cách mạng khoa học kỹ thuật.",
+      "B": "Vì phát hiện ra những nguồn năng lượng mới và công nghệ sinh học.",
+      "C": "Vì gần với sự ra đời của máy tính điện tử.",
+      "D": "Vì đã tìm ra nhiều vật liệu mới."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Đánh giá về kết quả thực hiện nhiệm vụ phát triển kinh tế - xã hội, Đảng ta cho rằng: “Hội nhập quốc tế chưa được triển khai đồng đều, hiệu quả tổng hợp chưa cao”. Nhận định đó thuộc nội dung nào dưới đây?",
+    "options": {
+      "A": "Về quốc phòng, an ninh và đối ngoại.",
+      "B": "Về hiệu lực quản lý nhà nước.",
+      "C": "Về cơ cấu lại nền kinh tế.",
+      "D": "Về thực hiện các đột phá chiến lược."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 41,
+    "question": "Trong các chuyển dịch mạnh cơ cấu nông nghiệp và phát triển kinh tế nông thôn, chuyển dịch nào dưới đây nói lên thực chất của công nghiệp hóa, hiện đại hóa nông nghiệp và kinh tế nông thôn?",
+    "options": {
+      "A": "Đẩy nhanh tiến bộ khoa học kỹ thuật và công nghệ sinh học vào sản xuất nông nghiệp.",
+      "B": "Công nghiệp hóa, hiện đại hóa nông nghiệp, tạo ra giá trị gia tăng ngày càng cao.",
+      "C": "Công nghiệp hóa, hiện đại hóa nông nghiệp, gắn với công nghiệp chế biến và thị trường.",
+      "D": "Nâng cao năng suất, chất lượng và sức cạnh tranh của nông sản hàng hóa, phù hợp đặc điểm từng vùng, từng địa phương."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 42,
+    "question": "Một trong những nội dung cơ bản của công nghiệp hóa, hiện đại hóa ở nước ta là gì?",
+    "options": {
+      "A": "Phát triển mạnh mẽ lực lượng sản xuất.",
+      "B": "Phát triển mạnh mẽ khoa học kỹ thuật.",
+      "C": "Phát triển mạnh mẽ ngành công nghiệp cơ khí.",
+      "D": "Phát triển mạnh mẽ công nghệ thông tin."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Quan điểm phát triển kinh tế - xã hội là: “Đẩy mạnh cơ cấu lại công nghiệp, tạo nền tảng cho công nghiệp hóa, hiện đại hóa” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Văn kiện Đại hội XII.",
+      "B": "Văn kiện Đại hội XIII.",
+      "C": "Văn kiện Đại hội XI.",
+      "D": "Văn kiện Đại hội X."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "Quan điểm phát triển kinh tế - xã hội là: “Phát triển nhanh, bền vững, phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Văn kiện Đại hội XII.",
+      "B": "Văn kiện Đại hội XI.",
+      "C": "Văn kiện Đại hội X.",
+      "D": "Văn kiện Đại hội XIII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Nhận thức về công nghiệp hóa ở Việt Nam rằng: “Công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức trong thể chế kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập kinh tế quốc tế” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Đại hội X.",
+      "B": "Đại hội IX.",
+      "C": "Đại hội XII.",
+      "D": "Đại hội XI."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 46,
+    "question": "Nội dung nào không thuộc nội hàm của khái niệm “kinh tế thị trường định hướng xã hội chủ nghĩa” theo quan điểm của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Là nền kinh tế có những đặc trưng phản ánh điều kiện lịch sử, chính trị, kinh tế xã hội.",
+      "B": "Là nền kinh tế có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "C": "Là nền kinh tế vận hành theo các quy luật của thị trường.",
+      "D": "Là nền kinh tế hướng tới xác lập một xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 47,
+    "question": "Phân phối theo lao động căn cứ vào số lượng, chất lượng lao động làm cơ sở. Chất lượng lao động biểu hiện ở đâu?",
+    "options": {
+      "A": "Năng suất lao động.",
+      "B": "Cường độ lao động.",
+      "C": "Tất cả những yếu tố trên.",
+      "D": "Thời gian lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Đại hội Đảng toàn quốc lần thứ IX đã xác định, ở nước ta có những thành phần kinh tế nào sau đây?",
+    "options": {
+      "A": "Nhà nước, tập thể, tư bản nhà nước, tư bản tư nhân, cá thể tiểu chủ, có vốn đầu tư nước ngoài.",
+      "B": "Nhà nước, tập thể, tư nhân, tư bản nhà nước, tư bản tư nhân, có vốn đầu tư nước ngoài.",
+      "C": "Nhà nước, tập thể, ngoài nhà nước, tư bản tư nhân, tư bản nhà nước, có vốn đầu tư nước ngoài.",
+      "D": "Nhà nước, tập thể, tư nhân, cá thể tiểu chủ, tư bản tư nhân, có vốn đầu tư nước ngoài."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 49,
+    "question": "Việt Nam tham gia Khu vực thương mại tự do ASEAN (AFTA) vào năm nào?",
+    "options": {
+      "A": "Năm 1996.",
+      "B": "Năm 1994.",
+      "C": "Năm 1995.",
+      "D": "Năm 1993."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 50,
+    "question": "Chủ trương chủ động và tích cực hội nhập kinh tế quốc tế là trực tiếp xuất phát từ cơ sở nào?",
+    "options": {
+      "A": "Toàn cầu hóa kinh tế là một xu thế khách quan, lôi cuốn ngày càng nhiều nước tham gia để tránh khỏi nguy cơ bị biệt lập, tụt hậu, kém phát triển.",
+      "B": "Nhu cầu chống tụt hậu về kinh tế, tranh thủ các nguồn lực bên ngoài đặt ra gay gắt với Việt Nam.",
+      "C": "Vấn đề giải tỏa tình trạng đối đầu, thù địch, phá thế bị bao vây, cấm vận, tạo môi trường quốc tế thuận lợi để tập trung xây dựng kinh tế là nhu cầu cấp bách đối với nước ta.",
+      "D": "Các nước, nhất là những nước đang phát triển đã đổi mới tư duy đối ngoại, thực hiện chính sách đa phương hóa, đa dạng hóa quan hệ quốc tế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Điểm nào dưới đây là tác động tiêu cực của xu thế toàn cầu hóa đối với Việt Nam?",
+    "options": {
+      "A": "Góp phần chuyển biến cơ cấu kinh tế - xã hội.",
+      "B": "Sự phát triển và tác động to lớn của các công ty xuyên quốc gia.",
+      "C": "Sự sáp nhập và hợp nhất của các công ty thành những tập đoàn lớn.",
+      "D": "Làm trầm trọng thêm sự bất công trong xã hội, phân hóa giàu nghèo trong một nước và giữa các nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 52,
+    "question": "Trong các đặc trưng chủ yếu của công nghiệp hóa thời kỳ trước đổi mới, đặc trưng nào sau đây khiến cho chủ lực thực hiện công nghiệp hóa chỉ là Nhà nước?",
+    "options": {
+      "A": "Tiến hành công nghiệp hóa thông qua cơ chế kế hoạch hóa tập trung quan liêu, bao cấp.",
+      "B": "Công nghiệp hóa chủ yếu dựa vào lợi thế về lao động, tài nguyên, đất đai và nguồn viện trợ của các nước xã hội chủ nghĩa.",
+      "C": "Ham làm nhanh, làm lớn, không quan tâm đến hiệu quả kinh tế - xã hội.",
+      "D": "Công nghiệp hóa thiên về phát triển công nghiệp nặng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 53,
+    "question": "Đánh giá về kết quả thực hiện nhiệm vụ phát triển kinh tế - xã hội: “Cơ cấu công nghiệp dịch chuyển đúng hướng và tích cực,… phù hợp với mục tiêu phát triển bền vững” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Văn kiện Đại hội XIII.",
+      "B": "Văn kiện Đại hội X.",
+      "C": "Văn kiện Đại hội XI.",
+      "D": "Văn kiện Đại hội XII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 54,
+    "question": "Về cơ chế quản lý kinh tế, đặc điểm nào sau đây sinh ra nhiều yếu kém, khuyết điểm trong bộ máy quản lý?",
+    "options": {
+      "A": "Bộ máy quản lý cồng kềnh, phong cách cửa quyền, quan liêu.",
+      "B": "Nhà nước quản lý kinh tế thông qua chế độ “cấp phát - giao nộp” và cơ chế “xin - cho”.",
+      "C": "Các doanh nghiệp không có quyền tự chủ sản xuất kinh doanh. Giá cả do Nhà nước quy định.",
+      "D": "Nhà nước quản lý nền kinh tế chủ yếu bằng hệ thống chỉ tiêu pháp lệnh chi tiết áp đặt từ trên xuống dưới."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 55,
+    "question": "Ở nước ta hiện nay thực hiện theo nguyên tắc phân phối chủ yếu nào?",
+    "options": {
+      "A": "Phân phối theo lao động.",
+      "B": "Phân phối theo vốn hay tài sản.",
+      "C": "Phân phối theo kết quả sản xuất kinh doanh.",
+      "D": "Phân phối theo giái trị sức lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 56,
+    "question": "Về tác dụng của việc đổi mới cơ chế quản lý kinh tế, phương án nào KHÔNG đúng?",
+    "options": {
+      "A": "Sinh ra nhiều hiện tượng tiêu cực trong xã hội.",
+      "B": "Thúc đẩy lực lượng sản xuất phát triển.",
+      "C": "Tăng năng suất, chất lượng, hiệu quả.",
+      "D": "Tạo được động lực phát triển."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 57,
+    "question": "Trong những đặc điểm chủ yếu sau đây của kinh tế thị trường, đặc điểm nào trái với chủ trương “Sản phẩm nghiên cứu khoa học của cơ quan và cá nhân do Nhà nước đặt hàng và Nhà nước nghiệm thu”?",
+    "options": {
+      "A": "Hệ thống thị trường phát triển hoàn hảo.",
+      "B": "Các chủ thể kinh tế phải có tính độc lập.",
+      "C": "Giá cả cơ bản do cung - cầu điều tiết.",
+      "D": "Có hệ thống pháp quy kiện toàn."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 58,
+    "question": "Đại hội nào của Đảng đề ra chủ trương “Chủ động và tích cực hội nhập kinh tế quốc tế”?",
+    "options": {
+      "A": "Đại hội X.",
+      "B": "Đại hội VIII.",
+      "C": "Đại hội IX.",
+      "D": "Đại hội VII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 59,
+    "question": "Mặt hạn chế trong quá trình diễn ra cuộc cách mạng khoa học công nghệ là gì?",
+    "options": {
+      "A": "Chế tạo ra vũ khí hiện đại có sức công phá lớn.",
+      "B": "Làm thay đổi chất lượng nguồn nhân lực.",
+      "C": "Làm thay đổi cơ cấu dân cư.",
+      "D": "Sự hình thành một thị trường thế giới với xu thế toàn cầu hóa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 60,
+    "question": "Quan điểm phát triển kinh tế - xã hội là: “Nâng cao hiệu quả hoạt động đối ngoại, chủ động hội nhập quốc tế, giữ vững môi trường hòa bình và tạo điều kiện thuận lợi để phát triển đất nước” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Văn kiện Đại hội XII.",
+      "B": "Văn kiện Đại hội XI.",
+      "C": "Văn kiện Đại hội X.",
+      "D": "Văn kiện Đại hội XIII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 61,
+    "question": "Trong các đặc trưng chủ yếu của công nghiệp hóa thời kỳ trước đổi mới, đặc trưng nào sau đây nhìn chung là xuất phát từ nguồn lực sẵn có của Việt Nam?",
+    "options": {
+      "A": "Công nghiệp hóa chủ yếu dựa vào lợi thế về lao động, tài nguyên, đất đai và nguồn viện trợ của các nước xã hội chủ nghĩa.",
+      "B": "Tiến hành công nghiệp hóa thông qua cơ chế kế hoạch hóa tập trung quan liêu, bao cấp.",
+      "C": "Công nghiệp hóa thiên về phát triển công nghiệp nặng.",
+      "D": "Ham làm nhanh, làm lớn, không quan tâm đến hiệu quả kinh tế - xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 62,
+    "question": "Quan điểm phát triển kinh tế - xã hội là: “Phát huy cao nhất các nguồn lực trong nước, đồng thời chủ động hội nhập quốc tế, huy động và sử dụng có hiệu quả các nguồn lực bên ngoài để phát triển nhanh, bền vững” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Văn kiện Đại hội XII.",
+      "B": "Văn kiện Đại hội XIII.",
+      "C": "Văn kiện Đại hội XI.",
+      "D": "Văn kiện Đại hội X."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 63,
+    "question": "Đại hội Đảng toàn quốc lần thứ X đã xác định, ở nước ta có những thành phần kinh tế nào sau đây?",
+    "options": {
+      "A": "Nhà nước, tập thể, tư nhân, tư bản nhà nước, có vốn đầu tư nước ngoài.",
+      "B": "Nhà nước, tập thể, cá thể tiểu chủ, tư bản nhà nước, có vốn đầu tư nước ngoài.",
+      "C": "Nhà nước, tập thể, tư bản tư nhân, tư bản nhà nước, có vốn đầu tư nước ngoài.",
+      "D": "Nhà nước, tập thể, cá thể tiểu chủ, tư bản tư nhân, có vốn đầu tư nước ngoài."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 64,
+    "question": "Tác hại nào rất khó đẩy lùi và vẫn còn kéo dài đến nay, do cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra?",
+    "options": {
+      "A": "Làm giảm năng suất, chất lượng, hiệu quả.",
+      "B": "Không thúc đẩy sản xuất.",
+      "C": "Sinh ra nhiều hiện tượng tiêu cực trong xã hội.",
+      "D": "Không tạo được động lực phát triển."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 65,
+    "question": "Kinh tế tư nhân, với tư cách là một thành phần kinh tế, đã được nâng lên một tầm mới trong Văn kiện Đại hội lần thứ mấy của Đảng?",
+    "options": {
+      "A": "Đại hội XIII.",
+      "B": "Đại hội XI.",
+      "C": "Đại hội VI.",
+      "D": "Đại hội IX."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 66,
+    "question": "Lập luận nào dưới đây chưa rõ ràng về kinh tế thị trường",
+    "options": {
+      "A": "Kinh tế thị trường vừa có thể liên hệ với chế độ tư hữu, vừa có thể liên hệ với chế độ công hữu và phục vụ cho chế độ ấy.",
+      "B": "Kinh tế thị trường đã có mầm mống từ trong xã hội nô lệ.",
+      "C": "Kinh tế thị trường có biểu hiện rõ rệt nhất trong chủ nghĩa tư bản, chi phối toàn bộ cuộc sống con người trong xã hội đó.",
+      "D": "Kinh tế thị trường đã hình thành trong xã hội phong kiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 67,
+    "question": "Nội dung nào chưa chính xác khi đánh giá về nhận thức và chủ trương công nghiệp hóa thời kỳ trước đổi mới (12/1986)?",
+    "options": {
+      "A": "Chúng ta đã xác định đúng mục tiêu và bước đi về xây dựng cơ sở vật chất - kỹ thuật.",
+      "B": "Trong việc bố trí cơ cấu kinh tế thường chỉ xuất phát từ lòng mong muốn đi nhanh.",
+      "C": "Đã chủ trương đẩy mạnh công nghiệp hóa trong khi chưa có đủ các tiền đề cần thiết.",
+      "D": "Kinh tế thị trường đã hình thành trong xã hội phong kiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 68,
+    "question": "Đánh giá về kết quả thực hiện nhiệm vụ phát triển kinh tế - xã hội: “Kinh tế tăng trưởng từng bước vững chắc và ngày càng được cải thiện, quy mô kinh tế ngày càng mở rộng, các cân đối lớn của nền kinh tế được bảo đảm” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Văn kiện Đại hội XIII.",
+      "B": "Văn kiện Đại hội X.",
+      "C": "Văn kiện Đại hội XI.",
+      "D": "Văn kiện Đại hội XII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 69,
+    "question": "Cơ chế quản lý tập trung quan liêu, bao cấp thực hiện trong giai đoạn trước đổi mới đã gây ra nhiều tác hại. Tác hại nào làm cho đất nước nghèo đi, kinh tế khủng hoảng?",
+    "options": {
+      "A": "Làm giảm năng suất, chất lượng, hiệu quả.",
+      "B": "Không tạo được động lực phát triển.",
+      "C": "Không thúc đẩy sản xuất.",
+      "D": "Sinh ra nhiều hiện tượng tiêu cực trong xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 70,
+    "question": "Đánh giá về kết quả thực hiện nhiệm vụ phát triển kinh tế - xã hội, Đảng ta cho rằng: “Phát triển nông nghiệp vẫn còn những yếu tố thiếu bền vững, tăng trưởng chưa vững chắc”. Nhận định đó thuộc nội dung nào dưới đây?",
+    "options": {
+      "A": "Về cơ cấu lại nền kinh tế.",
+      "B": "Về quốc phòng, an ninh và đối ngoại.",
+      "C": "Về thực hiện các đột phá chiến lược.",
+      "D": "Về hiệu lực quản lý nhà nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 71,
+    "question": "Trong các đặc trưng chủ yếu của công nghiệp hóa thời kỳ trước đổi mới, đặc trưng nào sau đây chứng tỏ bệnh chủ quan, duy ý chí trong công nghiệp hóa?",
+    "options": {
+      "A": "Ham làm nhanh, làm lớn, không quan tâm đến hiệu quả kinh tế - xã hội.",
+      "B": "Công nghiệp hóa chủ yếu dựa vào lợi thế về lao động, tài nguyên, đất đai và nguồn viện trợ của các nước xã hội chủ nghĩa.",
+      "C": "Công nghiệp hóa thiên về phát triển công nghiệp nặng.",
+      "D": "Tiến hành công nghiệp hóa thông qua cơ chế kế hoạch hóa tập trung quan liêu, bao cấp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Sự quản lý của nhà nước trong kinh tế thị trường định hướng xã hội chủ nghĩa và kinh tế thị trường tư bản chủ nghĩa khác nhau chủ yếu ở những lý do nào?",
+    "options": {
+      "A": "Khác nhau ở mục tiêu, bản chất và công cụ quản lý.",
+      "B": "Khác nhau ở bản chất, công cụ quản lý của nhà nước.",
+      "C": "Khác nhau ở mục tiêu phát triển kinh tế - xã hội.",
+      "D": "Khác nhau ở mục tiêu, các công cụ quản lý vĩ mô."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 73,
+    "question": "Về cơ chế quản lý kinh tế, đặc điểm nào sau đây tạo ra tâm lý ỷ lại, thụ động, tiêu cực trong hoạt động kinh tế?",
+    "options": {
+      "A": "Nhà nước quản lý kinh tế thông qua chế độ “cấp phát - giao nộp” và cơ chế “xin - cho”.",
+      "B": "Nhà nước quản lý nền kinh tế chủ yếu bằng hệ thống chỉ tiêu pháp lệnh chi tiết áp đặt từ trên xuống dưới.",
+      "C": "Bộ máy quản lý cồng kềnh, phong cách cửa quyền, quan liêu.",
+      "D": "Các doanh nghiệp không có quyền tự chủ sản xuất kinh doanh. Giá cả do Nhà nước quy định."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 74,
+    "question": "Lập luận nào dưới đây chưa rõ ràng về kinh tế thị trường?",
+    "options": {
+      "A": "Kinh tế thị trường vừa có thể liên hệ với chế độ tư hữu, vừa có thể liên hệ với chế độ công hữu và phục vụ cho chế độ ấy.",
+      "B": "Kinh tế thị trường có biểu hiện rõ rệt nhất trong chủ nghĩa tư bản, chi phối toàn bộ cuộc sống con người trong xã hội đó.",
+      "C": "Kinh tế thị trường đã hình thành trong xã hội phong kiến.",
+      "D": "Kinh tế thị trường đã có mầm mống từ trong xã hội nô lệ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 75,
+    "question": "Đánh giá về kết quả thực hiện nhiệm vụ phát triển kinh tế - xã hội, Đảng ta cho rằng: “Phát triển công nghiệp chưa đáp ứng được yêu cầu công nghiệp hóa, hiện đại hóa, thiếu tính bền vững”. Nhận định đó thuộc nội dung nào dưới đây?",
+    "options": {
+      "A": "Về cơ cấu lại nền kinh tế.",
+      "B": "Về hiệu lực quản lý nhà nước.",
+      "C": "Về thực hiện các đột phá chiến lược.",
+      "D": "Về quốc phòng, an ninh và đối ngoại."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 76,
+    "question": "Quan điểm: “Kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta” được trình bày trong Văn kiện Đại hội lần thứ mấy của Đảng?",
+    "options": {
+      "A": "Đại hội VI.",
+      "B": "Đại hội VIII.",
+      "C": "Đại hội IX.",
+      "D": "Đại hội VII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 77,
+    "question": "Nhận thức về công nghiệp hóa ở Việt Nam đã trải qua nhiều mốc phát triển kể từ Đại hội III của Đảng (năm 1960) đến nay. Mốc nhận thức nào dưới đây là đầy đủ nhất?",
+    "options": {
+      "A": "Công nghiệp hóa được nhận thức là “công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức trong thể chế kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập quốc tế”.",
+      "B": "Công nghiệp hóa được nhận thức là “công nghiệp hóa, hiện đại hóa”.",
+      "C": "Giai đoạn chuẩn bị các tiền đề công nghiệp hóa đất nước đã cơ bản hoàn thành, cho phép nước ta chuyển sang giai đoạn đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
+      "D": "Công nghiệp hóa được nhận thức là “công nghiệp hóa, hiện đại hóa từng bước gắn với phát triển kinh tế tri thức”."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 78,
+    "question": "Việt Nam chính thức trở thành thành viên của Tổ chức thương mại thế giới (WTO) vào năm nào?",
+    "options": {
+      "A": "Năm 2007.",
+      "B": "Năm 2005.",
+      "C": "Năm 2006.",
+      "D": "Năm 2008."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 79,
+    "question": "Tìm phương án trả lời đúng về nội dung đảm bảo hài hòa các lợi ích kinh tế trong phát triển kinh tế ở nước ta?",
+    "options": {
+      "A": "Cả A, B, C đều đúng.",
+      "B": "Tạo điều kiện gia tăng thu nhập cho các chủ thể.",
+      "C": "Hạn chế mâu thuẫn về lợi ích kinh tế giữa các chủ thể.",
+      "D": "Xử lý xung đột do mâu thuẫn giữa các lợi ích kinh tế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 80,
+    "question": "Đặc điểm lớn nhất của cuộc cách mạng khoa học kỹ thuật ngày nay là gì?",
+    "options": {
+      "A": "Khoa học trở thành lực lượng sản xuất trực tiếp.",
+      "B": "Đạt được nhiều thành tựu rực rỡ trên nhiều lĩnh vực.",
+      "C": "Đưa loài người bước vào nền văn minh hậu công nghiệp.",
+      "D": "Đưa loài người bước vào nền văn minh trí tuệ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 81,
+    "question": "Công nghiệp hóa, hiện đại hóa có tác dụng gì?",
+    "options": {
+      "A": "Tạo điều kiện để phát triển lực lượng sản xuất và tăng năng suất lao động xã hội.",
+      "B": "Đưa nước ta ra khỏi tình trạng kém phát triển.",
+      "C": "Tạo điều kiện để nước ta hội nhập kinh tế quốc tế.",
+      "D": "Nâng cao uy tín của nước ta trên trường quốc tế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 82,
+    "question": "Cuộc cách mạng khoa học kỹ thuật hiện đại diễn ra từ những năm 40 của thế kỷ XX và khởi đầu từ nước nào?",
+    "options": {
+      "A": "Anh.",
+      "B": "Đức.",
+      "C": "Mỹ.",
+      "D": "Pháp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 83,
+    "question": "Đi đôi với chuyển dịch cơ cấu kinh tế phải chuyển dịch cơ cấu lao động theo hướng công nghiệp hóa, hiện đại hóa gắn với phát triển yếu tố nào sau đây?",
+    "options": {
+      "A": "Kinh tế tri thức.",
+      "B": "Kinh tế thị trường.",
+      "C": "Kinh tế hiện đại.",
+      "D": "Kinh tế nông nghiệp"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 84,
+    "question": "Đánh giá về kết quả thực hiện nhiệm vụ phát triển kinh tế - xã hội, Đảng ta cho rằng :\"Một bộ phận sinh viên sau tốt nghiệp khó tìm được việc làm, tỷ lệ lao động khu vực phi chính thức còn lớn\". Nhận định đó thuộc nội dung nào sau đây?",
+    "options": {
+      "A": "Về các vấn đề xã hội, môi trường.",
+      "B": "Về cơ cấu lại nền kinh tế.",
+      "C": "Về thực hiện các đột phá chiến lược.",
+      "D": "Về quốc phòng an ninh và đối ngoại."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 85,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách...",
+    "options": {
+      "A": "Trà sữa nè ☕🥛",
+      "B": "Trà đào nè ☕🍑",
+      "C": "Lời kẹm ưn so ciuuu 🥰",
+      "D": "Share tài liệu với chúng tớ 🥹"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 86,
+    "question": "Crush không rep nên làm gì 🙄",
+    "options": {
+      "A": "Không biết nữa 😞",
+      "B": "Mặc kệ sự đời 🙂",
+      "C": "Mặt dày nhắn tiếp 🥲",
+      "D": "Đi kiếm crush mới 🥹"
+    },
+    "correctAnswer": "A"
+  }
+]

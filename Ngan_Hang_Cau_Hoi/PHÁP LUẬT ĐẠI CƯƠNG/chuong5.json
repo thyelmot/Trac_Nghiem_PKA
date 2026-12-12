@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "question": "Chủ thể của vi phạm pháp luật trong trường hợp A trộm ti vi của B và C là:",
+    "options": {
+      "A": "A",
+      "B": "B và C",
+      "C": "A và B",
+      "D": "A, B và C"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Khẳng định nào sau đây là SAI khi nghiên cứu về trách nhiệm pháp lý?",
+    "options": {
+      "A": "Truy cứu trách nhiệm pháp lý là một quá trình hoạt động phức tạp của các cơ quan nhà nước, chủ thể có thẩm quyền.",
+      "B": "Trong mọi trường hợp, trách nhiệm pháp lý luôn gắn liền với những biện pháp cưỡng chế nhà nước đối với chủ thể đã vi phạm pháp luật.",
+      "C": "Chỉ các cơ quan Nhà nước mới có thẩm quyền áp dụng trách nhiệm pháp lý đối với chủ thể vi phạm pháp luật.",
+      "D": "Cơ sở của trách nhiệm pháp lý là vi phạm pháp luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Trong cấu thành vi phạm pháp luật của A và B khi A trộm ti vi của B và C, A được xác định là yếu tố nào?",
+    "options": {
+      "A": "Chủ mưu.",
+      "B": "Khách thể.",
+      "C": "Đối tượng.",
+      "D": "Chủ thể."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 4,
+    "question": "Đâu không phải là yếu tố cấu thành của vi phạm pháp luật?",
+    "options": {
+      "A": "Mặt chủ quan.",
+      "B": "Chủ thể.",
+      "C": "Mặt khách quan.",
+      "D": "Mặt khách thể."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 5,
+    "question": "Hành vi nào sau đây không phải là vi phạm pháp luật?",
+    "options": {
+      "A": "Đang yêu người này nhưng kết hôn với người khác.",
+      "B": "Đang có vợ nhưng sống như vợ chồng với người khác.",
+      "C": "Vượt đèn đỏ.",
+      "D": "Gây thương tích cho người khác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Ông A vận chuyển gia cầm bị bệnh, bị cơ quan có thẩm quyền phát hiện và buộc phải tiêu hủy hết số gia cầm bị bệnh này. Xác định loại chế tài này.",
+    "options": {
+      "A": "Chế tài hành chính.",
+      "B": "Công đoàn.",
+      "C": "Chế tài hình sự.",
+      "D": "Chế tài dân sự."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Công cụ, phương tiện của vi phạm pháp luật trong trường hợp A và B dùng dao đâm chết C là:",
+    "options": {
+      "A": "Quan hệ nhân thân.",
+      "B": "C.",
+      "C": "Con dao.",
+      "D": "Quan hệ sở hữu."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Biểu hiện ra bên ngoài của vi phạm pháp luật gọi là:",
+    "options": {
+      "A": "Chủ thể của vi phạm pháp luật.",
+      "B": "Mặt khách quan của vi phạm pháp luật.",
+      "C": "Khách thể của vi phạm pháp luật.",
+      "D": "Mặt chủ quan của vi phạm pháp luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 9,
+    "question": "Hành vi nào sau đây là vi phạm pháp luật dân sự?",
+    "options": {
+      "A": "Chứa chấp hoạt động mại dâm.",
+      "B": "Không giao hàng đúng thời hạn trên hợp đồng.",
+      "C": "Điều khiển xe gắn máy không đội mũ bảo hiểm.",
+      "D": "Bán hàng lấn chiếm lòng đường, vỉa hè."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 10,
+    "question": "Đâu là dấu hiệu thuộc về Khách thể của Vi phạm pháp luật?",
+    "options": {
+      "A": "Động cơ thực hiện hành vi vi phạm pháp luật.",
+      "B": "Lỗi của chủ thể.",
+      "C": "Quan hệ sở hữu.",
+      "D": "Hành vi trái pháp luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 11,
+    "question": "Đâu không là dấu hiệu trong Mặt chủ quan của Vi phạm pháp luật?",
+    "options": {
+      "A": "Lỗi của chủ thể.",
+      "B": "Mục đích thực hiện hành vi vi phạm pháp luật.",
+      "C": "Động cơ thực hiện hành vi vi phạm pháp luật.",
+      "D": "Chủ thể có năng lực trách nhiệm pháp lý."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 12,
+    "question": "Đâu là dấu hiệu thuộc về Khách thể của Vi phạm pháp luật?",
+    "options": {
+      "A": "Lỗi của chủ thể.",
+      "B": "Động cơ thực hiện hành vi vi phạm pháp luật.",
+      "C": "Hành vi trái pháp luật.",
+      "D": "Quyền được bảo vệ về sức khỏe bị xâm phạm."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "Hành vi của anh C thường xuyên đi làm muộn và nhiều lần tự ý nghỉ việc không lý do, đã bị quản lý trực tiếp lập biên bản, nhắc nhở nhiều lần. Hành vi của anh C thuộc vi phạm pháp luật nào?",
+    "options": {
+      "A": "Vi phạm hành chính.",
+      "B": "Vi phạm kỷ luật.",
+      "C": "Vi phạm hình sự.",
+      "D": "Vi phạm dân sự."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Sự kiện pháp lý nào sau đây đúng khi anh A đốt nến, lửa bắt vào rèm cửa gây cháy nhà anh A và một số nhà hàng xóm?",
+    "options": {
+      "A": "Hành vi không hành động.",
+      "B": "Sự biến tuyệt đối.",
+      "C": "Sự biến tương đối.",
+      "D": "Hành vi hành động."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 15,
+    "question": "Trong các chủ thể sau, chủ thể nào không có thẩm quyền áp dụng trách nhiệm pháp lý kỷ luật?",
+    "options": {
+      "A": "Bộ trưởng.",
+      "B": "Chánh tòa hình sự Tòa án nhân dân huyện.",
+      "C": "Chủ tịch nước.",
+      "D": "Thủ trưởng cơ quan, đơn vị, trường học, bệnh viện, xí nghiệp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Đâu không là yếu tố cấu thành của vi phạm pháp luật?",
+    "options": {
+      "A": "Chủ thể.",
+      "B": "Sự kiện pháp lý.",
+      "C": "Mặt khách quan.",
+      "D": "Mặt chủ quan."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Trong các hành vi sau đây, hành vi nào không phải là vi phạm pháp luật?",
+    "options": {
+      "A": "Đoàn viên thanh niên không đóng đoàn phí.",
+      "B": "Thanh niên đủ 18 tuổi trốn thực hiện nghĩa vụ quân sự.",
+      "C": "Con cái ngược đãi cha mẹ.",
+      "D": "Người kinh doanh chậm thực hiện nghĩa vụ nộp thuế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Đâu không là dấu hiệu trong Mặt khách quan của Vi phạm",
+    "options": {
+      "A": "Quan hệ xã hội được pháp luật bảo vệ nhưng bị hành vi vi phạm xâm hại tới.",
+      "B": "Mối quan hệ giữa hành vi trái pháp luật và hậu quả nguy hiểm cho xã hội.",
+      "C": "Hậu quả nguy hiểm cho xã hội.",
+      "D": "Hành vi trái pháp luật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Đâu không là dấu hiệu trong Mặt khách quan của Vi phạm pháp luật?",
+    "options": {
+      "A": "Hành vi trái pháp luật.",
+      "B": "Động cơ thực hiện vi phạm pháp luật.",
+      "C": "Hậu quả nguy hiểm cho xã hội.",
+      "D": "Mối quan hệ nhân quả giữa hành vi và hậu quả nguy hiểm cho xã hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 20,
+    "question": "Hành vi nào sau đây là vi phạm pháp luật dân sự?",
+    "options": {
+      "A": "Xây nhà trái phép.",
+      "B": "Cướp giật tài sản.",
+      "C": "Lạm dụng tín nhiệm chiếm đoạt tài sản.",
+      "D": "Không thực hiện nghĩa vụ trả tiền trong hợp đồng thuê nhà."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Trong các chủ thể sau, chủ thể nào có thẩm quyền áp dụng trách nhiệm pháp lý hình sự?",
+    "options": {
+      "A": "Nhà nước.",
+      "B": "Tòa án.",
+      "C": "Công an.",
+      "D": "Viện kiểm sát."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "question": "Một công ty xả chất thải ra sông làm cá chết hàng loạt, gây ô nhiễm môi trường. Trách nhiệm pháp lý có thể áp dụng đối với công ty này là gì?",
+    "options": {
+      "A": "Trách nhiệm hình sự và trách nhiệm dân sự.",
+      "B": "Trách nhiệm hành chính.",
+      "C": "Trách nhiệm kỷ luật.",
+      "D": "Trách nhiệm hình sự."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Hành vi vi phạm pháp luật nào là hành vi nguy hiểm nhất cho xã hội?",
+    "options": {
+      "A": "Vi phạm dân sự.",
+      "B": "Vi phạm hình sự.",
+      "C": "Vi phạm hành chính.",
+      "D": "Vi phạm kỷ luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 24,
+    "question": "Đâu không là dấu hiệu của vi phạm pháp luật?",
+    "options": {
+      "A": "Tính phải chịu trách nhiệm.",
+      "B": "Tính có lỗi.",
+      "C": "Tính trái đạo đức xã hội.",
+      "D": "Tính xác định của hành vi."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 25,
+    "question": "Hành vi nào sau đây không trái pháp luật?",
+    "options": {
+      "A": "Không cho bạn mượn xe.",
+      "B": "Không bật xi nhan khi rẽ phải.",
+      "C": "Không nộp thuế đúng thời hạn.",
+      "D": "Không thực hiện nghĩa vụ quân sự."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Hành vi nào sau đây là vi phạm kỷ luật?",
+    "options": {
+      "A": "Vượt đèn đỏ gây tai nạn nghiêm trọng.",
+      "B": "Sử dụng tài liệu khi làm bài thi.",
+      "C": "Lừa đảo chiếm đoạt tài sản trị giá 2.500.000 đồng.",
+      "D": "Đi vào đường cấm, đường ngược chiều."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Chủ thể có năng lực trách nhiệm pháp lý khi có đủ điều kiện nào sau đây?",
+    "options": {
+      "A": "Đạt độ tuổi do pháp luật quy định, có khả năng nhận thức và điều khiển hành vi.",
+      "B": "Đạt độ tuổi do pháp luật quy định, có năng lực pháp luật.",
+      "C": "Có năng lực pháp luật và năng lực hành vi.",
+      "D": "Từ đủ 18 tuổi trở lên và có nhân thân tốt."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Đâu là phương án sai khi nói về hành vi vi phạm pháp luật?",
+    "options": {
+      "A": "Phải có lỗi.",
+      "B": "Phải ở dạng hành động.",
+      "C": "Phải xâm phạm đến các quan hệ xã hội được pháp luật bảo vệ.",
+      "D": "Phải là hành vi trái pháp luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 29,
+    "question": "Hành vi nào sau đây là hành vi trái pháp luật ở dạng không hành động?",
+    "options": {
+      "A": "Không giúp người khác tự sát.",
+      "B": "Môi giới mại dâm.",
+      "C": "Không tố giác tội phạm.",
+      "D": "Không vượt đèn đỏ."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Trách nhiệm pháp lý được áp dụng với các chủ thể nào sau đây?",
+    "options": {
+      "A": "Chỉ những người từ đủ 18 tuổi trở lên.",
+      "B": "Chủ thể vi phạm pháp luật.",
+      "C": "Mọi người.",
+      "D": "Người có hành vi không hợp đạo đức."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 31,
+    "question": "Hành vi nào sau đây là vi phạm kỷ luật?",
+    "options": {
+      "A": "Sử dụng trái phép chất ma túy.",
+      "B": "Gây mất trật tự trong phòng thi.",
+      "C": "Vi phạm điều lệ Đoàn TNCS Hồ Chí Minh.",
+      "D": "Trộm cắp ti vi của người khác."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Hành vi nào sau đây là vi phạm pháp luật hình sự?",
+    "options": {
+      "A": "Điều khiển xe gắn máy không đội mũ bảo hiểm.",
+      "B": "Bán hàng lấn chiếm lòng đường, vỉa hè.",
+      "C": "Hủy hoại tài sản của người khác trị giá 2.500.000 đồng.",
+      "D": "Không trả tiền thuê nhà."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 33,
+    "question": "Đâu không là dấu hiệu trong Mặt chủ quan của Vi phạm pháp luật?",
+    "options": {
+      "A": "Động cơ thực hiện hành vi vi phạm pháp luật.",
+      "B": "Lỗi của chủ thể.",
+      "C": "Mục đích thực hiện hành vi vi phạm pháp luật.",
+      "D": "Hậu quả nguy hiểm cho xã hội."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 34,
+    "question": "Trong các chủ thể sau, chủ thể nào có thẩm quyền áp dụng trách nhiệm pháp lý dân sự?",
+    "options": {
+      "A": "Viện kiểm sát.",
+      "B": "Tòa án.",
+      "C": "Nhà nước.",
+      "D": "Công an."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 35,
+    "question": "Chỉ ra yếu tố bắt buộc có trong mặt chủ quan của vi phạm pháp luật?",
+    "options": {
+      "A": "Mục đích.",
+      "B": "Động cơ.",
+      "C": "Nhu cầu.",
+      "D": "Lỗi."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 36,
+    "question": "Khẳng định nào sau đây là SAI khi nghiên cứu về mặt chủ quan của vi phạm pháp luật?",
+    "options": {
+      "A": "Tùy thuộc vào trách nhiệm pháp lý áp dụng đối với chủ thể để xác định lỗi của chủ thể vi phạm pháp luật.",
+      "B": "Mục đích là cái chủ thể hướng tới khi thực hiện hành vi vi phạm pháp luật.",
+      "C": "Mặt chủ quan là yếu tố bắt buộc phải xem xét khi xác định hành vi vi phạm pháp luật.",
+      "D": "Động cơ là cái thúc đẩy chủ thể thực hiện hành vi vi phạm pháp luật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 37,
+    "question": "Đâu không là dấu hiệu của vi phạm pháp luật?",
+    "options": {
+      "A": "Tính có lỗi.",
+      "B": "Tính phải chịu trách nhiệm.",
+      "C": "Tính xác định của hành vi.",
+      "D": "Tính trái phong tục tập quán."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 38,
+    "question": "Quan hệ xã hội được pháp luật bảo vệ nhưng bị hành vi vi phạm pháp luật xâm hại gọi là gì?",
+    "options": {
+      "A": "Hậu quả nguy hiểm cho xã hội của vi phạm pháp luật.",
+      "B": "Khách thể của vi phạm pháp luật.",
+      "C": "Nạn nhân của vi phạm pháp luật.",
+      "D": "Đối tượng của vi phạm pháp luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 39,
+    "question": "Khẳng định nào sau đây là ĐÚNG khi nói về trách nhiệm pháp lý?",
+    "options": {
+      "A": "Mọi hành vi vi phạm pháp luật đều bị áp dụng trách nhiệm pháp lý hình sự.",
+      "B": "Mọi hành vi vi phạm pháp luật đều bị áp dụng trách nhiệm pháp lý kỷ luật.",
+      "C": "Mọi hành vi vi phạm pháp luật đều có thể bị áp dụng trách nhiệm pháp lý.",
+      "D": "Mọi hành vi vi phạm pháp luật đều bị áp dụng trách nhiệm pháp lý hành chính."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 40,
+    "question": "Hành vi nào sau đây là hành vi trái pháp luật ở dạng không hành động?",
+    "options": {
+      "A": "Không đi quá tốc độ cho phép.",
+      "B": "Tàng trữ vũ khí.",
+      "C": "Không cứu giúp người khác đang trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện để cứu giúp.",
+      "D": "Dừng xe trước đèn đỏ khi tham gia giao thông."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 41,
+    "question": "Đâu không là dấu hiệu trong Mặt khách quan của Vi phạm pháp luật?",
+    "options": {
+      "A": "Hành vi trái pháp luật.",
+      "B": "Công cụ, phương tiện thực hiện vi phạm pháp luật.",
+      "C": "Chủ thể có năng lực trách nhiệm pháp lý.",
+      "D": "Mối quan hệ giữa hành vi trái pháp luật và hậu quả nguy hiểm cho xã hội."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 42,
+    "question": "A và B dùng dao đâm chết C. Con dao được xác định là gì trong cấu thành vi phạm pháp luật của A & B?",
+    "options": {
+      "A": "Đối tượng.",
+      "B": "Chủ thể.",
+      "C": "Công cụ, phương tiện vi phạm.",
+      "D": "Khách thể."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Xác định khẳng định sai trong các trường hợp sau?",
+    "options": {
+      "A": "Chủ thể thực hiện hành vi trái pháp luật phải có năng lực trách nhiệm pháp lý.",
+      "B": "Vi phạm pháp luật là hành động xác định của con người.",
+      "C": "Chủ thể thực hiện hành vi trái pháp luật phải có lỗi.",
+      "D": "Lỗi thuộc về mặt chủ quan của vi phạm pháp luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 44,
+    "question": "Bồi thường thiệt hại thuộc loại chế tài nào?",
+    "options": {
+      "A": "Chế tài hình sự.",
+      "B": "Chế tài hành chính.",
+      "C": "Chế tài kỷ luật.",
+      "D": "Chế tài dân sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 45,
+    "question": "Xác định đối tượng của vi phạm pháp luật trong trường hợp: A trộm ti vi của B và C?",
+    "options": {
+      "A": "Ti vi.",
+      "B": "Quan hệ nhân thân.",
+      "C": "B.",
+      "D": "Quan hệ sở hữu."
+    },
+    "correctAnswer": "A"
+  }
+]

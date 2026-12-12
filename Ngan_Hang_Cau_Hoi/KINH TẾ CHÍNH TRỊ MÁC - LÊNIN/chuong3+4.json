@@ -1,0 +1,794 @@
+[
+  {
+    "id": 1,
+    "question": "Cần phải có điều kiện nào để tiền biến thành tư bản?",
+    "options": {
+      "A": "Phải tích lũy được một lượng tiền lớn; tiền phải được đưa vào kinh doanh tư bản với mục đích thu giá trị thặng dư.",
+      "B": "Phải tích lũy được một lượng hàng hóa lớn; hàng hóa phải được đưa vào kinh doanh tư bản với mục đích thu giá trị thặng dư.",
+      "C": "Phải tích lũy được một lượng máy móc lớn; máy móc phải được đưa vào kinh doanh tư bản với mục đích thu giá trị thặng dư.",
+      "D": "Phải tích lũy được một lượng tiền lớn; tiền không được đưa vào kinh doanh với mục đích thu giá trị thặng dư."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Giá trị cổ phiếu khi phát hành lần đầu gọi là gì?",
+    "options": {
+      "A": "Mệnh giá.",
+      "B": "Mệnh giá trái phiếu.",
+      "C": "Giá thị trường.",
+      "D": "Thị giá."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Địa tô tư bản là gì?",
+    "options": {
+      "A": "Phần giá trị thặng dư ngoài lợi nhuận bình quân mà nhà tư bản kinh doanh nông nghiệp phải nộp cho chủ đất.",
+      "B": "Phần tỷ suất giá trị thặng dư ngoài lợi nhuận bình quân mà nhà tư bản kinh doanh nông nghiệp phải nộp cho chủ đất.",
+      "C": "Phần giá trị thặng dư ngoài lợi nhuận mà nhà tư bản kinh doanh nông nghiệp phải nộp cho chủ đất.",
+      "D": "Phần lợi nhuận ngoài lợi nhuận bình quân mà nhà tư bản kinh doanh nông nghiệp phải nộp cho chủ đất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Công thức nào chỉ sự vận động của tư bản cho vay?",
+    "options": {
+      "A": "T-T’.",
+      "B": "H-H’.",
+      "C": "T-T.",
+      "D": "H-T’."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Công ty cổ phần là gì?",
+    "options": {
+      "A": "Một doanh nghiệp được hình thành do sự góp vốn của nhiều người thông qua phát hành cổ phiếu.",
+      "B": "Một doanh nghiệp được hình thành do sự góp vốn của một người thông qua phát hành cổ phiếu.",
+      "C": "Một doanh nghiệp được hình thành do sự góp vốn của một số người thông qua phát hành trái phiếu.",
+      "D": "Một doanh nghiệp được hình thành do sự góp vốn của nhiều người thông qua phát hành công trái."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Quy luật kinh tế cơ bản của chủ nghĩa tư bản là quy luật nào?",
+    "options": {
+      "A": "Quy luật giá trị thặng dư.",
+      "B": "Quy luật giá trị.",
+      "C": "Quy luật giá trị cạnh tranh.",
+      "D": "Quy luật giá trị lợi nhuận bình quân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Tiền công danh nghĩa được biểu hiện như thế nào?",
+    "options": {
+      "A": "Biểu hiện ở số lượng tiền tệ mà người công nhân nhận được sau một thời gian làm việc.",
+      "B": "Biểu hiện ở số lượng hàng tiêu dùng mà người công nhân nhận được sau một thời gian làm việc.",
+      "C": "Biểu hiện ở số lượng hàng hóa mà người công nhân nhận được sau một thời gian làm việc.",
+      "D": "Biểu hiện ở chất lượng tiền tệ mà người công nhân nhận được sau một thời gian làm việc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Khối lượng giá trị thặng dư (M) được tính bằng công thức nào?",
+    "options": {
+      "A": "M = m’xV",
+      "B": "M = m’xK",
+      "C": "M = mxV",
+      "D": "M = m’xC"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Điều kiện biến sức lao động thành hàng hóa là gì?",
+    "options": {
+      "A": "Người lao động phải được tự do; người lao động không có tư liệu sản xuất.",
+      "B": "Người lao động không được tự do; người lao động không có tư liệu sản xuất.",
+      "C": "Người lao động phải được tự do; người lao động có tư liệu sản xuất.",
+      "D": "Người lao động phải được tự do; người lao động không có tư liệu tiêu dùng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Nguồn gốc của tập trung tư bản là gì?",
+    "options": {
+      "A": "Các tư bản cá biệt có sẵn trong xã hội.",
+      "B": "Các tư bản thương nghiệp và công nghiệp trong xã hội.",
+      "C": "Các tư bản công nghiệp trong xã hội.",
+      "D": "Tư bản cá biệt của các nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Giá trị thặng dư tương đối được tạo ra bởi những yếu tố nào?",
+    "options": {
+      "A": "Tăng năng suất lao động, làm rút ngắn thời gian lao động cần thiết.",
+      "B": "Tăng sản lượng, làm rút ngắn thời gian lao động cần thiết.",
+      "C": "Tăng cường độ lao động, làm rút ngắn thời gian lao động cần thiết.",
+      "D": "Tăng năng suất lao động, làm rút ngắn thời gian lao động cá biệt."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Giá trị thặng dư siêu ngạch được tạo ra bởi những yếu tố nào?",
+    "options": {
+      "A": "Giá trị cá biệt của hàng hóa thấp hơn giá trị xã hội.",
+      "B": "Giá trị cá biệt của hàng hóa bằng giá trị xã hội.",
+      "C": "Giá cả cá biệt của hàng hóa thấp hơn giá trị xã hội.",
+      "D": "Giá trị xã hội của hàng hóa thấp hơn giá trị cá biệt."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Chỉ rõ điểm giống nhau giữa địa tô chênh lệch và địa tô tuyệt đối?",
+    "options": {
+      "A": "Có nguồn gốc từ giá trị thặng dư.",
+      "B": "Có nguồn gốc từ giá trị trao đổi.",
+      "C": "Tư bản bất biến.",
+      "D": "Có nguồn gốc từ giá trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Bản chất của tích lũy tư bản được thể hiện như thế nào?",
+    "options": {
+      "A": "Là chuyển hóa một phần giá trị thặng dư thành tư bản phụ thêm.",
+      "B": "Là tăng giá trị của hàng hóa sức lao động.",
+      "C": "Là quá trình điều chỉnh giá trị trao đổi của nhà tư bản.",
+      "D": "Là quá trình tăng liên tục lợi nhuận bình quân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Cấu tạo giá trị phản ánh điều gì?",
+    "options": {
+      "A": "Mối quan hệ tỷ lệ giữa giá trị tư bản bất biến và giá trị tư bản khả biến.",
+      "B": "Mối quan hệ tỷ lệ giữa giá trị tư bản cố định và giá trị tư bản khả biến.",
+      "C": "Mối quan hệ tỷ lệ giữa giá trị tư bản bất biến và giá trị tư bản cố định.",
+      "D": "Mối quan hệ tỷ lệ giữa giá trị tư bản cố định và giá trị tư bản lưu động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Các cuộc xâm chiếm thuộc địa của các nước đế quốc diễn ra mạnh mẽ vào thời gian nào?",
+    "options": {
+      "A": "Cuối thế kỷ XIX - đầu thế kỷ XX.",
+      "B": "Thế kỷ XVII.",
+      "C": "Thế kỷ XVIII.",
+      "D": "Cuối thế kỷ XVIII - đầu thế kỷ XIX."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Chủ nghĩa tư bản độc quyền nhà nước thuộc tổ chức nào?",
+    "options": {
+      "A": "Một quan hệ kinh tế, chính trị, xã hội.",
+      "B": "Một cơ chế điều tiết của Nhà nước tư sản.",
+      "C": "Một chính sách trong giai đoạn độc quyền.",
+      "D": "Một kiểu tổ chức kinh tế - xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Xuất khẩu hàng hoá là gì?",
+    "options": {
+      "A": "Xuất khẩu hàng hoá ra nước ngoài để thực hiện giá trị.",
+      "B": "Xuất khẩu máy móc ra nước ngoài.",
+      "C": "Xuất khẩu nguyên nhiên, vật liệu ra nước ngoài.",
+      "D": "Xuất khẩu giá trị ra nước ngoài."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Kết quả cạnh tranh nội bộ ngành như thế nào?",
+    "options": {
+      "A": "Hình thành giá trị xã hội (giá trị thị trường).",
+      "B": "Hình thành tỷ suất lợi nhuận bình quân.",
+      "C": "Hình thành giá cả sản xuất.",
+      "D": "Hình thành giá cả độc quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Sự hình thành các tổ chức độc quyền dựa trên cơ sở nào?",
+    "options": {
+      "A": "Tích tụ và tập trung sản xuất.",
+      "B": "Sản xuất nhỏ phân tán.",
+      "C": "Sự hoàn thiện quan hệ sản xuất tư bản chủ nghĩa.",
+      "D": "Phát triển khoa học - kỹ thuật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Khi chủ nghĩa tư bản độc quyền ra đời đã có những tác động gì đến nền kinh tế?",
+    "options": {
+      "A": "Làm cho các quy luật kinh tế của nền sản xuất hàng hoá và của chủ nghĩa tư bản có biểu hiện mới.",
+      "B": "Phủ định các quy luật trong giai đoạn chủ nghĩa tư bản tự do cạnh tranh.",
+      "C": "Không làm thay đổi các quy luật của nền sản xuất hàng hoá và của chủ nghĩa tư bản.",
+      "D": "Phủ định các quy luật của nền sản xuất hàng hoá."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Mục đích của xuất khẩu tư bản là gì?",
+    "options": {
+      "A": "Chiếm đoạt giá trị thặng dư và các nguồn lợi ở các nước nhập khẩu tư bản.",
+      "B": "Chiếm đoạt giá trị và các nguồn lợi ở các nước nhập khẩu tư bản.",
+      "C": "Tạo mối quan hệ tốt đẹp với các nước khác.",
+      "D": "Tạo điều kiện phát triển cho các nước khác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Ngày nay, sự can thiệp của nhà nước tư sản thể hiện như thế nào?",
+    "options": {
+      "A": "Sản xuất - phân phối - trao đổi - tiêu dùng.",
+      "B": "Vào khâu phân phối - trao đổi.",
+      "C": "Vào khâu sản xuất - tiêu dùng.",
+      "D": "Vào khâu sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Trong giai đoạn chủ nghĩa tư bản độc quyền, quy luật giá trị biểu hiện thành quy luật nào?",
+    "options": {
+      "A": "Quy luật giá cả độc quyền.",
+      "B": "Quy luật tỷ suất lợi nhuận bình quân.",
+      "C": "Quy luật giá cả sản xuất.",
+      "D": "Quy luật lợi nhuận bình quân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Xuất khẩu tư bản là đặc điểm của nền kinh tế giai đoạn nào?",
+    "options": {
+      "A": "Chủ nghĩa tư bản giai đoạn độc quyền.",
+      "B": "Phương thức sản xuất phong kiến.",
+      "C": "Phương thức sản xuất tư bản chủ nghĩa.",
+      "D": "Chủ nghĩa tư bản giai đoạn tự do cạnh tranh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Biện pháp cạnh tranh mà tổ chức độc quyền áp dụng đối với các xí nghiệp ngoài độc quyền là biện pháp nào?",
+    "options": {
+      "A": "Độc chiếm nguồn nguyên liệu, nhân công, v.v.",
+      "B": "Áp dụng vũ lực.",
+      "C": "Thương lượng.",
+      "D": "Chia nguồn nguyên liệu, nhân công… theo tỷ lệ nhất định."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Sự phát triển của trình độ xã hội hoá lực lượng sản xuất đòi hỏi điều gì?",
+    "options": {
+      "A": "Nhà nước can thiệp vào kinh tế với vai trò quản lý chung.",
+      "B": "Nhà nước can thiệp vào kinh tế ở cấp độ vi mô.",
+      "C": "Nhà nước không nên can thiệp vào kinh tế.",
+      "D": "Nhà nước chỉ can thiệp với vai trò “người gác cổng”."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "V.I. Lênin đưa ra luận điểm: “Hôm nay là bộ trưởng, ngày mai là chủ ngân hàng; hôm nay là chủ ngân hàng, ngày mai là bộ trưởng” là muốn nhấn mạnh về điều gì?",
+    "options": {
+      "A": "Liên minh giữa tổ chức độc quyền ngân hàng, tổ chức độc quyền công nghiệp và chính phủ.",
+      "B": "Liên minh giữa cá nhân tổ chức độc quyền ngân hàng với tổ chức độc quyền công nghiệp.",
+      "C": "Liên minh giữa tổ chức độc quyền công nghiệp với chính phủ.",
+      "D": "Liên minh giữa tổ chức độc quyền ngân hàng với chính phủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Xuất khẩu hàng hoá là một trong các đặc điểm của giai đoạn sản xuất nào?",
+    "options": {
+      "A": "Giai đoạn chủ nghĩa tư bản tự do cạnh tranh.",
+      "B": "Phương thức sản xuất tư bản chủ nghĩa.",
+      "C": "Sản xuất hàng hoá giản đơn.",
+      "D": "Giai đoạn chủ nghĩa tư bản độc quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Mối quan hệ giữa cạnh tranh và độc quyền được thể hiện như thế nào?",
+    "options": {
+      "A": "Độc quyền sinh ra từ cạnh tranh, nó đối lập với cạnh tranh nhưng không thủ tiêu cạnh tranh và làm cạnh tranh đa dạng và gay gắt hơn.",
+      "B": "Độc quyền đối lập với cạnh tranh, không thủ tiêu cạnh tranh và làm cạnh tranh đa dạng và gay gắt hơn.",
+      "C": "Độc quyền sinh ra từ cạnh tranh, nó không đối lập với cạnh tranh và làm cạnh tranh đa dạng và gay gắt hơn.",
+      "D": "Độc quyền sinh ra từ cạnh tranh, nó đối lập với cạnh tranh và thủ tiêu cạnh tranh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Sức lao động là gì?",
+    "options": {
+      "A": "Toàn bộ sức thể lực và trí lực tồn tại trong mỗi con người.",
+      "B": "Toàn bộ sức thể lực và trí lực tồn tại không có khả năng đem ra sử dụng.",
+      "C": "Toàn bộ sức thể lực tồn tại trong mỗi con người.",
+      "D": "Toàn bộ sức trí lực tồn tại trong mỗi con người."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Thị trường chứng khoán là gì?",
+    "options": {
+      "A": "Thị trường mua bán các loại chứng khoán.",
+      "B": "Thị trường mua bán các loại hàng hóa.",
+      "C": "Thị trường mua bán các loại công trái.",
+      "D": "Thị trường mua bán các loại chứng khoán chưa niêm yết trên sàn."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Chỉ rõ mâu thuẫn công thức chung của tư bản?",
+    "options": {
+      "A": "T’>T.",
+      "B": "T’<T.",
+      "C": "T’=T.",
+      "D": "T’>H’."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 34,
+    "question": "Công thức chung của tư bản phản ánh những gì?",
+    "options": {
+      "A": "Mục đích của sản xuất, lưu thông tư bản là giá trị và giá trị thặng dư.",
+      "B": "Phương tiện của lưu thông tư bản là giá trị và giá trị thặng dư.",
+      "C": "Mục đích của sản xuất, lưu thông là giá trị và giá trị thặng dư.",
+      "D": "Mục đích của sản xuất, lưu thông tư bản là giá trị sử dụng và giá trị thặng dư."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Tiền công (tiền lương) tính theo thời gian là gì?",
+    "options": {
+      "A": "Tiền lương được trả căn cứ vào thời gian làm việc của người công nhân.",
+      "B": "Tiền lương được trả căn cứ vào hiệu quả làm việc của người công nhân.",
+      "C": "Tiền lương được trả căn cứ vào năng suất làm việc của người công nhân.",
+      "D": "Tiền lương được trả căn cứ vào cường độ làm việc của người công nhân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Giá trị sử dụng của hàng hóa sức lao động được khẳng định như thế nào?",
+    "options": {
+      "A": "Chìa khóa để giải quyết mâu thuẫn công thức chung của tư bản.",
+      "B": "Chìa khóa để giải quyết mâu thuẫn giữa tư bản và lao động.",
+      "C": "Chìa khóa để giải quyết mâu thuẫn giữa tư bản và tư bản.",
+      "D": "Chìa khóa để giải quyết mâu thuẫn của lưu thông hàng hóa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 37,
+    "question": "Giá trị sử dụng của hàng hóa sức lao động, khi sử dụng sẽ tạo ra cái gì?",
+    "options": {
+      "A": "Giá trị mới lớn hơn giá trị bản thân nó.",
+      "B": "Giá trị mới bằng giá trị bản thân nó.",
+      "C": "Giá trị sử dụng mới lớn hơn giá trị sử dụng bản thân nó.",
+      "D": "Giá trị mới nhỏ hơn giá trị bản thân nó."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 38,
+    "question": "Hàng hóa sức lao động mang yếu tố nào?",
+    "options": {
+      "A": "Tinh thần và lịch sử.",
+      "B": "Vật chất và lịch sử.",
+      "C": "Tinh thần và tự do.",
+      "D": "Tinh thần và vật chất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 39,
+    "question": "Cấu tạo hữu cơ của tư bản là gì?",
+    "options": {
+      "A": "Cấu tạo giá trị của tư bản, đồng thời phản ánh sự biến đổi của cấu tạo kỹ thuật.",
+      "B": "Cấu tạo giá trị thặng dư của tư bản, đồng thời phản ánh sự biến đổi của cấu tạo kỹ thuật.",
+      "C": "Cấu tạo giá trị sử dụng của tư bản, đồng thời phản ánh sự biến đổi của cấu tạo kỹ thuật.",
+      "D": "Cấu tạo sản xuất của tư bản, đồng thời phản ánh sự biến đổi của cấu tạo kỹ thuật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Giá trị thặng dư siêu ngạch còn được gọi là gì?",
+    "options": {
+      "A": "Hình thức biến tướng của giá trị thặng dư tương đối.",
+      "B": "Hình thức biến tướng của giá trị tương đối.",
+      "C": "Hình thức biểu hiện của giá trị thặng dư tương đối.",
+      "D": "Hình thức biến tướng của giá trị thặng dư tuyệt đối."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 41,
+    "question": "Chỉ rõ thực chất của địa tô tuyệt đối?",
+    "options": {
+      "A": "Nhà tư bản đi thuê đất phải trả cho chủ đất, dù thuê mướn bất kỳ loại ruộng đất nào.",
+      "B": "Nhà tư bản đi thuê đất phải trả cho chủ đất, khi thuê mướn ruộng đất tốt.",
+      "C": "Nhà tư bản đi thuê đất phải trả cho chủ đất, khi thuê mướn ruộng đất xấu.",
+      "D": "Nhà tư bản đi thuê đất không phải trả cho chủ đất, dù thuê mướn bất kỳ loại ruộng đất nào."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 42,
+    "question": "Chủ nghĩa tư bản độc quyền là gì?",
+    "options": {
+      "A": "Giai đoạn phát triển của phương thức sản xuất tư bản chủ nghĩa.",
+      "B": "Thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "C": "Một phương thức sản xuất.",
+      "D": "Một hình thái kinh tế - xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Chủ nghĩa tư bản độc quyền xuất hiện vào thời kỳ lịch sử nào?",
+    "options": {
+      "A": "Cuối thế kỷ XIX - đầu thế kỷ XX.",
+      "B": "Thế kỷ XVIII - XIX.",
+      "C": "Giữa thế kỷ XX.",
+      "D": "Thế kỷ XVI - XVII."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "Xuất khẩu tư bản nhà nước thường hướng vào những ngành kinh tế nào?",
+    "options": {
+      "A": "Ngành thuộc kết cấu hạ tầng.",
+      "B": "Ngành có tốc độ chu chuyển vốn nhanh.",
+      "C": "Ngành công nghệ mới.",
+      "D": "Ngành thu được lợi nhuận cao."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Sự kết hợp về nhân sự giữa tổ chức độc quyền và nhà nước thể hiện như thế nào?",
+    "options": {
+      "A": "Liên minh giữa tổ chức độc quyền ngân hàng, tổ chức độc quyền công nghiệp và chính phủ.",
+      "B": "Liên minh giữa tổ chức độc quyền ngân hàng với chính phủ.",
+      "C": "Liên minh giữa tổ chức độc quyền công nghiệp với chính phủ.",
+      "D": "Liên minh giữa cá nhân tổ chức độc quyền ngân hàng với tổ chức độc quyền công nghiệp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 46,
+    "question": "V.I. Lênin đã phân tích chủ nghĩa tư bản độc quyền bằng các đặc điểm kinh tế cơ bản nào?",
+    "options": {
+      "A": "Tích tụ và tập trung tư bản; sự chi phối của hệ thống tài phiệt; xuất khẩu tư bản; phân chia thị trường thế giới; sự phân định lãnh thổ giữa các cường quốc đế quốc.",
+      "B": "Tập trung sản xuất và các tổ chức độc quyền; tư bản tài chính và bọn đầu sỏ tài chính; xuất khẩu tư bản; phân chia thế giới về kinh tế giữa các tổ chức độc quyền.",
+      "C": "Tập trung sản xuất và các tổ chức độc quyền; tư bản tài chính và bọn đầu sỏ tài chính; xuất khẩu tư bản.",
+      "D": "Tập trung sản xuất và các tổ chức độc quyền; tư bản tài chính và bọn đầu sỏ tài chính."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 47,
+    "question": "Các hình thức độc quyền phát triển từ thấp đến cao, từ lưu thông đến sản xuất và tái sản xuất. Hãy xác định trình tự phát triển của các hình thức độc quyền đó?",
+    "options": {
+      "A": "Cácten - Xanhđica - Torớt - Côngxoócxiom - Cônggôlômêrát.",
+      "B": "Cácten - Tơrớt - Côngxoócxiom - Xanhđica.",
+      "C": "Xanhđica - Cácten - Tơrớt - Công xoóc xiom - Cônggolômêrát.",
+      "D": "Tơrớt - Cácten - Xanhđica - Côngxoócxiom."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Chế độ tham dự của tư bản tài chính được thiết lập thông qua yếu tố nào?",
+    "options": {
+      "A": "Số cổ phiếu khống chế để nắm công ty mẹ, con, cháu…",
+      "B": "Yêu cầu hành chính của các tổ chức độc quyền công nghiệp.",
+      "C": "Yêu cầu hành chính của các ngân hàng.",
+      "D": "Quyết định hành chính của nhà nước."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 49,
+    "question": "Các tổ chức độc quyền của các quốc gia cạnh tranh với nhau trên thị trường quốc tế sẽ dẫn đến hiện tượng gì?",
+    "options": {
+      "A": "Thoả hiệp với nhau hình thành các tổ chức độc quyền quốc tế.",
+      "B": "Đấu tranh không khoan nhượng.",
+      "C": "Các tổ chức độc quyền sẽ thôn tính nhau.",
+      "D": "Sẽ có tổ chức độc quyền bị phá sản, còn lại những tổ chức độc quyền mạnh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 50,
+    "question": "Chỉ rõ vai trò của tư bản khả biến?",
+    "options": {
+      "A": "Bộ phận trực tiếp tạo ra giá trị thặng dư.",
+      "B": "Bộ phận trực tiếp tạo ra sản phẩm.",
+      "C": "Bộ phận trực tiếp tạo ra giá trị sử dụng.",
+      "D": "Bộ phận gián tiếp tạo ra giá trị thặng dư."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Tích tụ tư bản là gì?",
+    "options": {
+      "A": "Quá trình tăng quy mô của tư bản cá biệt bằng cách tư bản hóa một phần giá trị thặng dư.",
+      "B": "Quá trình tăng quy mô của tư bản xã hội bằng cách tư bản hóa một phần giá trị thặng dư.",
+      "C": "Quá trình giảm quy mô của tư bản xã hội bằng cách tư bản hóa một phần giá trị thặng dư.",
+      "D": "Quá trình tăng giảm quy mô của tư bản cá biệt bằng cách tư bản hóa một phần giá trị thặng dư."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 52,
+    "question": "Chỉ rõ hai hình thức tiền công cơ bản?",
+    "options": {
+      "A": "Tiền công theo thời gian và tiền công theo sản phẩm.",
+      "B": "Tiền công theo giờ và tiền công theo sản phẩm.",
+      "C": "Tiền công theo tháng và tiền công theo sản phẩm.",
+      "D": "Tiền công theo thời gian và tiền công theo lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 53,
+    "question": "Giá trị sức lao động được đo lường gián tiếp bằng yếu tố nào?",
+    "options": {
+      "A": "Giá trị những tư liệu tiêu dùng để nuôi sống người lao động.",
+      "B": "Giá trị những tư liệu tiêu dùng để nuôi sống nhà tư bản.",
+      "C": "Giá trị sử dụng những tư liệu tiêu dùng để nuôi sống người lao động.",
+      "D": "Giá trị những tư liệu sản xuất để nuôi sống người lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 54,
+    "question": "Tư bản giả là tư bản tồn tại dưới hình thức nào?",
+    "options": {
+      "A": "Chứng khoán có giá.",
+      "B": "Trái phiếu có giá.",
+      "C": "Mệnh giá trái phiếu.",
+      "D": "Công trái có giá."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 55,
+    "question": "Về bản chất lợi nhuận và giá trị thặng dư giống nhau ở điểm nào?",
+    "options": {
+      "A": "Lao động không công của công nhân.",
+      "B": "Lao động phức tạp của công nhân.",
+      "C": "Lao động cụ thể của công nhân.",
+      "D": "Lao động trừu tượng của công nhân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 56,
+    "question": "Chủ nghĩa tư bản độc quyền nhà nước là gì?",
+    "options": {
+      "A": "Một giai đoạn của phương thức sản xuất tư bản chủ nghĩa.",
+      "B": "Một kiểu tổ chức kinh tế - xã hội.",
+      "C": "Một phương thức sản xuất mới.",
+      "D": "Giai đoạn đầu của phương thức sản xuất sau Công nguyên."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 57,
+    "question": "Mục đích cạnh tranh giữa các nhà tư bản trong nội bộ tổ chức độc quyền là gì?",
+    "options": {
+      "A": "Giành những điều kiện thuận lợi trong sản xuất và tiêu thụ hàng hóa để thu được lợi nhuận cao hơn.",
+      "B": "Giành tỷ lệ cao hơn trong quá trình sản xuất hàng hóa để thu được giá trị cao hơn.",
+      "C": "Giành thị trường để tiêu thụ hàng hóa nhằm thu được lợi nhuận cao hơn.",
+      "D": "Thôn tính lẫn nhau để tranh giành thị trường tiêu thụ hàng hóa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 58,
+    "question": "Mục đích của xuất khẩu tư bản nhà nước là gì?",
+    "options": {
+      "A": "Kinh tế - Chính trị - Quân sự.",
+      "B": "Kinh tế.",
+      "C": "Quân sự.",
+      "D": "Kinh tế - Chính trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 59,
+    "question": "Địa tô chênh lệch I là gì?",
+    "options": {
+      "A": "Là địa tô thu được trên những loại ruộng đất có điều kiện tự nhiên thuận lợi.",
+      "B": "Là địa tô thu được trên những loại ruộng đất có điều kiện tự nhiên không thuận lợi.",
+      "C": "Là địa tô thu được trên những loại ruộng đất do thâm canh làm tăng năng suất.",
+      "D": "Là địa tô thu được trên những loại ruộng đất có vị trí thuận lợi."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 60,
+    "question": "Trong các nhà kinh điển của chủ nghĩa Mác - Lênin, ai là người khái quát về nguyên nhân ra đời của chủ nghĩa tư bản độc quyền bằng câu: “Tự do cạnh tranh đẻ ra tập trung sản xuất và sự tập trung sản xuất này, khi phát triển tới một mức độ nhất định, lại dẫn tới độc quyền”?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "C.Mác.",
+      "C": "Ph.Ăngghen.",
+      "D": "C.Mác và Ph.Ăngghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 61,
+    "question": "Chỉ rõ các hình thức cơ bản của địa tô tư bản chủ nghĩa?",
+    "options": {
+      "A": "Địa tô chênh lệch; địa tô tuyệt đối.",
+      "B": "Địa tô tuyệt đối; địa tô độc quyền.",
+      "C": "Địa tô chênh lệch I; địa tô chênh lệch II.",
+      "D": "Địa tô chênh lệch; địa tô độc quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 62,
+    "question": "Động cơ chủ yếu của tích lũy tư bản là gì?",
+    "options": {
+      "A": "Quy luật giá trị thặng dư.",
+      "B": "Quy luật giá cả sản xuất.",
+      "C": "Quy luật giá trị.",
+      "D": "Quy luật cung cầu."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 63,
+    "question": "Tỷ suất lợi tức (z’) được xác định như thế nào?",
+    "options": {
+      "A": "Tỷ lệ phần trăm giữa lợi tức và tổng số tư bản cho vay.",
+      "B": "Tỷ lệ phần trăm giữa giá trị thặng dư và tổng số tư bản cho vay.",
+      "C": "Tỷ lệ phần trăm giữa lợi nhuận và tổng số tư bản cho vay.",
+      "D": "Tỷ lệ phần trăm giữa tỷ suất lợi nhuận và tổng số tư bản cho vay."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 64,
+    "question": "Sự ra đời chủ nghĩa tư bản độc quyền nhà nước nhằm mục đích gì?",
+    "options": {
+      "A": "Phục vụ lợi ích của tổ chức độc quyền tư nhân và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+      "B": "Phục vụ lợi ích của nhà nước tư sản và duy trì chủ nghĩa tư bản.",
+      "C": "Phục vụ lợi ích của nhân dân lao động và phát triển chủ nghĩa tư bản.",
+      "D": "Phục vụ lợi ích của tổ chức độc quyền tư nhân và cứu nguy cho chủ nghĩa tư bản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 65,
+    "question": "Chỉ rõ công thức chung của tư bản?",
+    "options": {
+      "A": "T-H-T’.",
+      "B": "H-T-H.",
+      "C": "T-SX-T’.",
+      "D": "H-T-H’."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 66,
+    "question": "Quy luật giá trị thặng dư biểu hiện như thế nào trong giai đoạn chủ nghĩa tư bản độc quyền?",
+    "options": {
+      "A": "Biểu hiện thành quy luật lợi nhuận độc quyền cao.",
+      "B": "Biểu hiện thành quy luật giá cả sản xuất.",
+      "C": "Biểu hiện thành quy luật tỷ suất lợi nhuận bình quân.",
+      "D": "Biểu hiện thành quy luật giá cả độc quyền cao."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 67,
+    "question": "Bản chất của tiền công trong chủ nghĩa tư bản là gì?",
+    "options": {
+      "A": "Giá cả của hàng hóa sức lao động.",
+      "B": "Giá cả của hàng hóa.",
+      "C": "Giá cả của hàng hóa lao động.",
+      "D": "Giá cả của lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 68,
+    "question": "Vai trò mới của ngân hàng trong giai đoạn chủ nghĩa tư bản độc quyền là gì?",
+    "options": {
+      "A": "Khống chế hoạt động của nền kinh tế tư bản chủ nghĩa.",
+      "B": "Đầu tư tư bản trong nền kinh tế tư bản chủ nghĩa.",
+      "C": "Trung gian thanh toán trong nền kinh tế tư bản chủ nghĩa.",
+      "D": "Trung gian tín dụng trong nền kinh tế tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 69,
+    "question": "Địa tô tư bản chủ nghĩa là gì?",
+    "options": {
+      "A": "Phần giá trị thặng dư ngoài lợi nhuận bình quân của nhà tư bản.",
+      "B": "Phần giá trị ngoài lợi nhuận bình quân của nhà tư bản.",
+      "C": "Phần giá trị cá biệt ngoài lợi nhuận bình quân của nhà tư b",
+      "D": "Phần lợi nhuận ngoài lợi nhuận bình quân của nhà tư bản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 70,
+    "question": "Thế nào là tập trung tư bản?",
+    "options": {
+      "A": "Là quá trình liên kết, hợp nhất các tư bản cá biệt trong xã hội thành một tư bản lớn hơn.",
+      "B": "Là quá trình liên kết, hợp nhất các tư bản xã hội trong xã hội thành một tư bản lớn hơn.",
+      "C": "Là quá trình liên kết, hợp nhất các tư bản tiền tệ trong xã hội thành một tư bản lớn hơn.",
+      "D": "Là quá trình liên kết, hợp nhất các tư bản thương nghiệp trong xã hội thành một tư bản lớn hơn."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 71,
+    "question": "Lợi nhuận bình quân được xác định như thế nào?",
+    "options": {
+      "A": "Lợi nhuận bằng nhau của những lượng vốn tư bản đầu tư bằng nhau khi đầu tư vào các ngành khác nhau.",
+      "B": "Lợi nhuận không bằng nhau của những lượng vốn tư bản đầu tư bằng nhau khi đầu tư vào các ngành khác nhau.",
+      "C": "Lợi nhuận bằng nhau của những lượng vốn tư bản đầu tư không bằng nhau khi đầu tư vào các ngành khác nhau.",
+      "D": "Lợi nhuận khác nhau của những lượng vốn tư bản đầu tư khác nhau khi đầu tư vào các ngành khác nhau."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 72,
+    "question": "Trước thi một ngày nên làm gì 🙄",
+    "options": {
+      "A": "Luyện mắt tinh tai thính 🙄",
+      "B": "Thắp hương 🥲",
+      "C": "Thâu đêm chơi game 😊",
+      "D": "Thâu đêm ôn bài 😇"
+    },
+    "correctAnswer": "A"
+  }
+]

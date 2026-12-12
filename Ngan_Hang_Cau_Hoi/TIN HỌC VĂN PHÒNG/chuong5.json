@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "question": "Địa chỉ thư điện tử có dạng",
+    "options": {
+      "A": "Tên đường phố # Viết tắt của tên quốc gia",
+      "B": "Tên đăng nhập @ Địa chỉ máy chủ thư điện tử",
+      "C": "Tên người sử dụng & Tên máy chủ của thư điện tử",
+      "D": "Tên đăng nhập .@ Viết tắt của tên quốc gia"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 2,
+    "question": "Để tìm kiếm thông tin tuyển sinh đại học phenikaa, em sử dụng từ khóa nào sau đây để thu hẹp phạm vi tìm kiếm?",
+    "options": {
+      "A": "uyển sinh Đại học Phenikaa",
+      "B": "“tuyển sinh Phenikaa”",
+      "C": "“tuyển sinh Đại học Phenikaa”",
+      "D": "“tuyển sinh” + “Đại học Phenikaa”."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Thuật ngữ viết tắt bằng tiếng Anh của mạng diện rộng là gì?",
+    "options": {
+      "A": "LAN (Local Area Network)",
+      "B": "WAN (Wide Area Network)",
+      "C": "GAN (Global Area Network)",
+      "D": "MAN (Metropolitan Area Network)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Thuật ngữ viết tắt bằng tiếng Anh của mạng toàn cục là gì?",
+    "options": {
+      "A": "LAN (Local Area Network)",
+      "B": "WAN (Wide Area Network)",
+      "C": "GAN(Global Area Network)",
+      "D": "MAN (Metropolitan Area Network)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Địa chỉ IP nào sau đây không hợp lệ",
+    "options": {
+      "A": "192.168.1.1",
+      "B": "192.168.100.1",
+      "C": "192.168.10.123",
+      "D": "192.168.10.360"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 6,
+    "question": "Chọn phát biểu đúng về tên miền.",
+    "options": {
+      "A": "Tên miền là tên giao dịch của 1 công ty hay tổ chức sử dụng trên Internet .",
+      "B": "Tất cả các câu trên đều đúng.",
+      "C": "Công việc chuyển đổi từ tên miền sang địa chỉ IP do máy chủ DNS đảm trách.",
+      "D": "Tên miền là tên gọi nhớ về một địa chỉ IP."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Chọn phát biểu đúng về địa chỉ IP",
+    "options": {
+      "A": "Cả 2 câu đều đúng",
+      "B": "Địa chỉ IP bao gồm 32 bit được chia thành 4 nhóm, mỗi nhóm cách nhau bằng dấu chấm (.).",
+      "C": "Cả 2 câu đều sai.",
+      "D": "Địa chỉ IP dùng để xác định đối tượng nhận và gửi thông tin trên Internet."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Các máy tính được kết nối với nhau trong phạm vi một văn phòng gọi là mạng:",
+    "options": {
+      "A": "WAN",
+      "B": "MAN",
+      "C": "LAN",
+      "D": "INTERNET"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Hai máy tính có thể kết nối trực tiếp với nhau để trao đổi thông tin, mạng kết nối 2 máy tính đó thuộc loại mạng nào?",
+    "options": {
+      "A": "Mạng MAN",
+      "B": "Mạng WAN",
+      "C": "Mạng Internet",
+      "D": "Mạng LAN"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Ipv4 được chia thành mấy lớp?",
+    "options": {
+      "A": "5 lớp",
+      "B": "6 lớp",
+      "C": "4 lớp",
+      "D": "3 lớp"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Khi đặt mật khẩu cho thư điện tử của mình, nên đặt mật khẩu như thế nào để đảm bảo tính bảo mật?",
+    "options": {
+      "A": "Mật khẩu là dãy số từ 0 đến 9, và chữ cái",
+      "B": "Mật khẩu có ít nhất năm kí tự và có đủ các kí tự như chữ hoa, chữ thường, chữ số",
+      "C": "Mật khẩu là ngày sinh của mình",
+      "D": "Mật khẩu giống tên của địa chỉ thư"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 12,
+    "question": "Phát biểu nào sau đây đúng?",
+    "options": {
+      "A": "Internet chỉ là mạng kết nối các trang thông tin trên phạm vi toàn cầu.",
+      "B": "Internet là mạng truyền hình kết nối các thiết bị nghe nhìn trong phạm vi một quốc gia",
+      "C": "Internet là mạng kết nối các thiết bị có sử dụng chung nguồn điện.",
+      "D": "Internet là một mạng các máy tính liên kết với nhau trên toàn cầu."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "Câu nào trong các câu sau là phát biểu chính xác nhất về mạng Internet ?",
+    "options": {
+      "A": "Là môi trường truyền thông toàn cầu dựa trên kỹ thuật máy tính",
+      "B": "Là mạng sử dụng chung cho mọi người, có rất nhiều dữ liệu phong phú",
+      "C": "Là mạng của các mạng, có quy mô toàn cầu",
+      "D": "Là mạng có quy mô toàn cầu hoạt động dựa trên giao thức TCP/IP"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 14,
+    "question": "Trang chủ là gì?",
+    "options": {
+      "A": "Tất cả các câu trên đều đúng.",
+      "B": "Là một trang web đầu tiên của Website.",
+      "C": "Là địa chỉ của Website.",
+      "D": "Là tập hợp các trang web có liên quan đến nhau"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 15,
+    "question": "Với thư điện tử, phát biểu nào sau đây là sai? (Chọn các phương án đúng) (chọn 2)",
+    "options": {
+      "A": "Có thể gửi một thư cho nhiều người cùng lúc",
+      "B": "Một người có thể gửi thư cho chính mình ở cùng địa chỉ thư điện tử",
+      "C": "Địa chỉ Email: tinvanphong@.gmail.com",
+      "D": "Hai người có thể có địa chỉ thư điện tử giống hệt nhau"
+    },
+    "correctAnswer": [
+      "C",
+      "D"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 16,
+    "question": "Câu nào sau đây sai?",
+    "options": {
+      "A": "Giao thức RARP dùng để tìm địa chỉ IP từ địa chỉ vật lý",
+      "B": "Có thể gán nhiều hơn một địa chỉ IP cho một địa chỉ vật lý",
+      "C": "Địa chỉ vật lý không cố định",
+      "D": "Giao thức ARP dùng để tìm địa chỉ vật lý từ địa chỉ IP"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 17,
+    "question": "Dịch vụ mạng SMTP dùng để:",
+    "options": {
+      "A": "Gửi thư điện tử",
+      "B": "Cấp địa chỉ cho máy trạm",
+      "C": "Nhận thư điện tử",
+      "D": "Phân giải tên và địa chỉ"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "IAP là gì?",
+    "options": {
+      "A": "Tất cả đều dùng.",
+      "B": "Là nhà cung cấp thông tin trên Internet.",
+      "C": "Là nhà cung cấp dịch vụ Internet.",
+      "D": "Là nhà cung cấp cổng truy cập Internet cho các mạng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 19,
+    "question": "Làm thế nào để kết nối Internet?",
+    "options": {
+      "A": "Người dùng đăng kí với một nhà cung cấp dịch vụ Internet (ISP) để được hỗ trợ cài đặt và cấp quyền truy cập Internet",
+      "B": "Wi-Fi",
+      "C": "Người dùng đăng kí với một nhà cung cấp dịch vụ Internet để được cấp quyền truy cập Internet",
+      "D": "Người dùng đăng kí với một nhà cung cấp dịch vụ Internet để được hỗ trợ cài đặt Internet"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách",
+    "options": {
+      "A": "Trà sữa nè",
+      "B": "Ngô nướng (trừ cổng trường :)) )",
+      "C": "Lời kẹm ưn so ciuu",
+      "D": "Chia sẻ tài liệu với chúng tớ"
+    },
+    "correctAnswer": "A"
+  }
+]

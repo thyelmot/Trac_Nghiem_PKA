@@ -1,0 +1,288 @@
+[
+  {
+    "id": 1,
+    "question": "Lập kế hoạch chiến lược thường do cấp quản trị nào thực hiện?",
+    "options": {
+      "A": "Quản trị cấp cao",
+      "B": "Quản trị cấp trung",
+      "C": "Quản trị cấp cơ sở",
+      "D": "Cả 3 cấp quản trị"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Đâu là ý nghĩa của quản trị theo mục tiêu (MBO), ngoại trừ:",
+    "options": {
+      "A": "Tăng tính chủ động sáng tạo của nhân viên cấp dưới",
+      "B": "Động viên khuyến khích nhân viên cấp dưới tốt hơn",
+      "C": "Góp phần đào tạo và huấn luyện nhân viên cấp dưới",
+      "D": "Tăng tính chủ động trong việc ra quyết định của nhà quản trị"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 3,
+    "question": "Bước đầu tiên trong quá trình lập kế hoạch chiến lược là gì?",
+    "options": {
+      "A": "Phân tích các đe dọa và cơ hội môi trường",
+      "B": "Xác định sứ mệnh và các mục tiêu của tổ chức",
+      "C": "Đánh giá điểm mạnh và điểm yếu của tổ chức",
+      "D": "Xây dựng các kế hoạch chiến lược để lựa chọn"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Bước cuối cùng trong quá trình lập kế hoạch chiến lược là gì?",
+    "options": {
+      "A": "Kiểm tra và đánh giá kết quả",
+      "B": "Triển khai các kế hoạch tác nghiệp",
+      "C": "Triển khai kế hoạch chiến lược",
+      "D": "Lặp lại quá trình lập kế hoạch"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Chu trình lập kế hoạch có hai bước chính nào?",
+    "options": {
+      "A": "(1) Lập kế hoạch, sau đó (2) nhận phản hồi.",
+      "B": "(1) Lập kế hoạch, sau đó (2) Đặt ra mục tiêu.",
+      "C": "(1) Đặt ra mục tiêu, sau đó (2) Lập kế hoạch.",
+      "D": "(1) Xem xét các kế hoạch trước đó, sau đó (2) Đánh giá các kế hoạch."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "question": "Đặc tính của quản trị theo mục tiêu (MBO) là mỗi thành viên trong tổ chức… ràng buộc và… hành động trong suốt quá trình quản trị.",
+    "options": {
+      "A": "Cam kết, tự nguyện",
+      "B": "Chấp nhận, tích cực",
+      "C": "Tự nguyện, tích cực",
+      "D": "Tự nguyện, cam kết"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 7,
+    "question": "Tuyên bố sứ mệnh và tuyên bố tầm nhìn nhằm trả lời hai câu hỏi nào?",
+    "options": {
+      "A": "Chúng ta muốn trở thành gì?; Lý do của chúng ta tồn tại là gì?",
+      "B": "Lý do tồn tại của chúng ta là gì?; Chúng ta muốn trở thành gì?",
+      "C": "Chúng tôi cung cấp những sản phẩm dịch vụ gì?; Lý do chúng ta tồn tại là gì?",
+      "D": "Chúng ta muốn trở thành gì?; Chúng tôi cung cấp những sản phẩm dịch vụ gì?"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 8,
+    "question": "Kế hoạch dài hạn trong tổ chức thường có thời gian bao lâu?",
+    "options": {
+      "A": "Dưới 1 năm",
+      "B": "Từ 1 đến 3 năm",
+      "C": "Từ 3 đến 5 năm",
+      "D": "Trên 5 năm"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 9,
+    "question": "Quản trị theo mục tiêu MBO là gì?",
+    "options": {
+      "A": "Là cách quản trị thông qua việc mọi thành viên tự mình xác định mục tiêu",
+      "B": "Là cách quản trị thông qua việc mọi thành viên quản lý và thực hiện những mục tiêu doanh nghiệp đề ra",
+      "C": "Là cách quản trị thông qua việc mọi thành viên xác định mục tiêu và thực hiện mục tiêu đó",
+      "D": "Là cách quản trị thông qua việc mọi thành viên xác định mục tiêu, tự mình quản lý và thực hiện các mục tiêu đề ra"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Phân loại kế hoạch căn cứ vào các yếu tố nào?",
+    "options": {
+      "A": "Phạm vi; Độ dài thời gian",
+      "B": "Tần suất sử dụng",
+      "C": "Tính cụ thể",
+      "D": "Tất cả các đáp án đều đúng"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 11,
+    "question": "Các thành phần chính của lập kế hoạch là gì?",
+    "options": {
+      "A": "Sứ mệnh, các mục tiêu, các bản kế hoạch, đạt được mục tiêu",
+      "B": "Lập kế hoạch chiến lược, tạo ra một tuyên bố sứ mệnh và tạo ra một tuyên bố tầm nhìn",
+      "C": "Lập kế hoạch hoạt động, tạo tuyên bố sứ mệnh và phát triển kế hoạch tuyển dụng",
+      "D": "Hoạch định chiến lược, lập kế hoạch hoạt động và chuẩn bị tuyên bố tầm nhìn"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Mục tiêu nào sau đây được diễn đạt tốt nhất theo SMART?",
+    "options": {
+      "A": "Xây dựng thêm một số nhà máy trong thời gian tới",
+      "B": "Đạt doanh số gấp 3 lần vào cuối năm",
+      "C": "Nâng mức thu nhập bình quân của nhân viên bán hàng lên 5 triệu/tháng vào năm 2023",
+      "D": "Thành lập công ty thành công hơn Apple trong 2 năm tới"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 13,
+    "question": "Việc đánh giá những điểm mạnh và điểm yếu cho phép các nhà quản trị….",
+    "options": {
+      "A": "Tìm được phương pháp kinh doanh phù hợp",
+      "B": "Nhận diện những năng lực cốt lõi của tổ chức",
+      "C": "Tạo ra những cơ hội nâng cao khả năng cho tổ chức",
+      "D": "Tiếp cận gần hơn với những khách hàng tiềm năng"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Mục đích của lập kế hoạch không bao gồm yếu tố nào?",
+    "options": {
+      "A": "Phối hợp nỗ lực của toàn bộ tổ chức",
+      "B": "Giảm sự chồng chéo",
+      "C": "Là cơ sở cho hoạt động kiểm soát",
+      "D": "Loại trừ khả năng biến động của môi trường"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Lập kế hoạch là gì?",
+    "options": {
+      "A": "Xác định những mục tiêu và các biện pháp thực hiện mục tiêu",
+      "B": "Xây dựng các kế hoạch dài hạn",
+      "C": "Xây dựng các kế hoạch hàng năm",
+      "D": "Xây dựng kế hoạch cho hoạt động của toàn công ty"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Kế hoạch sử dụng nhiều lần là những cách thức hành động đã được tiêu chuẩn hóa để giải quyết những tình huống ……và có thể lường trước.",
+    "options": {
+      "A": "Ít xảy ra",
+      "B": "Thường xảy ra",
+      "C": "Phát sinh",
+      "D": "Xuất hiện"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Điều nào sau đây KHÔNG được coi là một phần của chức năng lập kế hoạch?",
+    "options": {
+      "A": "Xác định mục tiêu",
+      "B": "Thúc đẩy/động viên nhân viên",
+      "C": "Đưa ra các chiến lược",
+      "D": "Ra quyết định"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Quản trị theo mục tiêu (MBO) được đặt ra theo cách nào?",
+    "options": {
+      "A": "Từ cấp cao",
+      "B": "Từ cấp dưới",
+      "C": "Cấp trên định hướng và cùng cấp dưới để ra mục tiêu",
+      "D": "Mục tiêu trở thành cam kết"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Trong quá trình hoạch định chiến lược, những hoạt động nào có thể được tiến hành đồng thời?",
+    "options": {
+      "A": "Xây dựng chiến lược để lựa chọn, triển khai các kế hoạch chiến lược, kiểm tra và đánh gía kết quả",
+      "B": "Xây dựng chiến lược để lựa chọn, triển khai các kế hoạch chiến lược, triển khai các kế hoạch tác nghiệp",
+      "C": "Xác định sứ mệnh và các mục tiêu của tổ chức, đánh giá những điểm mạnh và điểm yếu của tổ chức",
+      "D": "Lập kế hoạch và đánh giá kết quả thực hiện"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 20,
+    "question": "Nội dung của hoạch định bao gồm các yếu tố, ngoại trừ:",
+    "options": {
+      "A": "Thiết lập mục tiêu",
+      "B": "Phân tích dây chuyền giá trị",
+      "C": "Phân tích nội bộ doanh nghiệp",
+      "D": "Xây dựng hệ thống kiểm soát"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Trong bước Phân tích những đe dọa và cơ hội của môi trường, những áp lực cạnh tranh trong ngành và trên thị trường bao gồm:",
+    "options": {
+      "A": "Sự cạnh tranh của các doanh nghiệp hoạt động trong ngành, quyền thương lượng, trả giá của nhà cung cấp, sự đe dọa của hàng hóa hay dịch vụ thay thế, sự đe dọa của các đối thủ cạnh tranh",
+      "B": "Sự cạnh tranh của các doanh nghiệp hoạt động trong ngành, quyền thương lượng, trả giá của nhà cung cấp, sự đe dọa của hàng hóa hay dịch vụ thay thế, sự đe dọa của các đối thủ cạnh tranh, quyền thương lượng, trả giá của khách hàng",
+      "C": "Sự cạnh tranh của các doanh nghiệp hoạt động khác ngành, quyền thương lượng, trả giá của nhà cung cấp, sự đe dọa của hàng hóa hay dịch vụ thay thế, sự đe dọa của các đối thủ cạnh tranh, quyền thương lượng, trả giá của khách hàng",
+      "D": "Tất cả các đáp án đều sai"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "question": "Theo ma trận tăng trưởng và tham gia thị trường của BCG, khi công ty xác định mục tiêu chiến lược và ngân sách để giao phó cho mỗi đơn vị kinh doanh chiến lược, các mục tiêu cụ thể là:",
+    "options": {
+      "A": "Xây dựng (build), phát triển (improve), duy trì (hold), gặt hái ngay (harvest)",
+      "B": "Xây dựng (build), phát triển (improve), duy trì (hold), loại bỏ (divest)",
+      "C": "Xây dựng (build), duy trì (hold), gặt hái ngay (harvest), loại bỏ (divest)",
+      "D": "Phát triển (improve), duy trì (hold), loại bỏ (divest), gặt hái ngay (harvest)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 23,
+    "question": "Bước thứ ba trong quá trình lập kế hoạch chiến lược là gì?",
+    "options": {
+      "A": "Phân tích các đe dọa và cơ hội môi trường",
+      "B": "Xác định sứ mệnh và các mục tiêu của tổ chức",
+      "C": "Đánh giá điểm mạnh và điểm yếu của tổ chức",
+      "D": "Xây dựng các kế hoạch chiến lược để lựa chọn"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 24,
+    "question": "Một mục tiêu được thiết lập không nhất thiết phải có đặc điểm nào sau đây?",
+    "options": {
+      "A": "Thách thức nhưng khả thi",
+      "B": "Phải mang tính dài hạn",
+      "C": "Chú trọng vào kết quả",
+      "D": "Phải được trình bày bằng văn bản"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Học lại?",
+    "options": {
+      "A": "Yeppp",
+      "B": "Yess",
+      "C": "Cóa",
+      "D": "Kó"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 26,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách",
+    "options": {
+      "A": "Trà sữa nè",
+      "B": "Ngô nướng (trừ cổng trường:)) )",
+      "C": "Lời kẹm ưn so ciuu",
+      "D": "Chia sẻ tài liệu với chúng tớ"
+    },
+    "correctAnswer": "A"
+  }
+]

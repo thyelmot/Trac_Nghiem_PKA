@@ -1,0 +1,596 @@
+[
+  {
+    "id": 1,
+    "question": "Chọn phương án điền vào chỗ trống hoàn thiện luận điểm của C. Mác: “Tôi coi sự phát triển của những hình thái kinh tế - xã hội là một quá trình lịch sử -…”?",
+    "options": {
+      "A": "Tự nhiên.",
+      "B": "Tất yếu.",
+      "C": "Khách quan.",
+      "D": "Đi lên."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Chọn phương án trả lời đúng về nguyên nhân trực tiếp của sự ra đời giai cấp trong xã hội?",
+    "options": {
+      "A": "Sự xuất hiện chế độ tư hữu về tư liệu sản xuất.",
+      "B": "Sự phát triển của lực lượng sản xuất.",
+      "C": "Sự phân hóa giàu nghèo trong xã hội.",
+      "D": "Sự chênh lệch về khả năng giữa các tập đoàn người."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Theo trật tự từ trái qua phải, hình thức sắp xếp nào là đúng với sự phát triển của cộng đồng người trong lịch sử?",
+    "options": {
+      "A": "Thị tộc - bộ lạc - bộ tộc - dân tộc.",
+      "B": "Dân tộc - thị tộc - bộ lạc - bộ tộc.",
+      "C": "Bộ lạc - bộ tộc - thị tộc - dân tộc.",
+      "D": "Thị tộc - bộ tộc - bộ lạc - dân tộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Theo chủ nghĩa duy vật lịch sử, nguyên nhân sâu xa của cách mạng xã hội là gì?",
+    "options": {
+      "A": "Mâu thuẫn giữa LLSX phát triển với QHSX lỗi thời.",
+      "B": "Mâu thuẫn giữa các đảng phái đối lập.",
+      "C": "Mâu thuẫn giữa nhà nước và nhân dân.",
+      "D": "Mâu thuẫn về lợi ích của các giai cấp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Tâm lý xã hội và hệ tư tưởng là hai cấp độ phản ánh khác nhau của khái niệm nào?",
+    "options": {
+      "A": "Ý thức xã hội.",
+      "B": "Tồn tại xã hội.",
+      "C": "Cơ sở hạ tầng.",
+      "D": "Kiến trúc thượng tầng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Tính độc lập tương đối của ý thức xã hội thể hiện ở những điểm nào?",
+    "options": {
+      "A": "Tính lạc hậu, tính vượt trước, tính kế thừa, tính tác động lẫn nhau, tính tác động trở lại của ý thức xã hội với tồn tại xã hội.",
+      "B": "Tính vượt trước, tính kế thừa, tính tác động lẫn nhau, tính tác động trở lại của ý thức xã hội với tồn tại xã hội.",
+      "C": "Tính tác động lẫn nhau, tính tác động trở lại của ý thức xã hội với tồn tại xã hội.",
+      "D": "Tính kế thừa, tính tác động lẫn nhau, tính tác động trở lại của ý thức xã hội với tồn tại xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Triết học nào cho rằng: tồn tại xã hội quyết định ý thức xã hội, đồng thời ý thức xã hội có tính độc lập tương đối, nó có thể tác động trở lại tồn tại xã hội?",
+    "options": {
+      "A": "Chủ nghĩa duy vật lịch sử.",
+      "B": "Chủ nghĩa duy vật siêu hình.",
+      "C": "Chủ nghĩa duy vật chất phác.",
+      "D": "Chủ nghĩa duy vật tầm thường."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Dưới góc độ tính chất phản ánh thì hệ tư tưởng được phân chia thành bao nhiêu loại?",
+    "options": {
+      "A": "2 loại.",
+      "B": "5 loại.",
+      "C": "3 loại.",
+      "D": "4 loại."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "“Nhân chi sơ, tính bản thiện” (người sinh ra, tính vốn thiện) là câu nói của triết gia nào?",
+    "options": {
+      "A": "Mạnh Tử.",
+      "B": "Khổng Tử.",
+      "C": "Lão Tử.",
+      "D": "Tuân Tử."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Cá nhân là sản phẩm của xã hội theo nghĩa nào?",
+    "options": {
+      "A": "Xã hội quy định nhu cầu, phương hướng phát triển của cá nhân.",
+      "B": "Mỗi cá nhân ra đời, tồn tại trong những mối quan hệ xã hội nhất định.",
+      "C": "Cá nhân là một con người trong xã hội.",
+      "D": "Xã hội là môi trường, điều kiện, phương tiện để phát triển cá nhân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Bản chất con người theo tư tưởng Hồ Chí Minh là gì?",
+    "options": {
+      "A": "Tổng hợp các quan hệ xã hội từ hẹp đến rộng.",
+      "B": "Mang bản chất giai cấp.",
+      "C": "Sự thống nhất cả hai mặt tự nhiên và xã hội.",
+      "D": "Sản phẩm phát triển của tự nhiên."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Trong quan hệ sản xuất, mặt quan hệ nào là cơ bản, giữ vai trò quyết định?",
+    "options": {
+      "A": "Quan hệ sở hữu TLSX.",
+      "B": "Quan hệ phân công lao động.",
+      "C": "Quan hệ phân phối sản phẩm.",
+      "D": "Quan hệ tổ chức, quản lý sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Phạm trù nào dùng để chỉ toàn bộ những quan điểm tư tưởng về chính trị, pháp quyền, tôn giáo… cùng với những thiết chế xã hội tương ứng, tồn tại trên một cơ sở kinh tế xã hội nhất định?",
+    "options": {
+      "A": "Kiến trúc thượng tầng.",
+      "B": "Quan hệ sản xuất.",
+      "C": "Cơ sở hạ tầng.",
+      "D": "Tồn tại xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Vai trò của đấu tranh giai cấp trong xã hội có đối kháng giai cấp là gì?",
+    "options": {
+      "A": "Là động lực trực tiếp quan trọng của sự phát triển xã hội.",
+      "B": "Thúc đẩy lực lượng sản xuất phát triển.",
+      "C": "Thay thế các hình thái kinh tế xã hội từ thấp đến cao.",
+      "D": "Lật đổ ách thống trị của giai cấp thống trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Kết cấu giai cấp trong xã hội có giai cấp bao gồm các bộ phận nào?",
+    "options": {
+      "A": "Các giai cấp cơ bản, giai cấp không cơ bản và tầng lớp trung gian.",
+      "B": "Các giai cấp cơ bản.",
+      "C": "Các giai cấp đối kháng.",
+      "D": "Các giai cấp cơ bản và giai cấp không cơ bản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Nhà nước nào xuất hiện đầu tiên trong lịch sử?",
+    "options": {
+      "A": "Nhà nước chủ nô quý tộc.",
+      "B": "Nhà nước tư sản.",
+      "C": "Nhà nước vô sản.",
+      "D": "Nhà nước phong kiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Theo V.I.Lênin, nguyên nhân chủ yếu xuất hiện nhà nước là gì?",
+    "options": {
+      "A": "Mâu thuẫn giai cấp không thể điều hòa.",
+      "B": "Ý chí của các nhân vật lịch sử.",
+      "C": "Nguyện vọng của nhân dân lao động.",
+      "D": "Sự thỏa thuận của người dân về lợi ích."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Hình thái ý thức chính trị KHÔNG tồn tại trong chế độ nào?",
+    "options": {
+      "A": "Công xã nguyên thủy.",
+      "B": "Phong kiến.",
+      "C": "Chiếm hữu nô lệ.",
+      "D": "Tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Quan hệ nào sau đây quy định nội dung và tính chất của quan hệ đạo đức?",
+    "options": {
+      "A": "Quan hệ sản xuất.",
+      "B": "Quan hệ tôn giáo.",
+      "C": "Quan hệ pháp luật.",
+      "D": "Quan hệ giai cấp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Trong các hình thái ý thức xã hội, hình thái ý thức xã hội nào tác động đến kinh tế một cách trực tiếp?",
+    "options": {
+      "A": "Ý thức chính trị.",
+      "B": "Ý thức tôn giáo.",
+      "C": "Ý thức đạo đức.",
+      "D": "Ý thức pháp quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Theo triết học Mác - Lênin, con người là thực thể tự nhiên mang bản tính gì?",
+    "options": {
+      "A": "Xã hội.",
+      "B": "Sinh học.",
+      "C": "Văn hóa.",
+      "D": "Tinh thần."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Câu nào sau đây là đúng?",
+    "options": {
+      "A": "Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội.",
+      "B": "Những quan hệ xã hội quy định bản chất con người.",
+      "C": "Con người là một thực thể vật chất.",
+      "D": "Con người do thực thể tinh thần sinh ra."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Theo quan điểm của triết học Mác -Lênin, yếu tố nào dưới đây quyết định sự phát triển của các hình thái kinh tế - xã hội?",
+    "options": {
+      "A": "Các quy luật khách quan.",
+      "B": "Ý chí của các vĩ nhân.",
+      "C": "Điều kiện về tự nhiên và khí hậu.",
+      "D": "Ý chí của quần chúng nhân dân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Khi một phương thức sản xuất mới hình thành, trạng thái vận động mâu thuẫn biện chứng giữa lực lượng sản xuất và quan hệ sản xuất diễn ra như thế nào?",
+    "options": {
+      "A": "Từ phù hợp đến không phù hợp.",
+      "B": "Từ không phù hợp đến phù hợp.",
+      "C": "Luôn ở thế phù hợp cân bằng.",
+      "D": "Luôn ở thế không phù hợp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Yếu tố nào trong phương thức sản xuất được coi là mặt xã hội của quá trình sản xuất?",
+    "options": {
+      "A": "Quan hệ sản xuất.",
+      "B": "Quan hệ phân phối.",
+      "C": "Quan hệ sở hữu.",
+      "D": "Lực lượng sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Những cuộc cách mạng nổ ra ở Hà Lan, Anh, Pháp,… thời kỳ cận đại gọi là những cuộc cách mạng nào?",
+    "options": {
+      "A": "Cách mạng tư sản.",
+      "B": "Cách mạng giải phóng dân tộc.",
+      "C": "Cách mạng vô sản.",
+      "D": "Khởi nghĩa của nông dân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Đặc điểm nổi bật của tâm lý xã hội là gì?",
+    "options": {
+      "A": "Phản ánh khái quát đời sống xã hội.",
+      "B": "Phản ánh tình cảm, tâm trạng của một cộng đồng người.",
+      "C": "Phản ánh trực tiếp điều kiện sinh sống hàng ngày.",
+      "D": "Phản ánh bản chất của tồn tại xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Lực lượng sản xuất bao gồm những yếu tố nào?",
+    "options": {
+      "A": "Người lao động và tư liệu sản xuất.",
+      "B": "Công cụ lao động và phương tiện lao động.",
+      "C": "Tư liệu lao động và đối tượng lao động.",
+      "D": "Người lao động và tư liệu lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Yếu tố nào sau đây KHÔNG phải là bộ phận cấu thành lực lượng sản xuất?",
+    "options": {
+      "A": "Phân phối sản phẩm.",
+      "B": "Công cụ lao động.",
+      "C": "Tư liệu sản xuất.",
+      "D": "Người lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Chọn phương án trả lời đúng về vai trò của cách mạng xã hội đối với tiến hóa xã hội?",
+    "options": {
+      "A": "Cách mạng xã hội mở đường cho quá trình tiến hoá xã hội lên giai đoạn cao hơn.",
+      "B": "Cách mạng xã hội không có quan hệ với tiến hoá xã hội.",
+      "C": "Cách mạng xã hội phủ định tiến hoá xã hội.",
+      "D": "Cách mạng xã hội làm gián đoạn quá trình tiến hoá xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Cách mạng diễn ra ở nước Pháp năm 1789 được gọi là cuộc cách mạng gì?",
+    "options": {
+      "A": "Cách mạng tư sản.",
+      "B": "Khởi nghĩa nông dân.",
+      "C": "Cách mạng vô sản.",
+      "D": "Cách mạng công nghiệp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "“Con người là động vật chính trị” là câu nói của triết gia nào?",
+    "options": {
+      "A": "Arixtốt.",
+      "B": "Đềcáctơ.",
+      "C": "Cantơ.",
+      "D": "Hêghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Bản tính sinh học trong con người về cơ bản được hình thành do yếu tố nào?",
+    "options": {
+      "A": "Di truyền.",
+      "B": "Môi trường.",
+      "C": "Giáo dục.",
+      "D": "Giao tiếp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 34,
+    "question": "Yếu tố nào sau đây là thước đo trình độ cải biến tự nhiên của con người và tiêu chuẩn để phân biệt các thời đại kinh tế?",
+    "options": {
+      "A": "Công cụ lao động.",
+      "B": "Sản phẩm lao động.",
+      "C": "Tổ chức lao động.",
+      "D": "Đối tượng lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Sự phân chia giai cấp trong xã hội bắt đầu từ hình thái kinh tế - xã hội nào?",
+    "options": {
+      "A": "Chiếm hữu nô lệ.",
+      "B": "Tư bản chủ nghĩa.",
+      "C": "Phong kiến.",
+      "D": "Cộng sản nguyên thủy."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Đặc trưng quan trọng nhất trong định nghĩa về giai cấp của V.I.Lênin là gì?",
+    "options": {
+      "A": "Tập đoàn người có mối quan hệ khác nhau đối với tư liệu sản xuất.",
+      "B": "Có quyền khác nhau trong tổ chức lao động xã hội.",
+      "C": "Những tập đoàn người có vai trò khác nhau.",
+      "D": "Có sự khác nhau về phương thức và quy mô thu nhập."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 37,
+    "question": "Cuộc cách mạng nào ở Tây Âu thời kỳ cận đại được C. Mác gọi là cuộc cách mạng có quy mô toàn Châu Âu và có ý nghĩa lớn đối với sự ra đời trật tự mới?",
+    "options": {
+      "A": "Cuộc cách mạng ở Anh giữa thế kỷ XVII và cách mạng Pháp cuối thế kỷ XVIII.",
+      "B": "Cuộc cách mạng ở Hà Lan và Ý.",
+      "C": "Cuộc cách mạng tư sản Pháp năm 1789.",
+      "D": "Cuộc cách mạng ở Ý và ở Áo."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 38,
+    "question": "Theo quan điểm duy vật lịch sử, để giải thích đời sống tinh thần của xã hội phải xuất phát từ cơ sở nào?",
+    "options": {
+      "A": "Nền sản xuất vật chất.",
+      "B": "Ý chí của giai cấp thống trị.",
+      "C": "Ý chí chung của cộng đồng.",
+      "D": "Truyền thống văn hóa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 39,
+    "question": "Ý thức xã hội thông thường được cấu thành từ những nhân tố nào?",
+    "options": {
+      "A": "Tâm lý xã hội và tri thức kinh nghiệm.",
+      "B": "Tập quán và hệ tư tưởng.",
+      "C": "Tình cảm, truyền thống và hệ tư tưởng.",
+      "D": "Hệ tư tưởng và tâm lý xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Hình thức cộng đồng người đầu tiên của nhân loại là gì?",
+    "options": {
+      "A": "Thị tộc.",
+      "B": "Bộ tộc.",
+      "C": "Dân tộc.",
+      "D": "Bộ lạc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 41,
+    "question": "Nhận định nào là đúng theo quan điểm của chủ nghĩa duy vật lịch sử về mối quan hệ giữa tồn tại xã hội và ý thức xã hội?",
+    "options": {
+      "A": "Ý thức xã hội phản ánh tồn tại xã hội.",
+      "B": "Tồn tại xã hội là biểu hiện của ý thức xã hội.",
+      "C": "Ý thức xã hội quyết định tồn tại xã hội.",
+      "D": "Ý thức xã hội không phụ thuộc tồn tại xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 42,
+    "question": "Hình thức phát triển của xã hội diễn ra một cách tuần tự, với những biến đổi cục bộ trong một hình thái kinh tế - xã hội nhất định được gọi là gì?",
+    "options": {
+      "A": "Tiến hóa xã hội.",
+      "B": "Cách mạng xã hội.",
+      "C": "Cải cách xã hội.",
+      "D": "Đổi mới xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Mục đích cuối cùng trong tư tưởng về con người của chủ nghĩa Mác - Lênin là gì?",
+    "options": {
+      "A": "Giải phóng con người toàn diện.",
+      "B": "Giải phóng con người về kinh tế.",
+      "C": "Giải phóng con người về chính trị.",
+      "D": "Giải phóng con người về văn hóa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "Sản xuất vật chất là gì?",
+    "options": {
+      "A": "Sản xuất của cải vật chất",
+      "B": "Sản xuất xã hội, sản xuất tinh thần",
+      "C": "Sản xuất vật chất và sản xuất tinh thần",
+      "D": "Sản xuất ra đời sống xã hội"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Phương thức sản xuất là sự thống nhất của nội dung nào sau đây?",
+    "options": {
+      "A": "Lực lượng sản xuất và quan hệ sản xuất",
+      "B": "Tồn tại xã hội và ý thức xã hội",
+      "C": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+      "D": "Cơ cấu kinh tế và kết cấu giai cấp xã hội"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 46,
+    "question": "Cơ sở hạ tầng của xã hội là",
+    "options": {
+      "A": "Tổng hợp các quan hệ sản xuất hợp thành cơ cấu kinh tế xã hội",
+      "B": "Đường xá, cầu tàu, bến cảng, bưu điện,...",
+      "C": "Toàn bộ cơ sở vật chất - kỹ thuật của xã hội",
+      "D": "Đời sống vật chất"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 47,
+    "question": "Nói bỏ qua chế độ xã tư bản chủ nghĩa là bò qua tất cả những gì có trong chủ nghĩa tư bản. Đúng hay sai?",
+    "options": {
+      "A": "Sai",
+      "B": "Đúng",
+      "C": "Vừa đúng vừa sai",
+      "D": "Không đúng không sai"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Mâu thuẫn đối kháng giữa các giai cấp là do đâu?",
+    "options": {
+      "A": "Sự dối lập về lợi ích cơ bản - lợi ích kinh tế",
+      "B": "Sự khác nhau về tư tưởng, lối sống",
+      "C": "Sự khác nhau giữa giàu và nghèo",
+      "D": "Sự khác nhau về mức thu nhập"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 49,
+    "question": "Lợi ích giai cấp và lợi ích dân tộc luôn thống nhất với nhau. Đúng hay sai?",
+    "options": {
+      "A": "Sai",
+      "B": "Đúng",
+      "C": "Vừa đúng vừa sai",
+      "D": "Không đúng không sai"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 50,
+    "question": "Những hình thức cơ bản trong kiểu nhà nước phong kiến?",
+    "options": {
+      "A": "Quân chủ tập quyền; quân chủ phân quyền",
+      "B": "Chính thể quân chủ; chính thể cộng hòa",
+      "C": "Quân chủ lập hiến; cộng hòa",
+      "D": "Cộng hòa đại nghị; cộng hòa tổng thống"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Điều kiện sinh hoạt vật chất của xã hội biến đổi đến đâu thì ngay lập tức tâm lý xã hội và hệ tư tưởng xã hội cũng biến đổi lập tức đến đó. Đúng hay sai?",
+    "options": {
+      "A": "Sai",
+      "B": "Đúng",
+      "C": "Vừa đúng vừa sai",
+      "D": "Không đúng không sai"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 52,
+    "question": "Theo quan điểm của triết học C.Mác, muốn nhận thức bản chất của con người phải thông qua yếu tố nào sau đây?",
+    "options": {
+      "A": "Các quan hệ xã hội hiện thực của con người",
+      "B": "Phẩm chất và năng lực của con người",
+      "C": "Tồn tại xã hội của con người",
+      "D": "Ý thức xã hội"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 53,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách...",
+    "options": {
+      "A": "Trà sữa nè ☕🥛",
+      "B": "Trà đào nè ☕🍑",
+      "C": "Lời kẹm ưn so ciuuu 🥰",
+      "D": "Share tài liệu với chúng tớ 🥹"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 54,
+    "question": "Cậu trượt bao nhiêu môn ruii 🙄",
+    "options": {
+      "A": "lim 1/n khi n tiến tới 0",
+      "B": "Suýt thì bị hạ bằng",
+      "C": "Vừa bị gửi giấy báo cảnh cáo về gia đình",
+      "D": "0"
+    },
+    "correctAnswer": "A"
+  }
+]

@@ -1,0 +1,437 @@
+[
+  {
+    "id": 1,
+    "question": "Một hệ điều hành cho phép tạo nhiều tài khoản người dùng đăng nhập vào hệ thống, được gọi là gì?",
+    "options": {
+      "A": "Hệ điều hành đa nhiệm",
+      "B": "Hệ điều hành đa kết nối",
+      "C": "Hệ điều hành đa người dùng",
+      "D": "Hệ điều hành đa xử lý"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 2,
+    "question": "Trong hệ thống máy tính, 1Kbyte bằng bao nhiêu byte?",
+    "options": {
+      "A": "1036 bytes",
+      "B": "1000 bytes",
+      "C": "1012 bytes",
+      "D": "1024 bytes"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 3,
+    "question": "Ý nghĩa cơ bản nhất của mạng máy tính là gì?",
+    "options": {
+      "A": "Phát triển ứng dụng trên máy tính",
+      "B": "Nâng cao độ tin cậy của hệ thống máy tính",
+      "C": "Trao đổi và chia sẻ thông tin",
+      "D": "Nâng cao chất lượng khai thác thông tin"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 4,
+    "question": "Phần cứng máy tính là gì?",
+    "options": {
+      "A": "Cấu tạo của máy tính về mặt logic",
+      "B": "Cấu tạo của phần mềm về mặt logic",
+      "C": "Cấu tạo của máy tính về mặt vật lý",
+      "D": "Cấu tạo của phần mềm về mặt vật lý"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Trình tự nào sau đây là trình tự xử lý thông tin của máy tính điện tử?",
+    "options": {
+      "A": "Màn hình -> CPU -> Đĩa cứng",
+      "B": "Đĩa cứng -> Màn hình ->CPU",
+      "C": "Nhập thông tin -> Xử lý thông tin -> Xuất thông tin",
+      "D": "Màn hình -> Máy in -> CPU"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "question": "Các thiết bị: màn hình, loa, máy in, thuộc khối chức năng nào?",
+    "options": {
+      "A": "Thiết bị nhập",
+      "B": "Thiết bị xuất",
+      "C": "Khối xử lý"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Việc làm nào sau đây không phải là nguyên nhân có thể làm cho máy tính của bạn bị nhiễm virus và phần mềm độc hại qua Internet?",
+    "options": {
+      "A": "Truy cập vào các website có cài đặt sẵn virus",
+      "B": "Lây nhiễm thông qua việc mở các thư điện tử hoặc tin nhắn chứa liên kết dẫn đến các website lạ",
+      "C": "Bình luận trên trang cá nhân của một người bạn trên mạng xã hội Facebook mà máy tính cá nhân của họ bị nhiễm virus",
+      "D": "Tải các tệp tin tài liệu hoặc phần mềm từ Internet"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Bộ nhớ truy nhập trực tiếp RAM được viết tắt từ cụm từ nào sau đây?",
+    "options": {
+      "A": "Random Access Memory",
+      "B": "Read Access Memory",
+      "C": "Không đáp án nào đúng",
+      "D": "Rewrite Access Memory"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Trong máy tính, thiết bị nào sau đây dùng để xử lý dữ liệu và hệ điều hành trên máy tính?",
+    "options": {
+      "A": "CPU",
+      "B": "RAM",
+      "C": "ROM",
+      "D": "Đĩa cứng"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Thuật ngữ viết tắt bằng tiếng Anh của mạng toàn cục là gì?",
+    "options": {
+      "A": "WAN (Wide Area Network)",
+      "B": "GAN (Global Area Network)",
+      "C": "MAN (Metropolitan Area Network)",
+      "D": "LAN (Local Area Network)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 11,
+    "question": "Hệ thống nhớ của máy tính bao gồm những thành phần nào sau đây?",
+    "options": {
+      "A": "Bộ nhớ ngoài, ROM",
+      "B": "Cache, Bộ nhớ ngoài",
+      "C": "Đĩa quang, Bộ nhớ trong",
+      "D": "Bộ nhớ trong, Bộ nhớ ngoài"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 12,
+    "question": "Công dụng của phím Print Screen là gì?",
+    "options": {
+      "A": "In văn bản hiện hành ra máy in",
+      "B": "Chụp màn hình hiện hành",
+      "C": "In màn hình hiện hành ra máy in",
+      "D": "Không có công dụng gì khi sử dụng 1 mình nó."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Thành phần giao diện đồ họa nào trong Windows cho phép người dùng thiết lập hệ thống bằng cách thêm phần cứng mới, thêm hoặc gỡ bỏ chương trình và chỉnh sửa tài khoản người dùng, tùy chỉnh âm thanh và hiển thị?",
+    "options": {
+      "A": "Windows Explorer",
+      "B": "Phần mềm người dùng",
+      "C": "Bảng điều khiển (Control Panel)"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 14,
+    "question": "Đặc điểm nào sau đây không phải là tính chất của virus máy tính?",
+    "options": {
+      "A": "Virus là các chương trình tương đối nhỏ, hiệu quả cao và thường có các cơ chế chống phát hiện",
+      "B": "Có khả năng lây lan, khi xâm nhập vào một máy, nó chiếm quyền điều khiển máy để tự nhân bản nhằm lây lan từ máy này sang máy khác",
+      "C": "Virus máy tính có khả năng lây nhiễm qua nguồn điện",
+      "D": "Virus có thể gây nhiễu chương trình hệ thống hoặc phá hỏng dữ liệu"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Bộ nhớ RAM và ROM là bộ nhớ gì?",
+    "options": {
+      "A": "Random access memory",
+      "B": "Primary memory",
+      "C": "Secondary memory",
+      "D": "Receive memory"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Những thiết bị nào sau đây là thiết bị xuất của máy tính?",
+    "options": {
+      "A": "Bàn phím, màn hình, chuột",
+      "B": "Màn hình, máy in.",
+      "C": "Bàn phím, màn hình, loa",
+      "D": "Chuột, màn hình, CPU"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Các thiết bị nào thông dụng nhất hiện nay dùng để cung cấp dữ liệu cho máy xử lý?",
+    "options": {
+      "A": "Bàn phím (Keyboard), Chuột (Mouse) và Máy quét ảnh (Scaner).",
+      "B": "Máy quét ảnh (Scaner)",
+      "C": "Máy quét ảnh (Scaner), Chuột (Mouse)",
+      "D": "Bàn phím (Keyboard), Chuột (Mouse), Máy in (Printer)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Về bộ nhớ RAM của máy tính, phát biểu nào sau đây là đúng?",
+    "options": {
+      "A": "Là bộ nhớ chỉ xử lý thông tin",
+      "B": "Là bộ nhớ truy xuất ngẫu nhiên",
+      "C": "Là bộ nhớ chỉ đọc",
+      "D": "Câu trả lời có thể Là bộ nhớ chỉ ghi"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 19,
+    "question": "Khái niệm hệ điều hành là gì ?",
+    "options": {
+      "A": "Là một phần mềm chạy trên máy tính, dùng để điều hành, quản lý các thiết bị phần cứng và các tài nguyên phần mềm trên máy tính",
+      "B": "Nghiên cứu phương pháp, kỹ thuật xử lý thông tin bằng máy tính điện tử",
+      "C": "Cung cấp và xử lý các phần cứng và phần mềm",
+      "D": "Nghiên cứu về công nghệ phần cứng và phần mềm"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Phần mềm nào sau đây không phải là tên của một loại phần mềm độc hại?",
+    "options": {
+      "A": "Sâu máy tính (worm)",
+      "B": "Phần mềm đóng băng ổ đĩa",
+      "C": "Phần mềm quảng cáo (adware)",
+      "D": "Phần mềm gián điệp (spyware)"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 21,
+    "question": "Cho biết cách xóa một tập tin hay thư mục mà không di chuyển vào Recycle Bin?",
+    "options": {
+      "A": "Chọn thư mục hay tâp tin cần xóa -> Alt + Delete",
+      "B": "Chọn thư mục hay tâp tin cần xóa -> Delete",
+      "C": "Chọn thư mục hay tâp tin cần xóa -> Ctrl + Delete",
+      "D": "Chọn thư mục hay tâp tin cần xóa -> Shift + Delete"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 22,
+    "question": "Mạng Internet là mạng thuộc loại mạng nào?",
+    "options": {
+      "A": "GAN",
+      "B": "LAN",
+      "C": "MAN",
+      "D": "WAN"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Danh sách các mục chọn trong thực đơn (menu) gọi là gì?",
+    "options": {
+      "A": "Menu options",
+      "B": "Menu pad",
+      "C": "Menu bar",
+      "D": "Tất cả đều sai"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 24,
+    "question": "Lựa chọn nào sau đây không phải là tác hại phổ biến mà virus và phần mềm độc hại gây ra cho máy tính của bạn?",
+    "options": {
+      "A": "Phá hủy các thiết bị ngoại vi kết nối với máy tính",
+      "B": "Chiếm quyền điều khiển hệ thống",
+      "C": "Ăn cắp thông tin người dùng",
+      "D": "Phá hủy dữ liệu"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Lựa chọn nào sau đây không phải là tác hại phổ biến mà virus và phần mềm độc hại gây ra cho máy tính của bạn?",
+    "options": {
+      "A": "Phá hủy các thiết bị ngoại vi kết nối với máy tính",
+      "B": "Chiếm quyền điều khiển hệ thống",
+      "C": "Ăn cắp thông tin người dùng",
+      "D": "Phá hủy dữ liệu"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Khái niệm nào cho biết hệ điều hành thực thi nhiều tiến trình khác nhau cùng lúc?",
+    "options": {
+      "A": "Đa xử lý",
+      "B": "Đa nhiệm",
+      "C": "Đa người dùng",
+      "D": "Đơn nhiệm"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Hành động nào sau đây KHÔNG phải là biện pháp được khuyến khích áp dụng để máy tính của bạn tránh bị lây nhiễm virus?",
+    "options": {
+      "A": "Lưu tất cả các tệp tin mà bạn tải về từ Internet vào một thư mục khác với thư mục dữ liệu của bạn, quét tất cả các tệp tin này trước khi mở.",
+      "B": "Luôn quét tất cả các tệp tin đính kèm email trước khi mở chúng, ngay cả khi chúng đến từ một người bạn quen biết",
+      "C": "Quét bất kỳ phương tiện di động nào (CD, USB) trước khi sao chép hoặc mở tệp tin chứa trên chúng",
+      "D": "Kích hoạt các tệp tin tải về có đuôi .exe"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 28,
+    "question": "Thiết bị nào sau đây là thiết bị nhập thông tin vào máy tính?",
+    "options": {
+      "A": "Máy quét",
+      "B": "Máy quét và máy in",
+      "C": "Máy in"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Dữ liệu trong thiết bị nhớ nào sau đây sẽ mất khi mất điện?",
+    "options": {
+      "A": "Đĩa cứng",
+      "B": "RAM",
+      "C": "Đĩa mềm",
+      "D": "ROM"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "question": "Có thể hồi phục (restore) các tệp tin bị xoá sau khi nhấn phím Delete bằng cách nào?",
+    "options": {
+      "A": "Mở Recycle Bin/Nháy chuột phải vào tệp/Restore",
+      "B": "Mở Documents",
+      "C": "Mở Internet Explorer",
+      "D": "Mở Recycle Bin/Nháy chuột phải vào tệp/Cut"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Hệ điều hành đưa ra thông báo lỗi khi nào?(Chọn các phương án đúng) (2 đáp án đúng)",
+    "options": {
+      "A": "Nhập tên của thư mục mới có dấu chấm",
+      "B": "Nhập tên của thư mục mới có dấu gạch chéo",
+      "C": "Nhập tên của thư mục mới trùng với tên của thư mục đã có trong cùng một thư mục mẹ",
+      "D": "Nhập tên của thư mục có chứa dấu cách"
+    },
+    "correctAnswer": [
+      "B",
+      "C"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 32,
+    "question": "Chương trình nào trong các chương trình sau đây giúp diệt Virus?",
+    "options": {
+      "A": "Microsoft Office",
+      "B": "Outlook Express",
+      "C": "Kaspersky",
+      "D": "Winrar"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 33,
+    "question": "Thiết bị xuất của máy tính gồm?",
+    "options": {
+      "A": "Bàn phím, màn hình, chuột",
+      "B": "Màn hình, máy in.",
+      "C": "Chuột, màn hình, CPU",
+      "D": "Bàn phím, màn hình, loa"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "question": "Để thay đổi độ phân giải màn hình nền Desktop, bạn nháy chuột phải vào vùng trống trên màn hình nền Desktop và chọn mục chọn nào sau đây?",
+    "options": {
+      "A": "Screen resolution",
+      "B": "Gadgets",
+      "C": "Personalize",
+      "D": "Refresh"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Nếu bạn tải một chương trình từ Internet, quá trình nào bạn nên sử dụng trước khi cài đặt chương trình?",
+    "options": {
+      "A": "Kiểm tra việc mua chương trình phần mềm hoàn tất",
+      "B": "Lưu các tệp tin và tiến hành cài đặt từ trang web",
+      "C": "Lưu các tệp tin và quét virus và các phần mềm độc hại khác trên tệp tin",
+      "D": "Nén tệp tin"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 36,
+    "question": "Muốn mở một tệp tin, thư mục hay chương trình trong Windows theo mặc định thì bạn KHÔNG sử dụng được cách làm nào sau đây? (Chọn 2)",
+    "options": {
+      "A": "Nháy chuột trái để chọn và nhấn phím Enter",
+      "B": "Nháy đúp chuột trái",
+      "C": "Nháy chuột phải và chọn lệnh Open",
+      "D": "Nháy đúp chuột phải",
+      "E": "Nháy chuột phải và chọn lệnh Properties"
+    },
+    "correctAnswer": [
+      "D",
+      "E"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 37,
+    "question": "Trong hệ thống máy tính, 1Kbyte bằng bao nhiêu bit?",
+    "options": {
+      "A": "1000 bits",
+      "B": "8000 bits",
+      "C": "8192 bits",
+      "D": "9000 bits"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 38,
+    "question": "Áp dụng luật hấp dẫn nào mọi ngừi ưi\nKết quả thi của cậu là:",
+    "options": {
+      "A": "10 đỉm không có nhưng",
+      "B": "Tiếng mưa rơi tí tách",
+      "C": "\"Suýt nữa thì\"",
+      "D": "\"Hẹn em kỳ sau\""
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 39,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách",
+    "options": {
+      "A": "Trà sữa nè",
+      "B": "Ngô nướng (trừ cổng trường :)) )",
+      "C": "Lời kẹm ưn so ciuu",
+      "D": "Chia sẻ tài liệu với chúng tớ"
+    },
+    "correctAnswer": "A"
+  }
+]

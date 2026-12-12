@@ -1,0 +1,687 @@
+[
+  {
+    "id": 1,
+    "question": "Nếu bạn muốn làm cho cửa sổ nhỏ hơn (không kín màn hình), bạn nên sử dụng nút nào?",
+    "options": {
+      "A": "Maximum",
+      "B": "Minimum",
+      "C": "Restore down",
+      "D": "Close"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 2,
+    "question": "Một hệ điều hành cho phép tạo nhiều tài khoản người dùng đăng nhập vào hệ thống, được gọi là gì?",
+    "options": {
+      "A": "Hệ điều hành đa xử lý",
+      "B": "Hệ điều hành đa người dùng",
+      "C": "Hệ điều hành đa nhiêm",
+      "D": "Hệ điều hành đa kết nối"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Hệ thống nhớ của máy tính bao gồm những thành phần nào sau đây?",
+    "options": {
+      "A": "Bộ nhớ trong, Bộ nhớ ngoài",
+      "B": "Cache, Bộ nhớ ngoài",
+      "C": "Bộ nhớ ngoài, ROM",
+      "D": "Đĩa quang, Bộ nhớ trong"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Công dụng của phím Print Screen là gì?",
+    "options": {
+      "A": "in màn hình hiện hành ra máy in",
+      "B": "Không có công dụng gì khi sử dụng 1 mình nó.",
+      "C": "In văn bản hiện hành ra máy in",
+      "D": "Chụp màn hình hiện hành"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 5,
+    "question": "Có thể hồi phục (restore) các tệp tin bị xoá sau khi nhấn phím Delete bằng cách nào?",
+    "options": {
+      "A": "Mở Recycle Bin/Nháy chuột phải vào tệp/Restore",
+      "B": "Mở Internet Explorer",
+      "C": "Mở Recycle Bin/Nháy chuột phải vào tệp/Cut",
+      "D": "Mở Documents"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Chương trình nào trong các chương trình sau đây giúp diệt Virus?",
+    "options": {
+      "A": "Microsoft Office",
+      "B": "Outlook Express",
+      "C": "Kaspersky",
+      "D": "Winrar"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 7,
+    "question": "Thiết bị xuất của máy tính gồm?",
+    "options": {
+      "A": "Bàn phím, màn hình, chuột",
+      "B": "Chuột, màn hình, CPU",
+      "C": "Màn hình, máy in.",
+      "D": "Bàn phím, màn hình, loa"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Để tùy chỉnh kích cỡ biểu tượng trên màn hình nền Desktop, bạn nháy chuột phải vào vùng trống trên màn hình nền Desktop để mở trình đơn chuột phải và sử dụng tùy chọn nào sau đây?",
+    "options": {
+      "A": "View",
+      "B": "Sort by",
+      "C": "Refresh",
+      "D": "Personalize"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Trong hệ thống máy tính, 1Kbyte bằng bao nhiêu byte?",
+    "options": {
+      "A": "1024",
+      "B": "1022",
+      "C": "1224",
+      "D": "1122"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Trong hệ điều hành Windows, tên tệp nào sau đây là không hợp lệ?",
+    "options": {
+      "A": "Bai 1.xls",
+      "B": "Bai \\tap.doc",
+      "C": "Ho so.pas",
+      "D": "vanban.txt"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 11,
+    "question": "Hệ điều hành đưa ra thông báo lỗi khi nào?(Chọn 2)",
+    "options": {
+      "A": "Nhập tên của thư mục có chứa dấu cách",
+      "B": "Nhập tên của thư mục mới có dấu gạch chéo",
+      "C": "Nhập tên của thư mục mới có dấu chấm",
+      "D": "Nhập tên của thư mục mới trùng với tên của thư mục đã có trong cùng một thư mục mẹ"
+    },
+    "correctAnswer": [
+      "B",
+      "D"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 12,
+    "question": "Phần mềm nào sau đây không phải là tên của một loại phần mềm độc hại?",
+    "options": {
+      "A": "phần mềm gián điệp (spyware)",
+      "B": "Sâu máy tính (worm)",
+      "C": "Phần mềm quảng cáo (adware)",
+      "D": "Phần mềm đóng băng ổ đĩa"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "Biểu hiện nào sau đây chứng tỏ máy tính của bạn có thể đã nhiễm virus? (Chọn 3)\\",
+    "options": {
+      "A": "Các thông báo bắt đầu xuất hiện ngẫu nhiên trên màn hình của bạn",
+      "B": "Bạn được nhắc nhở đổi mật khẩu khi bạn đang cố gắng đăng nhập lần sau",
+      "C": "Bây giờ bạn có quyền cài đặt đầy đủ các chương trình trong hệ thống",
+      "D": "Các thông báo lỗi về việc thiếu các tệp tin hệ thống xuất hiện như thế nào",
+      "E": "Máy tính dường như chạy chậm hơn bình thường"
+    },
+    "correctAnswer": [
+      "C",
+      "D",
+      "E"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 14,
+    "question": "Lựa chọn nào sau đây không phải là tác hại phổ biến mà virus và phần mềm độc hại gây ra cho máy tính của bạn?",
+    "options": {
+      "A": "Phá hủy dữ liệu",
+      "B": "Ăn cắp thông tin người dùng",
+      "C": "Chiếm quyền điều khiển hệ thống",
+      "D": "Phá hủy các thiết bị ngoại vi kết nối với máy tính"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 15,
+    "question": "Trong MS Word, để xóa bảng khỏi văn bản ta thực hiện như thế nào (chọn các đáp án đúng)?",
+    "options": {
+      "A": "Chọn bảng cần xóa/Table Tool/Vào Layout/ Chọn Delete/ Chọn Delete Table",
+      "B": "Chọn bảng cần xóa/Click chuột phải/ Chọn Delete Table",
+      "C": "Chọn bảng cần xóa/Vào Home/ Chọn Delete Table",
+      "D": "Chọn bảng cần xóa/Vào Insert/ Chọn Delete Table"
+    },
+    "correctAnswer": [
+      "A",
+      "B"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 16,
+    "question": "Trong soạn thảo Microsoft word, công dụng của tổ hợp phím Ctrl+H là?",
+    "options": {
+      "A": "Mở hộp thoại Font",
+      "B": "Mở hộp thoại tìm kiếm và thay thế văn bản",
+      "C": "Mở hộp thoại Paragraph",
+      "D": "Mở hộp thoại Tab"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Trong MS Word, để loại bỏ các đường gạch chân màu đỏ hoặc màu xanh xuất hiện trong văn bản tiếng Việt ta làm như sau?",
+    "options": {
+      "A": "Vào File/ Option/ Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn",
+      "B": "Vào File/ Option/Proofing/ Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn",
+      "C": "Vào File/ Proofing/Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn",
+      "D": "Vào Home/ Option/Proofing/ Trong mục When correcting spelling and Gramma in Word bỏ tích chọn tất cả các lựa chọn"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Trong Microsoft Word để tăng khoảng cách giữa các ký tự, ta thực hiện?",
+    "options": {
+      "A": "Chọn Tab Home/Advance/Trong mục Spacing chọn Expanded hoặc Condensed",
+      "B": "Chọn Tab Home/Chọn nhóm Paragrap/Trong mục Number form chọn Expanded hoặc Condensed",
+      "C": "Chọn Tab Home/Chọn nhóm Font/Advance/Trong mục Spacing chọn Expanded",
+      "D": "Chọn Tab Insert/Advance/Trong mục By chọn Expanded hoặc Condensed"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Để đặt mật khẩu cho văn bản ta làm thế nào?",
+    "options": {
+      "A": "vào View/ Info/Chọn Protect Document/ Encrypt with Password",
+      "B": "Vào Insert/ Info/Chọn Protect Document/ Encrypt with Password",
+      "C": "Vào Home/ Info/Chọn Protect Document/ Encrypt with Password",
+      "D": "Vào File/ Info/Chọn Protect Document/ Encrypt with Password"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 20,
+    "question": "Trong MS Word, Để loại bỏ các hiệu ứng điều chỉnh tự động (AutoCorrect) có sẵn trong phần mềm soạn thảo văn bản tiếng Việt ta thức hiện như sau?",
+    "options": {
+      "A": "Vào File/ Option/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete/OK",
+      "B": "Vào File/ Option/ Proofing/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete/OK",
+      "C": "Vào Home /Proofing/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete/OK",
+      "D": "Vào File/ Proofing/ AutoCorrect Option/ Tìm mục cần xóa sau đó ấn Delete"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 21,
+    "question": "Trong MS Word, Chế độ nào cho phép hiển thị màn hình với kích thước hiển thị lớn nhất?",
+    "options": {
+      "A": "Full Screen Reading",
+      "B": "Draft",
+      "C": "Outline",
+      "D": "Web Layout"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Trong MS Word, Để tạo đường viền cho trang đầu tiên trong văn bản ta thực hiện?",
+    "options": {
+      "A": "Mở hộp thoại Border and Shading/ Trong mục Apply to chọn Whole Document",
+      "B": "Mở hộp thoại Border and Shading/ Trong mục Apply to chọn This section- First Page Only",
+      "C": "Mở hộp thoại Border and Shading/ Trong mục Apply to chọn This section",
+      "D": "Mở hộp thoại Border and Shading/ Trong mục Apply to chọn This section- All except first page"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 23,
+    "question": "Trong MS Word, Để áp dụng Style cho một đoạn văn bản bất kì ta thực hiện như thế nào?",
+    "options": {
+      "A": "Chọn đoạn văn bản cần áp dụng Style. Vào Tab Home/ Trong nhóm Styles/ chọn Style muốn áp dụng",
+      "B": "Chọn đoạn văn bản cần áp dụng Style. Vào Tab View/ Trong nhóm Paragraph/ chọn Style muốn áp dụng",
+      "C": "Chọn đoạn văn bản cần áp dụng Style. Vào Tab Review/ Trong nhóm Styles/ chọn Style muốn áp dụng",
+      "D": "Chọn đoạn văn bản cần áp dụng Style. Vào Tab Insert/ Trong nhóm Styles/ chọn Style muốn áp dụng"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Trong MS Word, Muốn hiển thị đường biên văn bản ta thực hiện?",
+    "options": {
+      "A": "Chọn Home/Options/Advanced/đánh dấu lựa chọn Show Text Boundaries",
+      "B": "Chọn Insert/Options/Advanced/đánh dấu lựa chọn Show Text Boundaries",
+      "C": "Chọn View/Options/Advanced/đánh dấu lựa chọn Show Text Boundaries",
+      "D": "Chọn File/Options/Advanced/đánh dấu lựa chọn Show Text Boundaries"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 25,
+    "question": "Muốn tính trung bình của hàng hay cột, ta sử dụng hàm nào sau đây:",
+    "options": {
+      "A": "Average()",
+      "B": "Medium()",
+      "C": "TOTAL(SUM)/SUM()",
+      "D": "SUM(TOTAL)/TOTAL()"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Trong Microsoft Excel, khi vẽ biểu đồ bằng công cụ Chart Wizard, thẻ Data Range cho phép làm gì?",
+    "options": {
+      "A": "Thay đổi vùng dữ liệu vẽ biểu đồ",
+      "B": "Gán nhãn cho vùng dữ liệu",
+      "C": "Xóa dữ liệu",
+      "D": "Thêm 1 vùng dữ liệu"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Biết vùng dữ liệu từ C2:C10 chứa Tên chức vụ, muốn xem có bao nhiêu Kế toán trong vùng dữ liệu ta thực hiện công thức:",
+    "options": {
+      "A": "=Countif(C2:C10,\"Kế toán\")",
+      "B": "=Countif(C2:C10,Kế toán)",
+      "C": "=Countif(C2:C10,Kế toán)",
+      "D": "=Countif(C2:C10,'''Kế toán''')"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Nếu máy tính được cập nhật ngày giờ chính xác. Giả sử ô E6 có giá trị là 20/11/2011, tại ô G6 gõ công thức '=YEAR(now())-YEAR(E6), kết quả là?",
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "13"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 29,
+    "question": "Để giữ cố định hàng được lặp lại qua các trang, ta chọn hàng bên dưới hàng đó và thực hiện:",
+    "options": {
+      "A": "View\\Freeze Panes",
+      "B": "Review\\Freeze Panes",
+      "C": "Data\\Freeze Panes",
+      "D": "Page Layout\\Freeze Panes"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Trong bảng tính Excel, điều kiện trong hàm IF được phát biểu dưới dạng một phép so sánh. Khi cần so sánh khác nhau thì sử dụng kí hiệu nào?",
+    "options": {
+      "A": "<>",
+      "B": "><",
+      "C": "#",
+      "D": "&"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Thao tác để di chuyển đến một sheet khác trong cùng một tập tin?",
+    "options": {
+      "A": "Nhấn phím F5 và số thứ tự của các sheet",
+      "B": "Nhấn chuột lên tên sheet cần di chuyển đến hoặc nhấn tổ hợp phím Ctrl + PgUp hoặc Ctrl + PgUp",
+      "C": "Nhấn phím F2 và số thứ tự của các sheet",
+      "D": "Nhấn phím F3 và số thứ tự của các sheet"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Nếu B2 có giá trị bằng 10 thì công thức sau:\n=AVERAGE(125,IF(AND(B2>=7,B2<9),AVERAGE(6,9,5),SUM(30,120,150)),25)\nsẽ trả về kết quả nào dưới đây:",
+    "options": {
+      "A": "150",
+      "B": "200",
+      "C": "250",
+      "D": "120"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 33,
+    "question": "Nếu C3 có giá trị là 15 thì công thức sau:\n=AVERAGE(IF(AND(C3>5,C3<=9), MOD(20,3),COUNT(20,30,115)),4,IF(3>2,5,6)))\nsẽ trả về kết quả nào dưới đây:",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "question": "Cách nào sau đây là cách đặt mật khẩu cho file Excel?",
+    "options": {
+      "A": "File\\Save\\Tools\\General Options",
+      "B": "File\\Save\\Tools\\Web Option",
+      "C": "File\\Save\\Tools\\Properties",
+      "D": "File\\Save\\Tools\\PassWord"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Nếu C3 có giá trị là 15 thì công thức sau:\n=SUM(IF(AND(C3>5,C3<=9),MOD(20,3),COUNT(20,30,115,\"Nam\",\"Dung\")),MIN(573,615,705),IF(3>2,20,6))\nsẽ trả về kết quả nào dưới đây:",
+    "options": {
+      "A": "660",
+      "B": "596",
+      "C": "601",
+      "D": "569"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 36,
+    "question": "Nếu B1 có giá trị là 8 thì công thức sau:\n=AVERAGE(IF(AND(B1>5,B1<=9),MOD(20,3),COUNTA(20,30,115,\"Nam\",\"Dung\")),MIN(673,575,705),IF(3>2,20,6))\nsẽ trả về kết quả nào dưới đây:",
+    "options": {
+      "A": "222",
+      "B": "256",
+      "C": "199",
+      "D": "189"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 37,
+    "question": "Trong bảng tính MS Excel, hàm nào sau đây cho phép đếm các giá trị thỏa mãn một điều kiện cho trước:",
+    "options": {
+      "A": "COUNTIF",
+      "B": "SUMIF",
+      "C": "COUNT",
+      "D": "SUM"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 38,
+    "question": "Nếu C1 có giá trị là 8 và B3 có giá trị là 25 thì công thức sau:\n=PRODUCT(IF(AND(C1>5,C1<=9),MOD(20,3),COUNT(20,30,\"Nam\",\"Dung\",22)),MIN(673,575,705),IF(B3>=INT(20/3),67,625))\nsẽ trả về kết quả nào dưới đây:",
+    "options": {
+      "A": "77050",
+      "B": "78450",
+      "C": "67450",
+      "D": "77059"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 39,
+    "question": "Trong bảng tính MS Excel, để chèn biểu đồ dạng hình cột ta thực hiện:",
+    "options": {
+      "A": "Insert\\Charts\\Column",
+      "B": "Insert\\Charts\\Bar",
+      "C": "Insert\\Charts\\Pine",
+      "D": "Insert\\Charts\\Line"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Trong Excel, giả sử ô A1 của bảng tính lưu trị ngày 15/10/1970 theo chuẩn Việt Nam. Kết quả hàm =MONTH(A1) là bao nhiêu?",
+    "options": {
+      "A": "10",
+      "B": "15",
+      "C": "#VALUE",
+      "D": "1970"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 41,
+    "question": "Trong bảng tính Excel, khi chiều dài dữ liệu kiểu số lớn hơn chiều rộng của ô thì sẽ hiển thị trong ô các kí tự:",
+    "options": {
+      "A": "#",
+      "B": "?",
+      "C": "*",
+      "D": "&"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 42,
+    "question": "rong Excel hàm TODAY() trả về:",
+    "options": {
+      "A": "Ngày tháng hiện tại của hệ thống",
+      "B": "Số ngày trong tháng của biến ngày tháng date",
+      "C": "Số năm của biến ngày tháng date",
+      "D": "Số tháng trong năm của biến ngày tháng date"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Thay đổi thiết kế của Slide trong Powerpoint, ta thực hiện:",
+    "options": {
+      "A": "Format - Slide Design...",
+      "B": "Tools - Slide Design...",
+      "C": "Format - Design Slide ...",
+      "D": "Insert - Slide Design..."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "Để thiết lập thời gian slide tự động chuyển sau 3 giây, bạn sử dụng lựa chọn nào?",
+    "options": {
+      "A": "View",
+      "B": "Transitions",
+      "C": "Animations",
+      "D": "Cả 3 lựa chọn trên đều sai"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 45,
+    "question": "Trong PowerPoint để chỉnh sửa giao diện, bố cục của tất cả các trang Slide ta vào View và chọn:",
+    "options": {
+      "A": "Note Master",
+      "B": "Handout Master",
+      "C": "Slide Master",
+      "D": "Master Slide"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 46,
+    "question": "Chèn bảng biểu vào slide trong powerpoint ta thực hiện như sau:",
+    "options": {
+      "A": "Table -> Insert Table",
+      "B": "Insert -> Table",
+      "C": "Table -> Insert",
+      "D": "Format -> Table"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 47,
+    "question": "Trong PowerPoint đang trình chiếu, muốn dừng trình diễn ta nhấn phím",
+    "options": {
+      "A": "Esc",
+      "B": "Enter",
+      "C": "Exit",
+      "D": "Close"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Sau khi đã chèn một bảng biểu vào slide, muốn chia một ô nào đó thành 2 ô ? (chọn nhiều đáp án)",
+    "options": {
+      "A": "Kích chuột phải vào ô đó và chọn Split Cells",
+      "B": "Chọn ô đó rồi chọn Table -> Split Cells",
+      "C": "Chọn Insert-> Table -> Split Cells",
+      "D": "Chọn ô đó rồi chọn Table -> Cells"
+    },
+    "correctAnswer": [
+      "A",
+      "B"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 49,
+    "question": "Muốn trình chiếu Slide hiện hành ta sử dụng ? (chọn nhiều đáp án)",
+    "options": {
+      "A": "Slide Show \\ nhóm Start Slide Show \\ From Current Slide",
+      "B": "Nhấn tổ hợp phím Ctrl + F5",
+      "C": "Nhấn tổ hợp phím Shift + F5",
+      "D": "Slide Show \\ Start Slide Show \\ From Slide Current"
+    },
+    "correctAnswer": [
+      "A",
+      "C"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 50,
+    "question": "Tại một slide dùng tổ hợp phím nào sau đây sẽ xoá slide đó? (chọn nhiều đáp án)",
+    "options": {
+      "A": "ALT+E+D",
+      "B": "ALT+E+C",
+      "C": "ALT+F+D",
+      "D": "Bấm delete (trên bàn phím)"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Xóa tất cả các chú thích trong powerpoint ta thực hiện?",
+    "options": {
+      "A": "Delete",
+      "B": "Delete all Markup on the Current Slide",
+      "C": "All delete Markup in this Presentation",
+      "D": "Cả 3 lựa chọn trên đều sai"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 52,
+    "question": "Hiệu ứng nào sau đây cho đối tượng di chuyển theo một đường dẫn? (chọn nhiều đáp án)",
+    "options": {
+      "A": "Loops",
+      "B": "Wipe",
+      "C": "Arcs",
+      "D": "Line Color"
+    },
+    "correctAnswer": [
+      "A",
+      "C"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 53,
+    "question": "Ý nghĩa cơ bản nhất của mạng máy tính là gì?",
+    "options": {
+      "A": "Nâng cao độ tin cậy của hệ thống máy tính",
+      "B": "Trao đổi và chia sẻ thông tin",
+      "C": "Phát triển ứng dụng trên máy tính",
+      "D": "Nâng cao chất lượng khai thác thông tin"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 54,
+    "question": "Thuật ngữ viết tắt bằng tiếng Anh của mạng toàn cục là gì?",
+    "options": {
+      "A": "LAN (Local Area Network)",
+      "B": "MAN (Metropolitan Area Network)",
+      "C": "WAN (Wide Area Network)",
+      "D": "GAN(Global Area Network)"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 55,
+    "question": "Mạng Internet là mạng thuộc loại mạng nào?",
+    "options": {
+      "A": "LAN",
+      "B": "MAN",
+      "C": "WAN",
+      "D": "GAN"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 56,
+    "question": "Khi sử dụng mạng máy tính ta sẽ được các lợi ích?",
+    "options": {
+      "A": "Chia sẻ tài nguyên (ổ cứng, cơ sở dữ liệu, máy in, các phần mềm tiện ích, …)",
+      "B": "Quản lý tập trung",
+      "C": "Tận dụng năng lực xử lý của các máy tính rỗi để làm các đề án lớn",
+      "D": "Tất cả đều sai"
+    },
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 57,
+    "question": "Tổ chức nào sau đây cung cấp dịch vụ truyền thông Internet?",
+    "options": {
+      "A": "Lazada",
+      "B": "FPT",
+      "C": "Viettel",
+      "D": "Net Nam"
+    },
+    "correctAnswer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "questionType": "multiple_select"
+  },
+  {
+    "id": 58,
+    "question": "Học lại?",
+    "options": {
+      "A": "Yeppp",
+      "B": "Yesss",
+      "C": "Cóa",
+      "D": "Kó"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 59,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách",
+    "options": {
+      "A": "Trà sữa nè",
+      "B": "Ngô nướng (trừ cổng trường :)) )",
+      "C": "Lời kẹm ưn so ciuu",
+      "D": "Chia sẻ tài liệu với chúng tớ"
+    },
+    "correctAnswer": "A"
+  }
+]

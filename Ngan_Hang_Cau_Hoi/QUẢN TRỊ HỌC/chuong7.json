@@ -1,0 +1,387 @@
+[
+  {
+    "id": 1,
+    "question": "Sắp xếp theo thứ tự trước - sau của 3 giai đoạn cuối trong quy trình kiểm tra của tổ chức:",
+    "options": {
+      "A": "Đo lường, So sánh kết quả với tiêu chuẩn, Thực thi các hành động điều chỉnh",
+      "B": "Đo lường, Thực thi các hành động điều chỉnh, So sánh kết quả với tiêu chuẩn",
+      "C": "Thực thi các hành động điều chỉnh, So sánh kết quả với tiêu chuẩn, Đo lường",
+      "D": "So sánh kết quả với tiêu chuẩn, Đo lường, Thực thi các hành động điều chỉnh"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "“Kiểm tra đầu ra để khắc phục vấn đề sau khi xảy ra” là nội dung của kiểm tra:",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra đầu ra",
+      "C": "Kiểm tra đầu vào",
+      "D": "Kiểm tra phòng ngừa"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 3,
+    "question": "...... được thực hiện trong khi công việc đang tiến hành, các nhà quản trị có thể khắc phục những vấn đề ngay khi xảy ra.",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra phản hồi",
+      "C": "Kiểm tra phòng ngừa",
+      "D": "Kiểm tra thời gian"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Nhà quản trị so sánh kết quả thực hiện với mục tiêu đề ra và thực hiện các biện pháp khắc phục thuộc chức năng quản trị nào?",
+    "options": {
+      "A": "Lập kế hoạch",
+      "B": "Tổ chức",
+      "C": "Lãnh đạo",
+      "D": "Kiểm tra"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 5,
+    "question": "Kiểm tra trực tiếp là gì?",
+    "options": {
+      "A": "Nhà quản trị xuống trực tiếp nơi làm việc để tương tác trực tiếp với nhân viên",
+      "B": "Nhà quản trị kiểm tra đầu ra để khắc phục hậu quả",
+      "C": "Nhà quản trị kiểm tra đầu vào để dự báo vấn đề",
+      "D": "Nhà quản trị khắc phục vấn đề ngay khi xảy ra"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Kiểm tra chất lượng nguyên liệu trước khi sản xuất thuộc loại kiểm tra nào?",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra đầu ra",
+      "C": "Kiểm tra phản hồi",
+      "D": "Kiểm tra đầu vào"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 7,
+    "question": "Nhà quản trị sử dụng thẻ điểm cân bằng BSC (Balance Scorecard) để thiết lập mục tiêu và tiêu chí đo lường cho các hoạt động nào?",
+    "options": {
+      "A": "Tài chính; Quy trình nội bộ; Khách hàng",
+      "B": "Tài chính; Khách hàng; Sáng tạo và phát triển",
+      "C": "Quy trình nội bộ; Khách hàng; Sáng tạo và phát triển",
+      "D": "Tài chính; Quy trình nội bộ; Khách hàng; Sáng tạo và phát triển;"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 8,
+    "question": "Kết quả nào sau đây KHÔNG cần phải có sự thực hiện điều chỉnh ở bước tiếp theo của nhà quản trị:",
+    "options": {
+      "A": "Các bất thường ngoài vùng chấp nhận",
+      "B": "Các xu hướng bất thường trong vùng chấp nhận",
+      "C": "Các kết quả đo lường nhận được nằm trong khoảng sai lệch chấp nhận được vốn đã được xác định trước đó",
+      "D": "Các kết quả đo lường nhận được nằm ngoài khoảng sai lệch xác định trước"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Yếu tố đầu ra của hệ thống tổ chức cần được:",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra phòng ngừa",
+      "C": "Kiểm tra phản hồi",
+      "D": "Kiểm tra thời gian"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "question": "Kiểm tra chiến lược được thực hiện bởi nhà quản trị nào?",
+    "options": {
+      "A": "Quản trị cấp cao",
+      "B": "Quản trị cấp trung",
+      "C": "Quản trị cấp cơ sở",
+      "D": "Quản trị cấp dưới"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "McDonald’s gửi các chuyên gia kiểm tra chất lượng đến những quốc gia nơi công ty của họ mới mở chi nhánh để đảm bảo rằng tất cả các nguyên liệu dùng làm thức ăn đều đạt tiêu chuẩn của công ty. Đây là ví dụ của:",
+    "options": {
+      "A": "Kiểm tra đầu vào",
+      "B": "Kiểm tra song hành",
+      "C": "Kiểm tra phản hồi",
+      "D": "Không có phương án nào đúng"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Để đảm bảo tổ chức hoạt động theo kế hoạch và đạt mục tiêu đề ra, nhà quản trị cần phải kiểm tra những lĩnh vực nào dưới đây?",
+    "options": {
+      "A": "Tài sản cố định",
+      "B": "Nguồn lực tài chính",
+      "C": "Nguồn lực con người",
+      "D": "Tất cả các đáp án đều đúng"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 13,
+    "question": "Hiếu, giám đốc quản trị rủi ro, yêu cầu làm báo cáo về tỉ lệ sản phẩm sản xuất bị lỗi của lô hàng trước đó. Ông đang thực hiện chức năng kiểm tra nào?",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra phản hồi",
+      "C": "Kiểm tra phòng ngừa",
+      "D": "Kiểm tra thời gian"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Việc thiết lập các chỉ tiêu để đánh giá kết quả thực hiện kế hoạch thuộc chức năng quản trị nào?",
+    "options": {
+      "A": "Tổ chức",
+      "B": "Kiểm tra",
+      "C": "Hoạch định/ Lập kế hoạch",
+      "D": "Lãnh đạo"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 15,
+    "question": "Đâu KHÔNG phải là vai trò của chức năng kiểm tra?",
+    "options": {
+      "A": "Thích nghi với thay đổi và những điều không chắc chắn",
+      "B": "Phát hiện sai lầm và sự việc bất thường",
+      "C": "Giảm chi phí, nâng cao năng suất lao động và tạo giá trị",
+      "D": "Hoạch định chiến lược và thiết kế tổ chức"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 16,
+    "question": "Nội dung của chức năng kiểm tra bao gồm:",
+    "options": {
+      "A": "Vật chất, Con người, Thông tin, Cơ cấu tổ chức, Văn hóa tổ chức",
+      "B": "Vật chất, Con người, Thông tin, Tài chính, Cơ cấu tổ chức, Văn hóa tổ chức",
+      "C": "Thông tin, Tài chính, Cơ cấu tổ chức, Văn hóa tổ chức",
+      "D": "Con người, Thông tin, Tài chính, Cơ cấu tổ chức, Văn hóa tổ chức"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "“Xác định mức độ chênh lệch giữa kết quả thực tế và tiêu chuẩn” là nội dung của giai đoạn nào?",
+    "options": {
+      "A": "So sánh",
+      "B": "Thực thi hành động điều chỉnh",
+      "C": "Phân công công việc",
+      "D": "Đo lường kết quả thực tế"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Lợi ích của việc thực hiện chức năng kiểm tra là gì?",
+    "options": {
+      "A": "Giúp nhà quản trị phát hiện sai lầm và sự việc bất thường",
+      "B": "Giúp nhà quản trị thiết lập mục tiêu",
+      "C": "Giúp nhà quản trị tập trung quyền lực kiểm tra",
+      "D": "Giúp nhà quản trị thiết kế tổ chức"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Đặc điểm của hệ thống kiểm tra hiệu quả, ngoại trừ:",
+    "options": {
+      "A": "Quy trình kiểm tra được tuân thủ nghiêm ngặt theo tiêu chuẩn rõ ràng",
+      "B": "Khách quan, chính xác, kịp thời",
+      "C": "Chất lượng nguồn nhân lực thuộc hệ thống kiểm tra cao",
+      "D": "Không linh hoạt và khó thích ứng trong các hoàn cảnh"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 20,
+    "question": "Trưởng phòng Marketing yêu cầu nhân viên cấp dưới phối hợp với phòng IT để xây dựng các bảng biểu và sơ đồ thể hiện tình hình thực hiện các KPI của phòng. Phương pháp kiểm tra này có nhược điểm nào sau?",
+    "options": {
+      "A": "Có ít hoặc không thể hiện được thông tin về các yếu tố gây ảnh hưởng như bối cảnh",
+      "B": "Bị ảnh hưởng bởi thành kiến cá nhân",
+      "C": "Thông tin chưa được xử lý",
+      "D": "Thông tin không chỉ ra mối quan hệ giữa các yếu tố"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "“Kiểm tra ban đầu để dự báo vấn đề” là nội dung của kiểm tra:",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra phản hồi",
+      "C": "Kiểm tra phòng ngừa",
+      "D": "Kiểm tra đầu vào"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 22,
+    "question": "Nhận định nào sau đây KHÔNG đúng?",
+    "options": {
+      "A": "Kiểm tra là khâu sau cùng trong chức năng quản trị",
+      "B": "Công tác kiểm tra có thể giải quyết được mọi vấn đề.",
+      "C": "Nhà quản trị cần phải theo dõi thường xuyên công việc và sử dụng biện pháp kiểm tra hữu hiệu trong công tác kiểm tra.",
+      "D": "Nhà quản trị cần khéo léo phát huy tác dụng của kiểm tra, cần có năng lực giải thích các số liệu thống kê và bảng biểu."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 23,
+    "question": "Kiểm tra là gì?",
+    "options": {
+      "A": "Là quá trình theo dõi, đánh giá hiệu quả tổ chức và đề ra các hành động cần thiết để duy trì hoặc nâng cao hiệu quả.",
+      "B": "Là hoạt động theo dõi, đánh giá hiệu quả tổ chức và đề ra các hành động cần thiết để duy trì hoặc nâng cao hiệu quả.",
+      "C": "Là quá trình theo dõi tổ chức và đề ra các hành động cần thiết để duy trì hoặc nâng cao hiệu quả.",
+      "D": "Là quá trình đánh giá hiệu quả tổ chức và đề ra các hành động cần thiết để duy trì hoặc nâng cao hiệu quả."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Hoạt động đầu tiên của quy trình kiểm tra là gì?",
+    "options": {
+      "A": "Thực hiện đo lường",
+      "B": "Thiết lập tiêu chuẩn",
+      "C": "Thực thi các hành động điều chỉnh",
+      "D": "So sánh kết quả thực tế và tiêu chuẩn"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Một đốc công trong xưởng đã làm việc riêng trong quá trình giám sát sản xuất dẫn đến sai hỏng lô hàng. Quy trình… đã bị vi phạm trong trường hợp này.",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra trước",
+      "C": "Kiểm tra sau",
+      "D": "Kiểm tra toàn thời gian"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Đâu là vai trò của chức năng kiểm tra?",
+    "options": {
+      "A": "Tất cả các đáp án đều đúng",
+      "B": "Thích nghi với thay đổi và những điều không chắc chắn",
+      "C": "Phát hiện sai lầm và sự việc bất thường",
+      "D": "Giảm chi phí, nâng cao năng suất lao động và tạo giá trị"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Chức năng cuối cùng trong hoạt động quản trị?",
+    "options": {
+      "A": "Hoạch định/ Lập kế hoạch",
+      "B": "Lãnh đạo",
+      "C": "Tổ chức",
+      "D": "Kiểm tra"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 28,
+    "question": "Hoạt động đầu tiên của chức năng kiểm tra là:",
+    "options": {
+      "A": "Thực thi các hành động điều chỉnh",
+      "B": "Giám sát",
+      "C": "Thực hiện tiêu chuẩn",
+      "D": "So sánh kết quả với tiêu chuẩn"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 29,
+    "question": "Quy trình kiểm tra bao gồm những bước nào?",
+    "options": {
+      "A": "Thiết lập tiêu chuẩn; Thực hiện đo lường; So sánh kết quả thực tế và tiêu chuẩn; Thực hiện hành động khắc phục nếu cần thiết",
+      "B": "Thực hiện đo lường; So sánh kết quả thực tế và tiêu chuẩn; Thực hiện hành động khắc phục nếu cần thiết",
+      "C": "Thiết lập tiêu chuẩn; Thực hiện đo lường; So sánh kết quả thực tế và tiêu chuẩn;",
+      "D": "Thiết lập tiêu chuẩn; So sánh kết quả thực tế và tiêu chuẩn; Thực hiện hành động khắc phục nếu cần thiết"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Trong tuyển dụng, các công ty thường yêu cầu ứng viên nộp lý lịch tư pháp trước khi mời đi phỏng vấn. Công ty đang thực hiện loại kiểm tra nào?",
+    "options": {
+      "A": "Kiểm tra song hành",
+      "B": "Kiểm tra phản hồi",
+      "C": "Kiểm tra đầu vào",
+      "D": "Hậu kiểm"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 31,
+    "question": "Hệ thống kiểm tra hiệu quả cần:",
+    "options": {
+      "A": "Mang tính chiến lược và hướng đến nhiều mục tiêu của nhà quản trị.",
+      "B": "Thực tế, tích cực, dễ hiểu và khuyến khích tự kiểm tra.",
+      "C": "Khách quan, chính xác, và ít linh hoạt",
+      "D": "Không làm gì"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Nhà quản trị chỉ cần thực hiện kiểm tra khi:",
+    "options": {
+      "A": "Sau khi hoàn thành kế hoạch",
+      "B": "Không có câu nào hoàn toàn chính xác",
+      "C": "Trước khi thực hiện kế hoạch",
+      "D": "Trong khi thực hiện kế hoạch"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "question": "Khi một huấn luyện viên bóng đá đang thực hiện hành động thay thế cầu thủ chơi trong một trận đấu là ví dụ của:",
+    "options": {
+      "A": "Điều chỉnh sai lệch",
+      "B": "Hành động khắc phục cơ bản",
+      "C": "Hành động khắc phục ngay",
+      "D": "Điều chỉnh tiêu chuẩn"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 34,
+    "question": "Ngày hôm nay của cậu:",
+    "options": {
+      "A": "Quấ là quỵt zời",
+      "B": "Một ngày thật đẹp nhó",
+      "C": "Như mọi ngày",
+      "D": "Buồn 🥰"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 35,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách:",
+    "options": {
+      "A": "Trà sữa nè",
+      "B": "Ngô nướng (trừ cổng trường:)) )",
+      "C": "Lời kẹm ưn so ciuuu",
+      "D": "Chia sẻ tài liệu với chúng tớ"
+    },
+    "correctAnswer": "A"
+  }
+]

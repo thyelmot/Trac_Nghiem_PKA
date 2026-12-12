@@ -1,0 +1,92 @@
+[
+  {
+    "file": "LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM/chuong3.json",
+    "source": {
+      "file": "MOT/LSDCS/chuong3.json",
+      "id": 56
+    },
+    "question": {
+      "id": 56,
+      "question": "Phát biểu ý kiến của anh (chị) về nhận định sau: “thống nhất đất nước vừa là nguyện vọng tha thiết bậc nhất của nhân dân, vừa là quy luật khách quan của lịch sử Việt Nam”?",
+      "options": {
+        "A": "Đúng, vì đều tiến hành sau thắng lợi của cuộc đấu tranh chống ngoại xâm.",
+        "B": "Đúng, vì thực tế lịch sử Việt Nam đã chứng minh quy luật thống nhất là đúng và đa số người dân đều ủng hộ thống nhất khi 98,8% cử tri đi bỏ phiếu.",
+        "C": "Sai, vì thực tế có hàng loạt người dân miền Nam đã di cư ra nước ngoài do không muốn thống nhất đất nước.",
+        "D": "Đúng, vì thống nhất đất nước là nguyện vọng của những người lãnh đạo miền Bắc Việt Nam."
+      },
+      "correctAnswer": "B"
+    }
+  },
+  {
+    "file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+    "source": {
+      "file": "MOT/TTHCM/TuTuongHCM_34.json",
+      "id": 31
+    },
+    "question": {
+      "id": 31,
+      "question": "Chọn đáp án trả lời đúng cho câu hỏi: Điều mong muốn cuối cùng của Hồ Chí Minh được nêu trong Di chúc của Chủ tịch Hồ Chí Minh là gì?",
+      "options": {
+        "A": "Không có gì quý hơn độc lập tự do! Đến ngày thắng lợi, chúng ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn.",
+        "B": "Làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ta ai cũng có cơm ăn, áo mặc, ai cũng được học hành.",
+        "C": "Đưa cuộc kháng chiến chống Mỹ cứu nước đến thắng lợi hoàn toàn.",
+        "D": "Toàn Đảng, toàn dân ta đoàn kết phấn đấu xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ, giàu mạnh và góp phần xứng đáng vào sự nghiệp cách mạng thế giới."
+      },
+      "correctAnswer": "D"
+    }
+  },
+  {
+    "file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong3+4.json",
+    "source": {
+      "file": "MOT/TTHCM/TuTuongHCM_34.json",
+      "id": 68
+    },
+    "question": {
+      "id": 68,
+      "question": "Theo tư tưởng Hồ Chí Minh, “dân làm chủ” có nghĩa là:",
+      "options": {
+        "A": "Xác định nghĩa vụ của nhân dân.",
+        "B": "Xác định trách nhiệm của nhân dân.",
+        "C": "Xác định vị thế của dân.",
+        "D": "Mọi quyền lợi đều thuộc về nhân dân."
+      },
+      "correctAnswer": "C"
+    }
+  },
+  {
+    "file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+    "source": {
+      "file": "MOT/TTHCM/tutuongHCM_6.json",
+      "id": 10
+    },
+    "question": {
+      "id": 10,
+      "question": "Trong cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên Chủ nghĩa xã hội năm 2011, đã khẳng định phải xây dựng một nền văn hóa Việt Nam như thế nào?",
+      "options": {
+        "A": "Nền văn hóa mang tính dân tộc, khoa học, đại chúng.",
+        "B": "Nền văn hóa tiên tiến tiếp thu các giá trị nhân loại.",
+        "C": "Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+        "D": "Nền văn hóa mang tính nhân văn, dân chủ, tiến bộ."
+      },
+      "correctAnswer": "C"
+    }
+  },
+  {
+    "file": "TƯ TƯỞNG HỒ CHÍ MINH/chuong5+6.json",
+    "source": {
+      "file": "MOT/TTHCM/tutuongHCM_6.json",
+      "id": 11
+    },
+    "question": {
+      "id": 11,
+      "question": "Theo Hồ Chí Minh, trung với nước có nghĩa là?",
+      "options": {
+        "A": "Trung thành với người đứng đầu nhà nước.",
+        "B": "Trung thành với cán bộ nhà nước.",
+        "C": "Trung thành với sự nghiệp dựng nước và giữ nước.",
+        "D": "Người dân được tự do làm điều mình thích."
+      },
+      "correctAnswer": "C"
+    }
+  }
+]

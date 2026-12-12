@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "question": "Theo quan điểm chủ nghĩa Mác – Lênin, trên phương diện chế độ xã hội và lĩnh vực chính trị, dân chủ được thể hiện như thế nào?",
+    "options": {
+      "A": "Thông qua hình thái nhà nước.",
+      "B": "Thông qua tổ chức Đảng Cộng sản.",
+      "C": "Thông qua các tổ chức phi chính phủ.",
+      "D": "Thông qua các tổ chức chính trị - xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Bản chất của nền dân chủ xã hội chủ nghĩa được thể hiện trên mấy lĩnh vực?",
+    "options": {
+      "A": "3.",
+      "B": "1.",
+      "C": "2.",
+      "D": "4."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Dân chủ là gì?",
+    "options": {
+      "A": "Là quyền lực thuộc về nhân dân.",
+      "B": "Là quyền của con người.",
+      "C": "Là quyền tự do của mỗi người.",
+      "D": "Là quyền lực thuộc về giai cấp thống trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 4,
+    "question": "Thuật ngữ dân chủ ra đời vào thời kỳ nào?",
+    "options": {
+      "A": "Thuật ngữ dân chủ ra đời vào khoảng thế kỷ thứ VII – VI trước công nguyên.",
+      "B": "Thuật ngữ dân chủ ra đời vào khoảng thế kỷ thứ VI – V trước công nguyên.",
+      "C": "Ra đời từ thời nguyên thủy.",
+      "D": "Ra đời từ thời phong kiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Nhà nước xã hội chủ nghĩa là nhà nước mang bản chất của giai cấp nào?",
+    "options": {
+      "A": "Công nhân.",
+      "B": "Nông dân.",
+      "C": "Công nhân và đội ngũ trí thức.",
+      "D": "Tư sản và giai cấp tiểu tư sản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam hoạt động theo nguyên tắc nào?",
+    "options": {
+      "A": "Tập trung dân chủ.",
+      "B": "Nhà nước tự quyết định mọi việc.",
+      "C": "Lấy ý kiến của nhân dân.",
+      "D": "Dựa theo kinh nghiệm của các nước tiên tiến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 7,
+    "question": "Nền dân chủ xã hội chủ nghĩa được “phôi thai” từ khi nào?",
+    "options": {
+      "A": "Từ thực tiễn đấu tranh giai cấp ở Pháp và Công xã Pari 1871.",
+      "B": "Từ năm 1848 – khi chủ nghĩa khoa học ra đời.",
+      "C": "Từ sau chiến tranh thế giới thứ II.",
+      "D": "Từ sau cách mạng Tháng Mười Nga 1917."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Bản chất chính trị của nền dân chủ xã hội chủ nghĩa thể hiện như thế nào?",
+    "options": {
+      "A": "Sự lãnh đạo chính trị của giai cấp công nhân thông qua Đảng Cộng sản nhằm thực hiện quyền lực và lợi ích cho nhân dân lao động.",
+      "B": "Là thực hiện quyền lực của giai cấp công nhân và nhân dân lao động đối với toàn xã hội.",
+      "C": "Là thực hiện quyền lực của giai cấp nông dân.",
+      "D": "Là thực hiện quyền lực của giai cấp công nhân và tầng lớp trí thức."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "So với các nền dân chủ trước đây, dân chủ xã hội chủ nghĩa có điểm khác biệt cơ bản nào?",
+    "options": {
+      "A": "Là nền dân chủ rộng rãi cho giai cấp công nhân và nhân dân lao động.",
+      "B": "Là nền dân chủ thuần tuý.",
+      "C": "Không còn mang tính giai cấp.",
+      "D": "Là nền dân chủ phi lịch sử."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam quản lý mọi mặt của đời sống xã hội chủ yếu bằng gì?",
+    "options": {
+      "A": "Hiến pháp, pháp luật.",
+      "B": "Đường lối, chính sách.",
+      "C": "Nêu gương đạo đức.",
+      "D": "Tuyên truyền, giáo dục."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Dựa vào tính chất tác động của quyền lực, nhà nước xã hội chủ nghĩa có những chức năng nào?",
+    "options": {
+      "A": "Chức năng giai cấp và chức năng xã hội.",
+      "B": "Chức năng đối nội và chức năng đối ngoại.",
+      "C": "Chức năng văn hóa và chức năng xã hội.",
+      "D": "Chức năng kinh tế, chức năng chính trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Dựa vào phạm vi tác động của quyền lực, nhà nước xã hội chủ nghĩa có những chức năng nào?",
+    "options": {
+      "A": "Chức năng đối nội và chức năng đối ngoại.",
+      "B": "Chức năng văn hóa và chức năng xã hội.",
+      "C": "Chức năng giai cấp và chức năng xã hội.",
+      "D": "Chức năng kinh tế, chức năng chính trị."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Theo quan điểm của Lênin, khái niệm “nửa nhà nước” dùng để chỉ hình thức nhà nước nào?",
+    "options": {
+      "A": "Nhà nước xã hội chủ nghĩa.",
+      "B": "Nhà nước phong kiến.",
+      "C": "Nhà nước chiếm hữu nô lệ.",
+      "D": "Nhà nước tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Luận điểm “Quyền lực nhà nước là thống nhất, có sự phân công rõ ràng, kiểm soát cơ quan lập pháp, hành pháp và tư pháp” được Đảng ta nêu ra tại Đại hội lần thứ mấy?",
+    "options": {
+      "A": "Đại hội XII.",
+      "B": "Đại hội XI.",
+      "C": "Đại hội X.",
+      "D": "Đại hội IX."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Luận điểm “Nước Việt Nam là một nước dân chủ cộng hoà. Tất cả quyền binh trong nước là của toàn thể nhân dân Việt Nam, không phân biệt nòi giống, gái trai, giàu nghèo, giai cấp, tôn giáo” được nêu ra tại bản Hiến pháp nào của nước Việt Nam?",
+    "options": {
+      "A": "Hiến pháp 1946.",
+      "B": "Hiến pháp 1992.",
+      "C": "Hiến pháp 2013.",
+      "D": "Hiến pháp 1980."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Mối quan hệ giữa dân chủ và nhà nước xã hội chủ nghĩa được thể hiện như thế nào?",
+    "options": {
+      "A": "Dân chủ xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước xã hội chủ nghĩa.",
+      "B": "Nhà nước xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng và hoạt động của nền dân chủ.",
+      "C": "Nhà nước xã hội chủ nghĩa tách rời nền dân chủ xã hội chủ nghĩa.",
+      "D": "Dân chủ xã hội chủ nghĩa nằm trong nhà nước xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 17,
+    "question": "Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam có mấy đặc điểm?",
+    "options": {
+      "A": "6.",
+      "B": "4.",
+      "C": "5.",
+      "D": "7."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Bản chất tư tưởng – văn hóa – xã hội của nền dân chủ xã hội chủ nghĩa thể hiện như thế nào?",
+    "options": {
+      "A": "Lấy hệ tư tưởng Mác – Lênin làm chủ đạo với mọi hình thái ý thức xã hội khác.",
+      "B": "Lấy tư tưởng Hồ Chí Minh làm chủ đạo với mọi hình thái ý thức xã hội khác.",
+      "C": "Lấy hệ tư tưởng tư sản làm chủ đạo với mọi hình thái ý thức xã hội khác.",
+      "D": "Lấy tư tưởng truyền thống dân tộc làm chủ đạo với mọi hình thái ý thức xã hội khác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Bản chất chính trị của nền dân chủ xã hội chủ nghĩa thể hiện như thế nào?",
+    "options": {
+      "A": "Sự lãnh đạo chính trị của giai cấp công nhân thông qua Đảng Cộng sản nhằm thực hiện quyền lực và lợi ích cho nhân dân lao động.",
+      "B": "Là thực hiện quyền lực của giai cấp công nhân và tầng lớp trí thức.",
+      "C": "Là thực hiện quyền lực của giai cấp công nhân và nhân dân lao động đối với toàn xã hội.",
+      "D": "Là thực hiện quyền lực của giai cấp nông dân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 20,
+    "question": "Luận điểm “Chế độ dân chủ vô sản so với bất cứ chế độ dân chủ tư sản nào, cũng dân chủ hơn gấp triệu lần” là của ai?",
+    "options": {
+      "A": "V.I. Lênin.",
+      "B": "C.Mác.",
+      "C": "Hồ Chí Minh.",
+      "D": "Ph. Ăngghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Luận điểm “Chế độ dân chủ là một hình thức nhà nước… cho nên cũng như mọi nhà nước, chế độ dân chủ là việc thi hành có tổ chức, có hệ thống sự cưỡng bức đối với người ta” là của ai ?",
+    "options": {
+      "A": "V.I. Lênin.",
+      "B": "Hồ Chí Minh.",
+      "C": "Mác.",
+      "D": "Ph. Ăngghen."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Chế độ dân chủ gắn với nhà nước đầu tiên được xuất hiện ở hình thái kinh tế – xã hội nào?",
+    "options": {
+      "A": "Hình thái kinh tế – xã hội chiếm hữu nô lệ.",
+      "B": "Hình thái kinh tế – xã hội cộng sản nguyên thủy.",
+      "C": "Hình thái kinh tế – xã hội phong kiến.",
+      "D": "Hình thái kinh tế – xã hội tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Dân chủ xã hội chủ nghĩa là nền dân chủ mang bản chất của giai cấp nào dưới đây?",
+    "options": {
+      "A": "Công nhân.",
+      "B": "Công nhân và đội ngũ trí thức.",
+      "C": "Công nhân và giai cấp nông dân.",
+      "D": "Tư sản và giai cấp tiểu tư sản."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Nền dân chủ nào xuất hiện đầu tiên trong lịch sử nhân loại với tư cách là một hình thái nhà nước, một chế độ chính trị?",
+    "options": {
+      "A": "Nền dân chủ chủ nô.",
+      "B": "Nền dân chủ tư sản.",
+      "C": "Nền dân chủ phong kiến.",
+      "D": "Nền dân chủ xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 25,
+    "question": "Bản chất kinh tế của nền dân chủ xã hội chủ nghĩa thể hiện như thế nào?",
+    "options": {
+      "A": "Chế độ công hữu về tư liệu sản xuất chủ yếu.",
+      "B": "Chế độ chính trị của giai cấp công nhân.",
+      "C": "Bản chất chính trị xã hội chủ nghĩa.",
+      "D": "Cơ chế quản lý nền kinh tế xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 26,
+    "question": "Chọn phương án sai.",
+    "options": {
+      "A": "Dân chủ xã hội chủ nghĩa nằm trong nhà nước xã hội chủ nghĩa.",
+      "B": "Dân chủ xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước xã hội chủ nghĩa.",
+      "C": "Nhà nước xã hội chủ nghĩa trở thành công cụ quan trọng cho việc thực thi quyền làm chủ của nhân dân.",
+      "D": "Nhà nước xã hội chủ nghĩa nằm trong nền dân chủ xã hội chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Cơ sở kinh tế của nhà nước xã hội chủ nghĩa là gì?",
+    "options": {
+      "A": "Chế độ hữu xã hội về tư liệu sản xuất chủ yếu.",
+      "B": "Chế độ hữu hỗn hợp về tư liệu sản xuất.",
+      "C": "Chế độ hữu tư nhân về tư liệu sản xuất chủ yếu.",
+      "D": "Chế độ hữu tập thể về tư liệu sản xuất."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 28,
+    "question": "Mối quan hệ giữa dân chủ xã hội chủ nghĩa và nước xã hội chủ nghĩa là gì?",
+    "options": {
+      "A": "Nhà nước xã hội chủ nghĩa là công cụ quan trọng cho việc thực thi quyền làm chủ của nhân dân.",
+      "B": "Nhà nước xã hội chủ nghĩa là công cụ quan trọng cho việc thực thi quyền làm chủ của công nhân.",
+      "C": "Nhà nước xã hội chủ nghĩa là công cụ quan trọng cho việc thực thi quyền lãnh đạo của Đảng Cộng sản.",
+      "D": "Nhà nước xã hội chủ nghãi là cơ sở, nền tảng cho việc xây dựng và hoạt động của nền dân chủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 29,
+    "question": "Đâu KHÔNG phải là bản chất của nền dân chủ xã hội chủ nghĩa ở Việt Nam?",
+    "options": {
+      "A": "Dân chủ không mang tính giai cấp.",
+      "B": "Dân chủ lấy dân làm gốc.",
+      "C": "Dân chủ trực tiếp thông qua đó nhân dân bằng hành động trực tiếp của mình thực hiện quyền làm chủ nhà\nnước và xã hội.",
+      "D": "Dân chủ mang bản chất giai cấp công nhân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 30,
+    "question": "Đâu không phải là đặc điểm của nhà nước pháp quyền ở Việt Nam?",
+    "options": {
+      "A": "Nhà nước xã hội chủ nghĩa Việt Nam đặt dưới sự lãnh đạo của đội ngũ trí thức.",
+      "B": "Nhà nước xã hội chủ nghĩa Việt Nam phải do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "C": "Nhà nước do nhân dân lao động làm chủ, đó là nhà nước của dân, do dân, vì dân.",
+      "D": "Nhà nước được tổ chức và hoạt động dựa trên cơ sở của Hiến pháp và pháp luật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 31,
+    "question": "Xây dựng nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam hiện nay dưới sự lãnh đạo của ai?",
+    "options": {
+      "A": "Đảng Cộng sản Việt Nam.",
+      "B": "Hội liên hiệp Phụ nữ Việt Nam.",
+      "C": "Liên đoàn Lao động Việt Nam.",
+      "D": "Mặt trận Tổ quốc Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Cậu có thể Zn ưn chúng tớ bằng cách...",
+    "options": {
+      "A": "Trà sữa nè ☕🥛",
+      "B": "Trà đào nè ☕🍑",
+      "C": "Lời kẹm ưn so ciuuu 🥰",
+      "D": "Share tài liệu với chúng tớ 🥹"
+    },
+    "correctAnswer": "A"
+  }
+]

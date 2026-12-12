@@ -1,0 +1,717 @@
+[
+  {
+    "id": 1,
+    "question": "Hiệu lực theo thời gian được xác định như thế nào?",
+    "options": {
+      "A": "Sau khi kí",
+      "B": "Sau khi ban hành",
+      "C": "Khi mang đi in",
+      "D": "Sau khi triển khai 3 ngày"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Các bộ phận của quy phạm pháp luật được trình bày theo trình tự như thế nào?",
+    "options": {
+      "A": "Quy định - Chế tài - Giả định.",
+      "B": "Giả định - Quy định - Chế tài.",
+      "C": "Không nhất thiết phải theo trình tự nào.",
+      "D": "Giả định - Chế tài - Quy định."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Thông tư.",
+    "options": {
+      "A": "Ủy ban thường vụ Quốc hội.",
+      "B": "Chủ tịch nước.",
+      "C": "Chủ nhiệm văn phòng chính phủ.",
+      "D": "Chính phủ."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 4,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Thông tư.",
+    "options": {
+      "A": "Viện trưởng Viện kiểm sát nhân dân tối cao.",
+      "B": "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+      "C": "Chủ tịch nước.",
+      "D": "Ủy ban nhân dân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Quyết định quy phạm pháp luật.",
+    "options": {
+      "A": "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+      "B": "Chính phủ.",
+      "C": "Bộ trưởng.",
+      "D": "Ủy ban nhân dân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 6,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Nghị quyết quy phạm pháp luật",
+    "options": {
+      "A": "Chính phủ.",
+      "B": "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+      "C": "Bộ trưởng.",
+      "D": "Ủy ban nhân dân."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Doanh nghiệp A thực hiện hành vi cạnh tranh không lành mạnh ngày 01/02/2019. Xác định văn bản áp dụng để xử lý hành vi của A?",
+    "options": {
+      "A": "Nghị định số 35/2020/NĐ-CP ngày 24/3/2020 quy định chi tiết một số điều của Luật cạnh tranh.",
+      "B": "Luật cạnh tranh năm 2004 được thông qua ngày 03/12/2004, có hiệu lực từ ngày 01/7/2005.",
+      "C": "Nghị định số 75/2019/NĐ-CP ngày 26/9/2019 quy định về xử phạt vi phạm hành chính trong lĩnh vực cạnh tranh.",
+      "D": "Luật cạnh tranh năm 2018 được thông qua ngày 12/6/2018, có hiệu lực từ ngày 01/7/2019."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 8,
+    "question": "Lựa chọn loại Văn bản quy phạm pháp luật do Chủ tịch nước ban hành?",
+    "options": {
+      "A": "Chỉ thị.",
+      "B": "Lệnh.",
+      "C": "Thông tư.",
+      "D": "Nghị định."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 9,
+    "question": "Luật doanh nghiệp số 59/2020/QH14 được Quốc hội thông qua ngày 17/6/2020 có hiệu lực từ ngày 01/01/2021. Vậy hiệu lực của Nghị định số 78/2015/NĐ-CP về đăng ký doanh nghiệp sẽ như thế nào?",
+    "options": {
+      "A": "Ngưng hiệu lực.",
+      "B": "Có hiệu lực đến khi ban hành Nghị định mới.",
+      "C": "Chấm dứt hiệu lực.",
+      "D": "Tiếp tục có hiệu lực, chỉ các điều được sửa đổi, bổ sung thì hết hiệu lực."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "question": "A thực hiện hành vi giết B ngày 01/02/2018. Chọn phương án áp dụng để xử lý hành vi của A?",
+    "options": {
+      "A": "Bộ luật hình sự năm 1999 được thông qua ngày 21/12/1999, có hiệu lực từ ngày 01/7/2000.",
+      "B": "Bộ luật hình sự năm 1985 được thông qua ngày 27/6/1985, có hiệu lực từ ngày 01/01/1986.",
+      "C": "Không áp dụng được Bộ luật hình sự năm 1985, Bộ luật hình sự năm 1999, Bộ luật hình sự năm 2015.",
+      "D": "Bộ luật hình sự năm 2015 được thông qua ngày 27/11/2015, có hiệu lực từ ngày 01/01/2018."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 11,
+    "question": "Quy phạm pháp luật do chủ thể nào ban hành?",
+    "options": {
+      "A": "Do các cơ quan Nhà nước ban hành.",
+      "B": "Cơ quan Nhà nước có thẩm quyền ban hành.",
+      "C": "Do tổ chức chính trị xã hội ban hành.",
+      "D": "Do cơ quan Nhà nước có thẩm quyền ban hành hoặc phối hợp ban hành."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 12,
+    "question": "Văn bản quy phạm pháp luật có giá trị pháp lý cao nhất?",
+    "options": {
+      "A": "Hiến Pháp",
+      "B": "Nghị quyết",
+      "C": "Chính sách",
+      "D": "Luật hình sự"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Trường hợp Quốc hội ban hành Luật số 42/2019/QH14 sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm, Luật Sở hữu trí tuệ, có hiệu lực kể từ ngày 01/11/2019, vậy từ ngày 02/11/2019, hiệu lực của Luật sở hữu trí tuệ năm 2005 sẽ như thế nào?",
+    "options": {
+      "A": "Chấm dứt hiệu lực.",
+      "B": "Tiếp tục có hiệu lực đến khi ban hành Luật mới.",
+      "C": "Tiếp tục có hiệu lực, chỉ các điều được sửa đổi, bổ sung thì hết hiệu lực.",
+      "D": "Ngưng hiệu lực."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 14,
+    "question": "Xác định bộ phận giả định trong quy phạm pháp luật sau: \"Người nào dùng vũ lực, đe dọa dùng vũ lực hoặc lợi dụng tình trạng không thể tự vệ được của nạn nhân hoặc thủ đoạn khác giao cấu hoặc thực hiện hành vi quan hệ tình dục khác trái với ý muốn của nạn nhân, thì bị phạt tù từ 02 năm đến 07 năm.\n(Khoản 1, Điều 141 Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017).",
+    "options": {
+      "A": "Người nào lợi dụng tình trạng không thể tự vệ được của nạn nhân.",
+      "B": "Người nào dùng vũ lực, đe dọa dùng vũ lực.",
+      "C": "Người nào dùng thủ đoạn khác giao cấu hoặc thực hiện hành vi quan hệ tình dục khác trái với ý muốn của nạn nhân.",
+      "D": "Người nào dùng vũ lực, đe dọa dùng vũ lực hoặc lợi dụng tình trạng không thể tự vệ được của nạn nhân hoặc thủ đoạn khác giao cấu hoặc thực hiện hành vi quan hệ tình dục khác trái với ý muốn của nạn nhân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 15,
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": {
+      "A": "Trong những trường hợp thật cần thiết, phù hợp với nguyên tắc nhân đạo XHCN, nhà nước cho phép sử dụng hiệu lực hồi tố trong một số quy phạm cụ thể.",
+      "B": "Hiệu lực hồi tố của văn bản quy phạm pháp luật cho phép quy định trách nhiệm pháp lý mới đối với hành vi mà vào thời điểm thực hiện hành vi đó pháp luật không quy định trách nhiệm pháp lý.",
+      "C": "Trong mọi trường hợp đều không áp dụng hiệu lực hồi tố của văn bản quy phạm pháp luật.",
+      "D": "Hiệu lực hồi tố của văn bản quy phạm pháp luật được nhà nước thừa nhận và áp dụng phổ biến."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Khẳng định nào sau đây là SAI khi nói về quy phạm pháp luật?",
+    "options": {
+      "A": "Quy phạm phạm pháp luật có hiệu lực bắt buộc chung.",
+      "B": "Quy phạm phạm pháp luật là quy tắc xử sự riêng.",
+      "C": "Quy phạm phạm pháp luật là quy tắc xử sự chung.",
+      "D": "Quy phạm phạm pháp luật được áp dụng lặp đi lặp lại nhiều lần."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Bộ phận nào của quy phạm pháp luật nhằm bảo đảm cho pháp luật được thực hiện nghiêm chỉnh?",
+    "options": {
+      "A": "Chế tài.",
+      "B": "Chế định.",
+      "C": "Quy định.",
+      "D": "Giả định."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 18,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Thông tư.",
+    "options": {
+      "A": "Hội đồng thẩm phán Tòa án nhân dân tối cao",
+      "B": "Chủ tịch nước.",
+      "C": "Viện trưởng Viện kiểm sát nhân dân tối cao.",
+      "D": "D, Ủy ban nhân dân."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Trong các văn bản sau, văn bản nào không phải là văn bản quy phạm pháp luật?",
+    "options": {
+      "A": "Thông tư của Bộ Giáo dục - Đào tạo.",
+      "B": "Nghị quyết Hội nghị Trung ương Đảng.",
+      "C": "Nghị quyết của Quốc hội.",
+      "D": "D, Nghị quyết của Hội đồng nhân dân."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 20,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Nghị định.",
+    "options": {
+      "A": "Ủy ban thường vụ Quốc hội.",
+      "B": "Bộ Nội vụ.",
+      "C": "Chính phủ.",
+      "D": "Quốc hội."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 21,
+    "question": "Lựa chọn loại Văn bản quy phạm pháp luật do Thủ tướng Chính phủ ban hành?",
+    "options": {
+      "A": "Chỉ thị.",
+      "B": "Quyết định.",
+      "C": "C, Nghị định.",
+      "D": "Thông tư."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "question": "A thực hiện hành vi giết B ngày 01/02/1987. Xác định văn bản pháp luật áp dụng để xử lý hành vi của A?",
+    "options": {
+      "A": "Bộ luật hình sự năm 1985 được thông qua ngày 27/6/1985, có hiệu lực từ ngày 01/01/1986.",
+      "B": "Bộ luật hình sự năm 2015 được thông qua ngày 27/11/2015, có hiệu lực từ ngày 01/01/2018.",
+      "C": "Bộ luật hình sự năm 1999 được thông qua ngày 21/12/1999, có hiệu lực từ ngày 01/7/2000.",
+      "D": "Luật sửa đổi, bổ sung một số điều của Bộ luật hình sự năm 2015, được thông qua ngày 20/6/2017, có hiệu lực từ 01/01/2018."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Luật doanh nghiệp số 59/2020/QH14 được Quốc hội thông qua ngày 17/6/2020 có hiệu lực từ ngày 01/01/2021. Vậy hiệu lực của Nghị định số 96/2015/NĐ-CP quy định chi tiết một số điều của Luật doanh nghiệp năm 2014 sẽ như thế nào?",
+    "options": {
+      "A": "Chấm dứt hiệu lực.",
+      "B": "Ngưng hiệu lực.",
+      "C": "Tiếp tục có hiệu lực, chỉ các điều được sửa đổi, bổ sung thì hết hiệu lực.",
+      "D": "Có hiệu lực đến khi ban hành Nghị định mới."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Lựa chọn loại Văn bản quy phạm pháp luật do Viện trưởng Viện kiểm sát nhân dân tối cao ban hành?",
+    "options": {
+      "A": "Nghị định.",
+      "B": "Thông tư.",
+      "C": "Quyết định.",
+      "D": "Chỉ thị."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Khẳng định nào dưới đây là SAI khi nói về Văn bản quy phạm pháp luật?",
+    "options": {
+      "A": "Có chứa quy phạm pháp luật.",
+      "B": "Chỉ được ban hành tại kỳ họp Quốc hội hàng năm.",
+      "C": "Được ban hành theo đúng hình thức, trình tự, thủ tục.",
+      "D": "Được ban hành theo đúng thẩm quyền."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "Lựa chọn loại Văn bản quy phạm pháp luật do Quốc hội ban hành",
+    "options": {
+      "A": "Nghị định.",
+      "B": "Nghị quyết.",
+      "C": "Quyết định.",
+      "D": "Thông tư."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Nếu 2 văn bản do 2 cơ quan ban hành về cùng 1 vấn đề nhưng có nội dung mâu thuẫn nhau thì áp dụng văn bản nào?",
+    "options": {
+      "A": "Văn bản quy định chi tiết hơn.",
+      "B": "Văn bản ra đời sau.",
+      "C": "Văn bản có hiệu lực pháp lý cao hơn.",
+      "D": "Văn bản ra đời trước."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 28,
+    "question": "Chọn phương án ĐÚNG khi nói về thời điểm có hiệu lực của Văn bản QPPL được ban hành theo thủ tục rút gọn?",
+    "options": {
+      "A": "Ngày ký.",
+      "B": "Ngày ban hành.",
+      "C": "Ngày ký hoặc ban hành.",
+      "D": "Ngày thông qua."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 29,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Quyết định quy phạm pháp luật.",
+    "options": {
+      "A": "Hội đồng thẩm phán Tòa án nhân dân tối cao.",
+      "B": "Ủy ban nhân dân.",
+      "C": "Chính phủ.",
+      "D": "Bộ trưởng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "question": "Các đáp án sau đều là quy phạm pháp luật, ngoại trừ",
+    "options": {
+      "A": "Nghị quyết của Quốc hội",
+      "B": "Quyết định của Chủ tịch nước",
+      "C": "Điều lệ Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+      "D": "Nghị quyết của Hội đồng nhân dân"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 31,
+    "question": "Quy phạm pháp luật là quy tắc xử sự mang tính.... do..... ban hành và bảo đảm thực hiện, thể hiện ý chí và bảo vệ lợi ích của giai cấp thống trị để điều chỉnh các.....",
+    "options": {
+      "A": "Bắt buộc chung - Nhà nước - quan hệ pháp luật",
+      "B": "Bắt buộc - Nhà nước - quan hệ xã hội",
+      "C": "Bắt buộc chung - Quốc hội - quan hệ xã hội",
+      "D": "Bắt buộc chung - Nhà nước - quan hệ xã hội"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 32,
+    "question": "Quy phạm pháp luật là",
+    "options": {
+      "A": "Quy tắc xử sự chung tồn tại từ xã hội nguyên thủy đến nay để điều chỉnh các quan hệ xã hội",
+      "B": "Các quy phạm xã hội được lưu truyền từ xưa đến nay để điều chỉnh các quan hệ xã hội",
+      "C": "Quy tắc được hình thành dựa trên nhận thức về các quy luật tự nhiên, điều chỉnh mối quan hệ giữa người và máy móc",
+      "D": "Những quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội theo định hướng và nhằm đạt được những mục đích nhất định"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 33,
+    "question": "Đặc điểm khác biệt nhất của quy phạm pháp luật so với các quy phạm xã hội khác là",
+    "options": {
+      "A": "Quy phạm pháp luật là quy tắc xử sự chung",
+      "B": "Quy phạm pháp luật có tính hệ thống",
+      "C": "Quy phạm pháp luật do các cơ quan Nhà nước có thẩm quyền ban hành và bảo đảm thực hiện",
+      "D": "Nội dung của quy phạm pháp luật quy định quyền và nghĩa vụ pháp lý của các bên tham gia quan hệ xã hội mà nó điều chỉnh"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 34,
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: .....của quy phạm pháp luật chứa đựng mệnh lệnh của Nhà nước",
+    "options": {
+      "A": "Bộ phận giả định",
+      "B": "Bộ phận quy định",
+      "C": "Bộ phận chế tà",
+      "D": "Bộ phận quy định và bộ phận chế tài"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 35,
+    "question": "Bộ phận nào sau đây không thể thiếu trong một quy phạm pháp luật",
+    "options": {
+      "A": "Bộ phận giả định và bộ phận chế tài",
+      "B": "Bộ phận giả định",
+      "C": "Bộ phận quy định",
+      "D": "Bộ phận chế tài"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Những biện pháp cưỡng chế Nhà nước dự liệu áp dụng đối với chủ thể không\nthực hiện đúng pháp luật được ghi nhận tại bộ phận..... của quy phạm pháp luật",
+    "options": {
+      "A": "Giả định",
+      "B": "Quy định",
+      "C": "Chế định",
+      "D": "Chế tài"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 37,
+    "question": "Một quy phạm pháp luật thông thường cấu trúc gồm có các bộ phận",
+    "options": {
+      "A": "Giả định, chế định, chế tài",
+      "B": "Giả thuyết, quy định, chế tài",
+      "C": "Giả định, chế tài",
+      "D": "Giả định, quy định, chế tài"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 38,
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: .....là đơn vị nhỏ nhất cấu\nthành nên hệ thống pháp luật",
+    "options": {
+      "A": "Ngành luật",
+      "B": "Văn bản pháp luật",
+      "C": "Chế định pháp luật",
+      "D": "Quy phạm pháp luật"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 39,
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: .....là một nhóm các quy phạm pháp luật có đặc điểm chung, cùng điều chỉnh một nhóm quan hệ xã hội có cùng tính chất",
+    "options": {
+      "A": "Ngành luật",
+      "B": "Chế định pháp luật",
+      "C": "Quan hệ pháp luật",
+      "D": "Quy phạm pháp luật"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 40,
+    "question": "Tính thứ bậc của các loại văn bản pháp luật được xác định theo thứ tự",
+    "options": {
+      "A": "Hiến pháp - Pháp lệnh - Các bộ luật, đạo luật - Các văn bản dưới luật",
+      "B": "Hiến pháp - Các bộ luật, đạo luật - Các văn bản dưới luật",
+      "C": "Các bộ luật, đạo luật - Hiến pháp - Pháp lệnh - Các văn bản dưới luật",
+      "D": "Pháp lệnh - Hiến pháp - Các bộ luật, đạo luật - Các văn bản dưới luật"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 41,
+    "question": "Trường hợp Chính phủ ban hành một Nghị định mới thay thế cho một Nghị định đã được ban hành trước đó thì Nghị định đã ban hành trước đây sẽ",
+    "options": {
+      "A": "Phát sinh hiệu lực",
+      "B": "Tiếp tục có hiệu lực",
+      "C": "Chấm dứt hiệu lực",
+      "D": "Ngưng hiệu lực"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 42,
+    "question": "Viện trưởng Viện Kiểm sát nhân dân tối cao không có quyền ban hành",
+    "options": {
+      "A": "Nghị quyết",
+      "B": "Quyết định; chỉ thị; thông tư",
+      "C": "Thông tư",
+      "D": "Nghị quyết; thông tư"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Văn bản quy phạm pháp luật do Hội đồng nhân dân ban hành",
+    "options": {
+      "A": "Quyết định; Nghị quyết",
+      "B": "Quyết định; Chỉ thị",
+      "C": "Nghị quyết",
+      "D": "Quyết định; Thông tư"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 44,
+    "question": "Văn bản nào là văn bản quy phạm pháp luật?",
+    "options": {
+      "A": "Luật giáo dục được quốc hội thông qua",
+      "B": "Thư chúc tết của chủ tịch nước",
+      "C": "Quyết định trao học bổng của đại học Phenikaa",
+      "D": "Công điện phòng chống bão lụt của UBND tỉnh"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Có mấy loại quy phạm pháp luật?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 46,
+    "question": "Nếu 2 văn bản do 2 cơ quan ban hành về cùng 1 vấn đề nhưng có nội dung mâu thuẫn nhau thì áp dụng văn bản nào?",
+    "options": {
+      "A": "Văn bản ra đời sau.",
+      "B": "Văn bản ra đời trước.",
+      "C": "Văn bản quy định chi tiết hơn.",
+      "D": "Văn bản có hiệu lực pháp lý cao hơn"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 47,
+    "question": "Chọn phương án ĐÚNG khi nói về thời điểm có hiệu lực của Văn bản QPPL được ban hành theo thủ tục rút gọn.",
+    "options": {
+      "A": "Ngày ký.",
+      "B": "Ngày thông qua.",
+      "C": "Ngày ban hành.",
+      "D": "Ngày ký hoặc ban hành."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 48,
+    "question": "A thực hiện hành vi giết B ngày 01/02/2016. Xác định văn bản pháp luật áp dụng để xử lý hành vi của A?",
+    "options": {
+      "A": "Bộ luật hình sự năm 1985 được thông qua ngày 27/6/1985, có hiệu lực từ ngày 01/01/1986.",
+      "B": "Bộ luật hình sự năm 2015 được thông qua ngày 27/11/2015, có hiệu lực từ ngày 01/01/2018.",
+      "C": "Luật sửa đổi, bổ sung một số điều của Bộ luật hình sự năm 2015, được thông qua ngày 20/6/2017, có hiệu lực từ 01/01/2018.",
+      "D": "Bộ luật hình sự năm 1999 được thông qua ngày 21/12/1999, có hiệu lực từ ngày 01/7/2000."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 49,
+    "question": "Trường hợp Quốc hội ban hành Luật cạnh tranh năm 2018 thay thế Luật cạnh tranh năm 2004 thì hiệu lực của Luật cạnh tranh năm 2004 sẽ như thế nào?",
+    "options": {
+      "A": "Ngưng hiệu lực.",
+      "B": "Tiếp tục có hiệu lực.",
+      "C": "Chấm dứt hiệu lực.",
+      "D": "Có hiệu lực đến khi ban hành Nghị định mới."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 50,
+    "question": "Văn bản quy phạm pháp luật không bị hết hiệu lực toàn bộ kể từ thời điểm nào sau đây?",
+    "options": {
+      "A": "Hết thời hạn có hiệu lực được quy định trong văn bản.",
+      "B": "Được thay thế bằng văn bản quy phạm pháp luật mới của cơ quan đã ban hành văn bản đó.",
+      "C": "Được sửa đổi, bổ sung bằng văn bản quy phạm pháp luật mới của cơ quan đã ban hành văn bản đó.",
+      "D": "Bị bãi bỏ bằng một văn bản của cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 51,
+    "question": "Bộ phận nào của quy phạm pháp luật nêu lên những điều kiện, hoàn cảnh và chủ thể dự kiến chịu sự tác động của quy phạm pháp luật?",
+    "options": {
+      "A": "Quy định",
+      "B": "Giả định.",
+      "C": "Chế định.",
+      "D": "Chế tài."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 52,
+    "question": "Trong xã hội có giai cấp, quy phạm nào sau đây có vai trò quan trọng nhất đối với việc duy trì trật tự xã hội?",
+    "options": {
+      "A": "Quy phạm tôn giáo.",
+      "B": "Quy phạm tập quán.",
+      "C": "Quy phạm đạo đức.",
+      "D": "Quy phạm pháp luật."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 53,
+    "question": "Lựa chọn loại Văn bản quy phạm pháp luật do Hội đồng nhân dân ban hành?",
+    "options": {
+      "A": "Thông tư.",
+      "B": "Chỉ thị.",
+      "C": "Nghị định.",
+      "D": "Nghị quyết."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 54,
+    "question": "Lựa chọn loại Văn bản quy phạm pháp luật do Quốc hội ban hành?",
+    "options": {
+      "A": "Quyết định.",
+      "B": "Nghị quyết.",
+      "C": "Thông tư.",
+      "D": "Nghị định."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 55,
+    "question": "“Phải chịu trách nhiệm hình sự” trong Điều 13 Bộ luật hình sự năm 2015 “Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác, thì vẫn phải chịu trách nhiệm hình sự.” là bộ phận nào của quy phạm pháp luật?",
+    "options": {
+      "A": "Quy phạm pháp luật.",
+      "B": "Giả định.",
+      "C": "Chế tài.",
+      "D": "Quy định."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 56,
+    "question": "Trường hợp Quốc hội ban hành Luật cạnh tranh năm 2018 thay thế Luật cạnh tranh năm 2004 thì hiệu lực của Nghị định 116/2005/NĐ-CP hướng dẫn Luật cạnh tranh sẽ như thế nào?",
+    "options": {
+      "A": "Ngưng hiệu lực.",
+      "B": "Chấm dứt hiệu lực.",
+      "C": "Có hiệu lực đến khi ban hành Nghị định mới.",
+      "D": "Tiếp tục có hiệu lực."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 57,
+    "question": "Xác định bộ phận quy định trong quy phạm pháp luật sau (Khoản 1 Điều 27 Bộ luật dân sự năm 2015) “Cá nhân có quyền yêu cầu cơ quan nhà nước có thẩm quyền công nhận việc thay đổi họ trong trường hợp sau đây:",
+    "options": {
+      "A": "Có quyền yêu cầu cơ quan nhà nước có thẩm quyền công nhận việc thay đổi họ.",
+      "B": "Cá nhân có quyền yêu cầu cơ quan nhà nước có thẩm quyền công nhận việc thay đổi họ.",
+      "C": "Thay đổi họ cho con đẻ từ họ của cha đẻ sang họ của mẹ đẻ hoặc ngược lại;”",
+      "D": "Cá nhân có quyền yêu cầu cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 58,
+    "question": "Trong hệ thống pháp luật Việt Nam để được coi là một ngành luật độc lập, thì phải thỏa mãn điều kiện gì?",
+    "options": {
+      "A": "Phải có hệ thống chế tài riêng.",
+      "B": "Phải có phương pháp điều chỉnh riêng.",
+      "C": "Phải có đối tượng điều chỉnh riêng.",
+      "D": "Phải có đối tượng điều chỉnh và phương pháp điều chỉnh riêng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 59,
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": {
+      "A": "Hiệu lực hồi tố của văn bản quy phạm pháp luật cho phép quy định trách nhiệm pháp lý mới đối với hành vi mà vào thời điểm thực hiện hành vi đó pháp luật không quy định trách nhiệm pháp lý.",
+      "B": "Trong những trường hợp thật cần thiết, phù hợp với nguyên tắc nhân đạo XHCN, nhà nước cho phép sử dụng hiệu lực hồi tố trong một số quy phạm cụ thể.",
+      "C": "Hiệu lực hồi tố của văn bản quy phạm pháp luật được nhà nước thừa nhận và áp dụng phổ biến.",
+      "D": "Trong mọi trường hợp đều không áp dụng hiệu lực hồi tố của văn bản quy phạm pháp luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 60,
+    "question": "Xác định bộ phận chế tài trong quy phạm pháp luật sau (Khoản 1 Điều 147 Bộ luật hình sự năm 2015): Người nào đủ 18 tuổi trở lên mà lôi kéo, dụ dỗ, ép buộc người dưới 16 tuổi trình diễn khiêu dâm hoặc trực tiếp chứng kiến việc trình diễn khiêu dâm dưới mọi hình thức, thì bị phạt tù từ 06 tháng đến 03 năm.",
+    "options": {
+      "A": "Người nào đủ 18 tuổi trở lên mà lôi kéo, dụ dỗ, ép buộc người dưới 16 tuổi trình diễn khiêu dâm hoặc trực tiếp chứng kiến việc trình diễn khiêu dâm dưới mọi hình thức.",
+      "B": "Bị phạt tù từ 06 tháng đến 03 năm.",
+      "C": "Người nào đủ 18 tuổi trở lên.",
+      "D": "Người nào đủ 18 tuổi trở lên mà lôi kéo, dụ dỗ, ép buộc người dưới 16 tuổi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 61,
+    "question": "Xác định cơ quan có thẩm quyền ban hành Lệnh.",
+    "options": {
+      "A": "Chủ tịch nước.",
+      "B": "Chính phủ.",
+      "C": "Quốc hội.",
+      "D": "Thanh tra Chính phủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 62,
+    "question": "Trường hợp Quốc hội ban hành Luật bảo vệ môi trường năm 2020 thay thế Luật bảo vệ môi trường năm 2005 thì hiệu lực của Nghị định 25/2008/NĐ-CP về sửa đổi, bổ sung một số điều của Nghị định 80/2006/NĐ-CP ngày 09/8/2006 về việc quy định chi tiết và hướng dẫn thi hành một số điều của Luật bảo vệ môi trường sẽ như thế nào?",
+    "options": {
+      "A": "Ngưng hiệu lực.",
+      "B": "Có hiệu lực đến khi ban hành Nghị định mới.",
+      "C": "Tiếp tục có hiệu lực.",
+      "D": "Chấm dứt hiệu lực."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 63,
+    "question": "(Điều 13 Bộ luật hình sự năm 2015): “Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác, thì vẫn phải chịu trách nhiệm hình sự.”",
+    "options": {
+      "A": "Phải chịu trách nhiệm hình sự.",
+      "B": "Người phạm tội trong tình trạng mất khả năng nhận thức.",
+      "C": "Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác.",
+      "D": "Người phạm tội trong tình trạng mất khả năng khả năng điều khiển hành vi của mình."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 64,
+    "question": "Xác định thời điểm có hiệu lực của văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương?",
+    "options": {
+      "A": "Được quy định trong văn bản quy phạm pháp luật.",
+      "B": "Kể từ ngày công bố văn bản quy phạm pháp luật.",
+      "C": "Được quy định trong văn bản quy phạm pháp luật nhưng không sớm hơn mười ngày, kể từ ngày công bố hoặc ký ban hành.",
+      "D": "Được quy định trong văn bản quy phạm pháp luật nhưng không sớm hơn bốn mươi lăm ngày, kể từ ngày công bố hoặc ký ban hành."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 65,
+    "question": "Xác định bộ phận quy định trong quy phạm pháp luật sau (Khoản 1 Điều 25 Luật giao thông đường bộ năm 2008) “Trên đoạn đường bộ giao nhau cùng mức với đường sắt, cầu đường bộ đi chung với đường sắt, phương tiện giao thông đường sắt được quyền ưu tiên đi trước”.",
+    "options": {
+      "A": "Trên đoạn đường bộ giao nhau cùng mức với đường sắt, cầu đường bộ đi chung với đường sắt.",
+      "B": "Phương tiện giao thông đường sắt.",
+      "C": "Trên đoạn đường bộ giao nhau cùng mức với đường sắt, cầu đường bộ đi chung với đường sắt, phương tiện giao thông đường sắt.",
+      "D": "Được quyền ưu tiên đi trước."
+    },
+    "correctAnswer": "D"
+  }
+]

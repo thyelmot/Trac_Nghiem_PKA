@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "question": "Một trong những nhiệm vụ hàng đầu khi nghiên cứu khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+    "options": {
+      "A": "Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh.",
+      "B": "Làm cho người học hiểu được quyền lực của Đảng, từ đó thêm trung thành với đường lối lãnh đạo của Đảng.",
+      "C": "Chọn lọc ra những sự kiện lịch sử nổi bật để tái hiện lại sự thành công trong quá trình lãnh đạo của Đảng.",
+      "D": "Tìm hiểu về lịch sử ra đời của đảng cộng sản trên thế giới."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "Đối tượng nghiên cứu của Khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+    "options": {
+      "A": "Các Đảng viên Đảng cộng sản Việt Nam.",
+      "B": "Những hạn chế của Đảng Cộng sản.",
+      "C": "Các văn kiện Đảng chuẩn bị lưu hành.",
+      "D": "Sự ra đời, phát triển, hoạt động lãnh đạo của Đảng qua các thời kỳ."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 3,
+    "question": "Khoa học lịch sử Đảng có mấy nhiệm vụ trọng tâm:",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 4,
+    "question": "Là một ngành của khoa học lịch sử, lịch sử Đảng có các chức năng của khoa học lịch sử đồng thời có chức năng nổi bật là:",
+    "options": {
+      "A": "Chức năng giáo dục, sàng lọc, tuyên truyền và tìm kiếm.",
+      "B": "Chức năng nhận thức, giáo dục, dự báo và phê phán.",
+      "C": "Chức năng nhận thức, điều tiết, chọn lọc, tìm kiếm.",
+      "D": "Chức năng tuyên truyền, phổ cập, giáo huấn và phổ quát."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "Cần phải coi trọng phương pháp tổng kết thực tiễn lịch sử gắn với nghiên cứu lý luận trong nghiên cứu lịch sử Đảng để:",
+    "options": {
+      "A": "Làm rõ kinh nghiệm, bài học, quy luật phát triển của cách mạng Việt Nam.",
+      "B": "Làm hài lòng người dân trong quá trình lãnh đạo của Đảng.",
+      "C": "Chứng tỏ sự linh hoạt trong các bước để đề ra đường lối, chủ trương của Đảng.",
+      "D": "Dễ dàng thống kê những thành tựu mà Đảng đạt được trong lãnh đạo cách mạng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Trong phương pháp nghiên cứu, học tập môn học Lịch sử Đảng Cộng sản Việt Nam cần phải dựa trên phương pháp luận khoa học Mácxít, đồng thời phải nắm vững chủ nghĩa nào dưới đây để xem xét và nhận thức lịch sử một cách khách quan, trung thực và đúng quy luật?",
+    "options": {
+      "A": "Chủ nghĩa duy tâm và chủ nghĩa duy vật.",
+      "B": "Chủ nghĩa duy lý và chủ nghĩa duy vật lịch sử.",
+      "C": "Chủ nghĩa duy lý và chủ nghĩa duy vật biện chứng.",
+      "D": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 7,
+    "question": "Việc tiến hành thảo luận, trao đổi các vấn đề do giảng viên đưa ra để có thể hiểu rõ hơn nội dung của môn học lịch sử Đảng Cộng sản Việt Nam thì được gọi là:",
+    "options": {
+      "A": "Phương pháp làm việc biện chứng.",
+      "B": "Phương pháp làm việc khách quan.",
+      "C": "Phương pháp làm việc nhóm.",
+      "D": "Phương pháp làm việc chủ quan."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Trong nghiên cứu lịch sử Đảng, khi xem xét, đối chiếu các hiện tượng lịch sử trong hình thức tổng quát nhằm vạch ra bản chất, quy luật trong sự vận động của sự vật thì đó là phương pháp nghiên cứu nào?",
+    "options": {
+      "A": "Phương pháp tổng hợp.",
+      "B": "Phương pháp làm việc nhóm.",
+      "C": "Phương pháp logic.",
+      "D": "Phương pháp lịch sử."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Nghiên cứu, học tập lịch sử Đảng cần quán triệt tính đảng và tính khoa học. Vậy “tính khoa học” trong nghiên cứu lịch sử Đảng là gì?",
+    "options": {
+      "A": "Là phát hiện ra giai cấp công nhân là lực lượng xã hội có thể thủ tiêu chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội.",
+      "B": "Là đứng trên lập trường chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh để nhận thức lịch sử một cách khoa học, đúng đắn, luôn luôn kế thừa và phát triển sáng tạo",
+      "C": "Là kết quả nghiên cứu các sự vật, hiện tượng dựa trên kinh nghiệm của nhân dân.",
+      "D": "Là sự phản ánh kết quả nghiên cứu sự vật, hiện tượng, sự kiện lịch sử phải đạt đến chân lý khách quan dựa trên luận cứ khoa học, tôn trọng hiện thực lịch sử."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Nghiên cứu, học tập lịch sử Đảng cần quán triệt tính đảng và tính khoa học. Vậy “tính đảng” là gì?",
+    "options": {
+      "A": "Là đứng trên lập trường chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh để nhận thức lịch sử một cách khoa học, đúng đắn, luôn luôn kế thừa và phát triển sáng tạo.",
+      "B": "Là chỉ ra sự cần thiết phải thay thế chủ nghĩa tư bản bằng chủ nghĩa xã hội. Đứng trên lập trường của giai cấp tư",
+      "C": "Là phản ánh đúng khát vọng của nhân dân lao động bị áp bức, khẳng định sứ mệnh lịch sử của giai cấp nông dân.",
+      "D": "Là phát hiện ra giai cấp công nhân là lực lượng xã hội có thể thủ tiêu chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 11,
+    "question": "Tại sao khi nghiên cứu khoa học lịch sử Đảng Cộng sản Việt Nam lại cần phải nhận thức và vận dụng chủ nghĩa duy vật lịch sử?",
+    "options": {
+      "A": "Để thấy được sự ưu việt của Đảng Cộng sản Việt Nam so với đảng phái ở Phương Tây.",
+      "B": "Để nhận thức được sứ mệnh lịch sử của giai cấp công nhân.",
+      "C": "Để hiểu vì sao cách mạng giải phóng dân tộc ở Việt Nam đi theo con đường cách mạng vô sản.",
+      "D": "Để nhận thức tiến trình cách mạng do Đảng Cộng sản Việt Nam lãnh đạo."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 12,
+    "question": "Đảng lãnh đạo cách mạng giải phóng dân tộc, xây dựng đất nước bằng…",
+    "options": {
+      "A": "Thông báo, giấy tờ tuyên truyền được in bởi các Nhà xuất bản của Việt Nam.",
+      "B": "Cương lĩnh, đường lối, chủ trương, chính sách lớn.",
+      "C": "Lý luận của chủ nghĩa Mác - Lênin.",
+      "D": "Tư tưởng của các nhà triết học nổi tiếng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Điền vào chỗ trống: “Đảng lấy chủ nghĩa Mác - Lênin, … làm nền tảng tư tưởng, kim chỉ nam cho hành động”",
+    "options": {
+      "A": "Truyền thống yêu nước.",
+      "B": "Tư tưởng Hồ Chí Minh.",
+      "C": "Truyền thống đoàn kết.",
+      "D": "Tư tưởng Ăngghen."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Bản cương lĩnh đầu tiên của Đảng Cộng sản Việt Nam ra đời năm bao nhiêu?",
+    "options": {
+      "A": "1930",
+      "B": "1931",
+      "C": "1932",
+      "D": "1933"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Năm 1933, tác phẩm “Sơ thảo lịch sử phong trào Đông Dương” là bản nghiên cứu tổng hợp đầu tiên về lịch sử Đảng. Tác phẩm này của ai?",
+    "options": {
+      "A": "Hà Huy Tập.",
+      "B": "Trường Chinh.",
+      "C": "Lê Duẩn.",
+      "D": "Võ Nguyên Giáp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 16,
+    "question": "Môn học Lịch sử Đảng Cộng sản Việt Nam nghiên cứu nội dung gì?",
+    "options": {
+      "A": "Các sự kiện lịch sử Đảng, hệ thống tổ chức Đảng",
+      "B": "Thắng lợi, thành tựu, kinh nghiệm, bài học của cách mạng Việt Nam",
+      "C": "Cương lĩnh, đường lối, chủ trương, chính sách",
+      "D": "Tất cả các đáp án trên"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 17,
+    "question": "Là một ngành của khoa học lịch sử, Lịch sử Đảng Cộng sản Việt Nam có các chức năng, nhiệm vụ của khoa học lịch sử, đồng thời còn có thêm các chức năng nổi bật khác là:",
+    "options": {
+      "A": "Chức năng nhận thức, chọn lọc, điều tiết, tìm kiếm",
+      "B": "Chức năng nhận thức, giáo dục, dự báo, phê phán",
+      "C": "Chức năng tuyên truyền, giáo huấn, phổ cập",
+      "D": "Chức năng giáo dục, sàng lọc, tuyên truyền và tìm kiếm"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Một trong những nhiệm vụ hàng đầu khi nghiên cứu khoa học lịch sử Đảng Cộng sản Việt Nam là:",
+    "options": {
+      "A": "Trình bày có hệ thống Cương lĩnh, đường lối của Đảng",
+      "B": "Làm cho người học hiểu về quyền lực của Đảng, từ đó trung thành với Đảng",
+      "C": "Tìm hiểu sự ra đời của Đảng Cộng sản trên thế giới",
+      "D": "Chọn lọc ra các sự kiện nổi bật để tái hiện lại sự thành công trong quá trình lãnh đạo của Đảng"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 19,
+    "question": "Tại sao khi nghiên cứu, học tập Lịch sử Đảng Cộng sản Việt Nam lại cần phải nhận thức và vận dụng chủ nghĩa duy vật lịch sử",
+    "options": {
+      "A": "Để thấy được sự ưu việt của Đảng Cộng sản Việt Nam với các đảng phái ở Phương Tây",
+      "B": "Để nhận thức tiến trình cách mạng do Đảng Cộng sản Việt Nam lãnh đạo",
+      "C": "Để hiểu được sứ mệnh lịch sử của giai cấp nông dân trong lãnh đạo cách mạng",
+      "D": "Để hiểu vì sao cách mạng giải phóng dân tộc ở Việt Nam đi theo con đường cách mạng tư sản"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 20,
+    "question": "Bộ môn Lịch sử Đảng Cộng sản Việt Nam chính thức được đưa vào giảng dạy, học tập chính thức trong các trường đại học, cao đẳng, trung cấp chuyên nghiệp khi nào?",
+    "options": {
+      "A": "Từ những năm 60 của TK XX",
+      "B": "Năm 2009",
+      "C": "Từ những năm 60 của TK XIX",
+      "D": "Năm 1986"
+    },
+    "correctAnswer": "A"
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "id": 1,
+    "question": "Trong các nghĩa vụ sau đây, nghĩa vụ nào không phải là nghĩa vụ pháp lý?",
+    "options": {
+      "A": "Nghĩa vụ cấp dưỡng của cha, mẹ đối với con dưới 18 tuổi khi cha, mẹ ly hôn.",
+      "B": "Nghĩa vụ đóng thuế thu nhập cá nhân.",
+      "C": "Nghĩa vụ giải quyết tố cáo của người giải quyết tố cáo.",
+      "D": "Nghĩa vụ của chồng phải đưa tiền lương cho vợ."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 2,
+    "question": "Đâu là yếu tố cấu thành quan hệ pháp luật?",
+    "options": {
+      "A": "Khách thể.",
+      "B": "Mặt khách quan.",
+      "C": "Sự kiện pháp lý.",
+      "D": "Mặt chủ quan."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 3,
+    "question": "Người thành niên là người:",
+    "options": {
+      "A": "từ 18 tuổi trở lên.",
+      "B": "từ 16 tuổi trở lên.",
+      "C": "từ đủ 18 tuổi trở lên.",
+      "D": "từ đủ 16 tuổi trở lên."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 4,
+    "question": "Khả năng của chủ thể có những quyền và nghĩa vụ do pháp luật quy định được gọi là gì?",
+    "options": {
+      "A": "Năng lực hành vi.",
+      "B": "Năng lực chủ thể.",
+      "C": "Năng lực pháp luật.",
+      "D": "Năng lực trách nhiệm pháp lý."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Nội dung của quan hệ pháp luật là gì?",
+    "options": {
+      "A": "Những giá trị mà các chủ thể quan hệ pháp luật mong muốn đạt được.",
+      "B": "Các bên tham gia vào quan hệ pháp luật.",
+      "C": "Quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật.",
+      "D": "Đối tượng mà các chủ thể tác động đến khi tham gia vào quan hệ pháp luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 6,
+    "question": "Công dân Việt Nam là người?",
+    "options": {
+      "A": "Có căn cước công dân ở Việt Nam.",
+      "B": "Sinh ra trên lãnh thổ Việt Nam.",
+      "C": "Mang quốc tịch Việt Nam.",
+      "D": "Có cha hoặc mẹ là người Việt Nam."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 7,
+    "question": "Pháp nhân có năng lực hành vi từ khi nào?",
+    "options": {
+      "A": "Từ khi góp tài sản vào thành lập.",
+      "B": "Từ khi nộp hồ sơ xin thành lập tại cơ quan nhà nước có thẩm quyền.",
+      "C": "Từ khi được thành lập hợp pháp.",
+      "D": "Từ khi các thành viên thống nhất việc thành lập."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Giao dịch dân sự của chủ thể nào sau đây phải do người đại diện theo pháp luật xác lập, thực hiện:",
+    "options": {
+      "A": "người từ đủ 6 tuổi đến dưới 15 tuổi.",
+      "B": "người từ đủ 15 tuổi đến dưới 18 tuổi.",
+      "C": "người từ 0 đến 6 tuổi.",
+      "D": "người từ đủ 18 tuổi trở lên."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 9,
+    "question": "Xác định chủ thể trong quan hệ pháp luật sau: A cho B và C vay 200 triệu đồng",
+    "options": {
+      "A": "C.",
+      "B": "A.",
+      "C": "B, C.",
+      "D": "A, B và C."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "Khi nghiên cứu về năng lực hành vi thì khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Năng lực pháp luật là tiền đề cho năng lực hành vi.",
+      "B": "Năng lực hành vi là khả năng chủ thể bằng hành vi của mình thực hiện các quyền và nghĩa vụ pháp lý.",
+      "C": "Năng lực pháp luật là điều kiện cần, năng lực hành vi là điều kiện đủ để chủ thể tham gia quan hệ pháp luật.",
+      "D": "Năng lực hành vi là khả năng có quyền và nghĩa vụ pháp lý mà nhà nước quy định cho cá nhân tổ chức."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 11,
+    "question": "Đâu là chủ thể không có tư cách pháp nhân?",
+    "options": {
+      "A": "Công ty trách nhiệm hữu hạn.",
+      "B": "Đội thiếu niên tiền phong HCM.",
+      "C": "Tổ hợp tác.",
+      "D": "Viện kiểm sát nhân dân tỉnh Cao Bằng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 12,
+    "question": "Khi nghiên cứu về năng lực chủ thể thì khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Năng lực pháp luật là điều kiện cần, năng lực hành vi là điều kiện đủ để chủ thể tham gia quan hệ pháp luật.",
+      "B": "Cá nhân có năng lực pháp luật thì cũng có năng lực hành vi.",
+      "C": "Năng lực pháp luật là tiền đề cho năng lực hành vi.",
+      "D": "Cá nhân có năng lực pháp luật cũng có thể không có năng lực hành vi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Năng lực pháp luật của cá nhân mất đi khi nào?",
+    "options": {
+      "A": "Khi cá nhân bị mất tích.",
+      "B": "Khi cá nhân trên 60 tuổi.",
+      "C": "Khi cá nhân chết.",
+      "D": "Khi cá nhân bị mất trí nhớ."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 14,
+    "question": "Đâu là chủ thể của quan hệ pháp luật bầu cử đại biểu quốc hội?",
+    "options": {
+      "A": "Người nước ngoài.",
+      "B": "Người không quốc tịch.",
+      "C": "Công dân Việt Nam.",
+      "D": "Hộ gia đình."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 15,
+    "question": "Đâu không phải là điều kiện để 1 tổ chức có tư cách pháp nhân?",
+    "options": {
+      "A": "Có tài sản độc lập với cá nhân, tổ chức khác.",
+      "B": "Có điều lệ tổ chức và hoạt động.",
+      "C": "Nhân danh mình tham gia các quan hệ pháp luật một cách độc lập.",
+      "D": "Được thành lập hợp pháp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Xác định khách thể trong quan hệ pháp luật sau: A đăng ký kết hôn với B",
+    "options": {
+      "A": "Cán bộ tư pháp xã.",
+      "B": "Việc đăng ký kết hôn.",
+      "C": "Giấy đăng ký kết hôn.",
+      "D": "Tài sản chung của vợ chồng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 17,
+    "question": "Cho quan hệ pháp luật sau: Ông Phạm Ngọc (35 tuổi, công nhân công ty X) mua của ông Trần Tình (75 tuổi, cán bộ nghỉ hưu) chiếc xe máy SH Mode trị giá 50 triệu đồng. Xác định khách thể trong quan hệ pháp luật trên?",
+    "options": {
+      "A": "Quyền sử dụng xe máy SH Mode.",
+      "B": "Xe máy SH Mode.",
+      "C": "Tiền, xe máy.",
+      "D": "50 triệu đồng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Khách thể của quan hệ pháp luật được hiểu là gì?",
+    "options": {
+      "A": "Các bên tham gia vào quan hệ pháp luật.",
+      "B": "Là đối tượng mà các chủ thể quan tâm khi tham gia vào quan hệ pháp luật.",
+      "C": "Những giá trị mà các chủ thể quan hệ pháp luật muốn đạt được.",
+      "D": "Quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Năng lực hành vi của chủ thể trong quan hệ pháp luật được hiểu là gì?",
+    "options": {
+      "A": "Khả năng chủ thể có thể tham gia vào quan hệ pháp luật với tư cách là một chủ thể và tự mình thực hiện các quyền, nghĩa vụ phát sinh từ mối quan hệ pháp luật đã tham gia.",
+      "B": "Khả năng của chủ thể được pháp luật quy định để được tham gia quan hệ pháp.",
+      "C": "Khả năng của chủ thể bằng chính hành vi của mình để tham gia vào quan hệ pháp luật đó.",
+      "D": "Khả năng của chủ thể được pháp luật quy định và bằng chính hành vi của mình tham gia vào quan hệ đó."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 20,
+    "question": "Năng lực pháp luật của chủ thể trong quan hệ pháp luật phụ thuộc vào yếu tố nào dưới đây?",
+    "options": {
+      "A": "Hoàn cảnh kinh tế của chủ thể.",
+      "B": "Pháp luật của từng quốc gia.",
+      "C": "Truyền thống văn hóa dân tộc của từng quốc gia.",
+      "D": "Độ tuổi, tình trạng sức khỏe, trình độ của chủ thể."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 21,
+    "question": "Giao dịch dân sự của người dưới 6 tuổi:",
+    "options": {
+      "A": "do người đại diện theo pháp luật xác lập, thực hiện.",
+      "B": "phải được sự đồng ý của người đại diện theo pháp luật.",
+      "C": "họ có thể tự mình xác lập, thực hiện.",
+      "D": "phải được sự đồng ý của người đại diện theo pháp luật, trừ trường hợp giao dịch phục vụ nhu cầu sinh hoạt hàng ngày."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 22,
+    "question": "Giao dịch dân sự của người từ đủ 18 tuổi:",
+    "options": {
+      "A": "phải được sự đồng ý của người đại diện theo pháp luật, trừ trường hợp giao dịch phục vụ nhu cầu sinh hoạt hàng ngày.",
+      "B": "phải được sự đồng ý của người đại diện theo pháp luật.",
+      "C": "do người đại diện theo pháp luật xác lập, thực hiện.",
+      "D": "họ có thể tự mình xác lập, thực hiện."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 23,
+    "question": "Một cá nhân trở thành chủ thể của quan hệ pháp luật cần phải thỏa mãn điều kiện nào sau đây?",
+    "options": {
+      "A": "Thực hiện nghĩa vụ do pháp luật quy định.",
+      "B": "Có năng lực chủ thể.",
+      "C": "Không mắc bệnh tâm thần.",
+      "D": "Thực hiện quyền do pháp luật quy định."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 24,
+    "question": "Sự kiện pháp lý bao gồm những yếu tố nào?",
+    "options": {
+      "A": "Các sự biến pháp lý.",
+      "B": "Các hành vi pháp lý và sự biến pháp lý.",
+      "C": "Các hành vi và sự kiện thực tế.",
+      "D": "Các hành vi thực tế."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 25,
+    "question": "Ông A lái xe sau khi uống rượu đâm vào xe khác làm cho 2 người bị chết thuộc loại sự kiện pháp lý nào?",
+    "options": {
+      "A": "Sự biến tuyệt đối.",
+      "B": "Hành vi không hành động.",
+      "C": "Hành vi hành động.",
+      "D": "Sự biến tương đối."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 26,
+    "question": "Chủ thể bị hạn chế năng lực hành vi dân sự là trường hợp nào sau đây?",
+    "options": {
+      "A": "Nghiện ma túy hoặc các chất kích thích khác dẫn tới phá tán tài sản.",
+      "B": "Mắc bệnh tâm thần hoặc các bệnh khác dẫn tới không thể nhận thức và làm chủ hành vi.",
+      "C": "Người chưa đủ 18 tuổi.",
+      "D": "Say rượu bia hoặc các chất gây nghiện khác."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 27,
+    "question": "Sạt lở đất làm cho 2 người bị chết thuộc loại sự kiện pháp lý nào?",
+    "options": {
+      "A": "Hành vi hành động.",
+      "B": "Sự biến tuyệt đối.",
+      "C": "Sự biến tương đối.",
+      "D": "Hành vi không hành động."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Khách thể của quan hệ pháp luật là?",
+    "options": {
+      "A": "Các lợi ích vật chất hoặc tinh thần.",
+      "B": "Các quy định của cơ quan Nhà nước.",
+      "C": "Lợi ích vật chất mà các chủ thể của quan hệ đó hướng tới khi tham gia quan hệ.",
+      "D": "Yếu tố thúc đẩy chủ thể tham gia quan hệ pháp luật."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 29,
+    "question": "Sự kiện pháp lý là những sự kiện xảy ra?",
+    "options": {
+      "A": "Từ hành vi xử sự của con người.",
+      "B": "Từ thực tiễn đời sống xã hội.",
+      "C": "Trong thực tiễn đời sống mà sự xuất hiện hay mất đi của nó được pháp luật gắn\nvới việc hình thành, thay đổi hay chấm dứt quan hệ pháp luật.",
+      "D": "Cả a, b, c đều đúng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Đặc điểm của quan hệ pháp luật là?",
+    "options": {
+      "A": "Các quan hệ trong cuộc sống.",
+      "B": "Quan hệ mang tính ý chí.",
+      "C": "Các quan hệ trong sản xuất và kinh doanh.",
+      "D": "Quan hệ do Nhà nước quy định."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 31,
+    "question": "Quan hệ pháp luật là hình thức đặc biệt của",
+    "options": {
+      "A": "Quan hệ lao động",
+      "B": "Quan hệ xã hội",
+      "C": "Quy phạm pháp luật",
+      "D": "Quan hệ chính trị"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Nội dung của quan hệ pháp luật được thể hiện",
+    "options": {
+      "A": "Chủ thể tham gia thực hiện quyền theo quy định của pháp luật",
+      "B": "Chủ thể tham gia là các cá nhân hoặc tổ chức có đủ tư cách pháp lý",
+      "C": "Chủ thể tham gia có những quyền và nghĩa vụ do pháp luật quy định",
+      "D": "Chủ thể tham gia phải thực hiện nghĩa vụ theo quy định của pháp luật"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 33,
+    "question": "Khẳng định nào sau đây là sai",
+    "options": {
+      "A": "Năng lực pháp luật là tiền đề của năng lực hành vi",
+      "B": "Năng lực hành vi đầy đủ chỉ có ở những chủ thể đáp ứng đầy đủ các điều kiện do pháp luật quy định",
+      "C": "Năng lực pháp luật và năng lực hành vi là những thuộc tính tự nhiên của mỗi cá nhân, có sẵn khi cá nhân sinh ra",
+      "D": "Bao gồm cả a, b, c Năng lực chủ thể pháp luật luôn mang tính giai cấp"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 34,
+    "question": "Chủ thể phổ biến nhất tham gia vào quan hệ pháp luật là",
+    "options": {
+      "A": "Cá nhân",
+      "B": "Pháp nhân",
+      "C": "Tổ chức",
+      "D": "Hộ gia đình"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 35,
+    "question": "Cho quan hệ pháp luật sau: Ông Phạm Ngọc (35 tuổi, công nhân công ty X) mua của ông Trần Tình (75 tuổi, cán bộ nghỉ hưu) chiếc xe máy SH Mode trị giá 50 triệu đồng. Xác định nội dung trong quan hệ pháp luật trên?",
+    "options": {
+      "A": "Quyền và nghĩa vụ của ông Phạm Ngọc và ông Trần Tình.",
+      "B": "Quyền sở hữu chiếc xe máy SH Mode.",
+      "C": "Chiếc xe máy SH Mode.",
+      "D": "Ông Phạm Ngọc và ông Trần Tình."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "Đâu không phải là điều kiện để 1 tổ chức có tư cách pháp nhân?",
+    "options": {
+      "A": "Có cơ cấu tổ chức chặt chẽ.",
+      "B": "Có tài sản.",
+      "C": "Nhân danh mình tham gia các quan hệ pháp luật một cách độc lập.",
+      "D": "Được thành lập hợp pháp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 37,
+    "question": "Khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Mọi tổ chức có con dấu đều có tư cách pháp nhân.",
+      "B": "Pháp nhân có năng lực pháp luật từ khi được thành lập hợp pháp.",
+      "C": "Năng lực pháp luật của pháp nhân mất đi khi pháp nhân chấm dứt sự tồn tại.",
+      "D": "Pháp nhân phải là tổ chức."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 38,
+    "question": "Khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Pháp nhân có năng lực pháp luật từ khi được thành lập hợp pháp.",
+      "B": "Mọi tổ chức có con dấu đều có tư cách pháp nhân.",
+      "C": "Pháp nhân phải là tổ chức.",
+      "D": "Năng lực pháp luật của pháp nhân mất đi khi pháp nhân chấm dứt sự tồn tại."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 39,
+    "question": "Đâu là chủ thể không có tư cách pháp nhân?",
+    "options": {
+      "A": "Ủy ban nhân dân quận Hà Đông.",
+      "B": "Hội liên hiệp phụ nữ Việt Nam.",
+      "C": "Văn phòng đại diện của doanh nghiệp.",
+      "D": "Công ty hợp danh."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 40,
+    "question": "Đâu là chủ thể không có tư cách pháp nhân?",
+    "options": {
+      "A": "Trường đại học Phenikaa.",
+      "B": "Đảng cộng sản Việt Nam.",
+      "C": "Ủy ban nhân dân thành phố Hà Nội.",
+      "D": "Doanh nghiệp tư nhân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 41,
+    "question": "Khi nghiên cứu về nghĩa vụ chủ thể thì khẳng định nào sau đây là SAI?",
+    "options": {
+      "A": "Chủ thể phải tự kiềm chế, không được thực hiện một số hành vi nhất định.",
+      "B": "Chủ thể phải tiến hành một số hành vi nhất định do pháp luật quy định.",
+      "C": "Chủ thể phải yêu cầu cơ quan nhà nước có thẩm quyền xử phạt chủ thể xâm phạm đến quyền và lợi ích của mình.",
+      "D": "Chủ thể phải chịu trách nhiệm pháp lý khi không thực hiện theo cách xử sự bắt buộc mà pháp luật đã quy định."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 42,
+    "question": "Quan hệ xã hội nào sau đây là quan hệ pháp luật?",
+    "options": {
+      "A": "Quan hệ vợ chồng.",
+      "B": "Quan hệ bạn bè.",
+      "C": "Quan hệ đồng nghiệp.",
+      "D": "Quan hệ đồng hương."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 43,
+    "question": "Năng lực hành vi của chủ thể trong quan hệ pháp luật phụ thuộc vào yếu tố nào dưới đây?",
+    "options": {
+      "A": "Hoàn cảnh kinh tế của chủ thể.",
+      "B": "Độ tuổi, tình trạng sức khỏe, trình độ của chủ thể.",
+      "C": "Pháp luật của từng quốc gia.",
+      "D": "Truyền thống văn hóa dân tộc của từng quốc gia."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 44,
+    "question": "Quan hệ pháp luật nào sau đây là quan hệ có tính chất mệnh lệnh?",
+    "options": {
+      "A": "Quan hệ về cấp giấy chứng nhận đăng ký kinh doanh.",
+      "B": "Quan hệ tặng cho tài sản.",
+      "C": "Quan hệ thừa kế tài sản.",
+      "D": "Quan hệ hợp đồng trong kinh doanh, thương mại."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 45,
+    "question": "Việc “A đăng ký kết hôn với B” được thuộc loại sự kiện nào?",
+    "options": {
+      "A": "Sự kiện pháp lý làm phát sinh quan hệ pháp luật.",
+      "B": "Sự kiện pháp lý làm chấm dứt quan hệ pháp luật.",
+      "C": "Sự biến pháp lý.",
+      "D": "Sự kiện pháp lý làm thay đổi quan hệ pháp luật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 46,
+    "question": "Ai là chủ thể có tư cách pháp nhân?",
+    "options": {
+      "A": "Viện kiểm sát nhân dân huyện Chương Mỹ.",
+      "B": "Chi nhánh công ty cổ phần dược phẩm.",
+      "C": "Tổ hợp tác.",
+      "D": "Văn phòng đại diện của doanh nghiệp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 47,
+    "question": "Chỉ ra đâu không phải là yếu tố cấu thành quan hệ pháp luật?",
+    "options": {
+      "A": "Sự kiện pháp lý.",
+      "B": "Chủ thể.",
+      "C": "Khách thể.",
+      "D": "Nội dung."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Chủ thể của quan hệ pháp luật là gì?",
+    "options": {
+      "A": "Các bên tham gia vào quan hệ pháp luật.",
+      "B": "Quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật.",
+      "C": "Đối tượng mà các chủ thể tác động đến khi tham gia vào quan hệ pháp luật.",
+      "D": "Những giá trị mà các chủ thể quan hệ pháp luật mong muốn đạt được."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 49,
+    "question": "Trong các nghĩa vụ sau đây, nghĩa vụ nào không phải là nghĩa vụ pháp lý?",
+    "options": {
+      "A": "Đoàn viên thanh niên phải chấp hành Điều lệ Đoàn.",
+      "B": "Con cái có nghĩa vụ phụng dưỡng cha mẹ.",
+      "C": "Người kinh doanh phải thực hiện nghĩa vụ nộp thuế.",
+      "D": "Thanh niên đủ 18 tuổi phải thực hiện nghĩa vụ quân sự."
+    },
+    "correctAnswer": "A"
+  }
+]

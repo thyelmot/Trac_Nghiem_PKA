@@ -1,0 +1,98 @@
+[
+  {
+    "file": "TIN HỌC VĂN PHÒNG/chuong1.json",
+    "id": 31,
+    "type": "multiple_select",
+    "question": "Hệ điều hành đưa ra thông báo lỗi khi nào?(Chọn các phương án đúng) (2 đáp án đúng)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/chuong1.json",
+    "id": 36,
+    "type": "multiple_select",
+    "question": "Muốn mở một tệp tin, thư mục hay chương trình trong Windows theo mặc định thì bạn KHÔNG sử dụng được cách làm nào sau đây? (Chọn 2)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/chuong4.json",
+    "id": 10,
+    "type": "multiple_select",
+    "question": "Kết thúc phiên trình chiếu trong powerpoint, ta thực hiện? (chọn nhiều đáp án)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/chuong4.json",
+    "id": 30,
+    "type": "multiple_select",
+    "question": "Hiệu ứng nào sau đây cho đối tượng di chuyển theo một đường dẫn? (chọn nhiều đáp án)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/chuong5.json",
+    "id": 15,
+    "type": "multiple_select",
+    "question": "Với thư điện tử, phát biểu nào sau đây là sai? (Chọn các phương án đúng) (chọn 2)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test.json",
+    "id": 9,
+    "type": "multiple_select",
+    "question": "Hãy chỉ ra tên các phần mềm diệt virus trong các lựa chọn sau? (Chọn 4)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 11,
+    "type": "multiple_select",
+    "question": "Hệ điều hành đưa ra thông báo lỗi khi nào?(Chọn 2)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 13,
+    "type": "multiple_select",
+    "question": "Biểu hiện nào sau đây chứng tỏ máy tính của bạn có thể đã nhiễm virus? (Chọn 3)\\"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 15,
+    "type": "multiple_select",
+    "question": "Trong MS Word, để xóa bảng khỏi văn bản ta thực hiện như thế nào (chọn các đáp án đúng)?"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 48,
+    "type": "multiple_select",
+    "question": "Sau khi đã chèn một bảng biểu vào slide, muốn chia một ô nào đó thành 2 ô ? (chọn nhiều đáp án)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 49,
+    "type": "multiple_select",
+    "question": "Muốn trình chiếu Slide hiện hành ta sử dụng ? (chọn nhiều đáp án)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 52,
+    "type": "multiple_select",
+    "question": "Hiệu ứng nào sau đây cho đối tượng di chuyển theo một đường dẫn? (chọn nhiều đáp án)"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 56,
+    "type": "multiple_select",
+    "question": "Khi sử dụng mạng máy tính ta sẽ được các lợi ích?"
+  },
+  {
+    "file": "TIN HỌC VĂN PHÒNG/test_1.json",
+    "id": 57,
+    "type": "multiple_select",
+    "question": "Tổ chức nào sau đây cung cấp dịch vụ truyền thông Internet?"
+  },
+  {
+    "file": "KỸ NĂNG KHỞI NGHIỆP & LÃNH ĐẠO/chuong1.json",
+    "id": 13,
+    "type": "multiple_select",
+    "question": "Trong tiếng Việt, khởi nghiệp là bắt đầu sự nghiệp hay những việc làm có tính chất đặc điểm như thế nào?"
+  },
+  {
+    "file": "TRIẾT HỌC MÁC - LÊNIN/chuong3.json",
+    "id": 52,
+    "type": "multiple_select",
+    "question": "Tớ thích gì nhất 🙄"
+  }
+]

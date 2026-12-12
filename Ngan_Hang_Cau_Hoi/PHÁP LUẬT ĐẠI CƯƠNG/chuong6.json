@@ -1,0 +1,3105 @@
+[
+  {
+    "id": 1,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật dân sự.",
+      "B": "Luật lao động.",
+      "C": "Luật hôn nhân và gia đình.",
+      "D": "Luật tố tụng hành chính."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 2,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật hôn nhân và gia đình.",
+      "B": "Luật dân sự.",
+      "C": "Luật hình sự.",
+      "D": "Luật lao động."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Trong các ngành luật sau, đâu là ngành luật không thuộc luật công?",
+    "options": {
+      "A": "Luật hành chính.",
+      "B": "Luật tài chính.",
+      "C": "Luật lao động.",
+      "D": "Luật hình sự."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 4,
+    "question": "Trong các ngành luật sau, đâu là ngành luật không thuộc luật công?",
+    "options": {
+      "A": "Luật hình sự.",
+      "B": "Luật hiến pháp.",
+      "C": "Luật dân sự.",
+      "D": "Luật hành chính."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Tổng thể các quy phạm pháp luật, có mối liên hệ nội tại trong một chỉnh thể thống nhất được gọi là gì?",
+    "options": {
+      "A": "Chế định pháp luật.",
+      "B": "Hệ thống pháp luật.",
+      "C": "Ngành luật.",
+      "D": "Quy phạm pháp luật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 6,
+    "question": "Theo Hiến pháp năm 2013, công dân từ đủ bao nhiêu tuổi trở lên có thể ứng cử làm đại biểu Quốc hội?",
+    "options": {
+      "A": "15",
+      "B": "21",
+      "C": "18",
+      "D": "16"
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Trong các tổ chức sau, xác định tổ chức chính trị - xã hội ở nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hội cựu chiến binh Việt Nam.",
+      "B": "Đoàn luật sư.",
+      "C": "Hội làm vườn.",
+      "D": "Hiệp hội trọng tài."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Nhiệm kỳ của mỗi khóa Quốc hội là bao nhiêu năm?",
+    "options": {
+      "A": "5 năm.",
+      "B": "5 năm 2 khóa.",
+      "C": "7 năm.",
+      "D": "3 năm."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 9,
+    "question": "Trong các cơ quan sau, cơ quan nào là cơ quan tư pháp ở Nhà nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Chính phủ.",
+      "B": "Quốc hội.",
+      "C": "Tòa án nhân dân cấp huyện.",
+      "D": "Hội đồng nhân dân cấp huyện."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 10,
+    "question": "Công dân bình đẳng về quyền và nghĩa vụ được hiểu là gì?",
+    "options": {
+      "A": "Mọi công dân đều phải có nghĩa vụ như nhau theo quy định của pháp luật.",
+      "B": "Mọi công dân đều được hưởng quyền như nhau theo quy định của pháp luật.",
+      "C": "Mọi công dân đều có quyền và nghĩa vụ giống nhau.",
+      "D": "Mọi công dân đều được bình đẳng về hưởng quyền và thực hiện nghĩa vụ trước Nhà nước và xã hội theo quy định của pháp luật."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 11,
+    "question": "Việc trưng cầu dân ý về Hiến pháp do cơ quan nào quyết định?",
+    "options": {
+      "A": "Hội đồng bầu cử quốc gia.",
+      "B": "Quốc hội.",
+      "C": "Chính phủ.",
+      "D": "Chủ tịch nước."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 12,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Bộ Lao động - Thương binh và Xã hội.",
+      "B": "Ủy ban Pháp luật của Quốc hội.",
+      "C": "Ủy ban thường vụ Quốc hội.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 13,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Thanh tra Chính phủ.",
+      "B": "Ủy ban Tư pháp của Quốc hội.",
+      "C": "Bộ Chính trị.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Buộc thực hiện các biện pháp khắc phục tình trạng ô nhiễm môi trường.",
+      "B": "Đình chỉ thực hiện hợp đồng.",
+      "C": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "D": "Tước quyền sử dụng giấy phép."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 15,
+    "question": "Trong các phương pháp điều chỉnh sau, đâu là phương pháp điều chỉnh đặc trưng của Luật hành chính?",
+    "options": {
+      "A": "Phương pháp thông qua hoạt động của tổ chức công đoàn.",
+      "B": "Phương pháp bình đẳng, thỏa thuận.",
+      "C": "Phương pháp độc lập, tự định đoạt.",
+      "D": "Phương pháp mệnh lệnh đơn phương."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 16,
+    "question": "A 17 tuổi, thực hiện hành vi vi phạm hành chính và có thể áp dụng hình thức phạt tiền. Trường hợp nào sau đây áp dụng đúng với A?",
+    "options": {
+      "A": "Trong mọi trường hợp, cha mẹ hoặc người giám hộ của A phải nộp thay.",
+      "B": "Mức tiền phạt của A tối đa bằng 1/2 mức phạt đối với người thành niên.",
+      "C": "Mức tiền phạt của A giống mức phạt đối với người thành niên.",
+      "D": "Trường hợp A không có tiền nộp phạt thì không được áp dụng hình thức phạt tiền mà chuyển sang phạt cảnh cáo."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 17,
+    "question": "Phạm tội với lỗi vô ý do cẩu thả là trường hợp nào sau đây?",
+    "options": {
+      "A": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.",
+      "B": "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+      "C": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.",
+      "D": "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Tội phạm ít nghiêm trọng là tội phạm có mức hình phạt như thế nào?",
+    "options": {
+      "A": "Mức thấp nhất của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 3 năm.",
+      "B": "Mức cao nhất của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 3 năm.",
+      "C": "Mức trung bình của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 3 năm.",
+      "D": "Hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 3 năm."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 19,
+    "question": "Trong đồng phạm, người chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm được gọi là gì?",
+    "options": {
+      "A": "Người xúi giục.",
+      "B": "Người giúp sức.",
+      "C": "Người thực hành.",
+      "D": "Người tổ chức."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 20,
+    "question": "A trong lúc thi công đổ mái nhà đã làm rơi một ván gỗ xuống dưới đường trúng vào người B dẫn tới B bị tử vong. Xác định lỗi của A?",
+    "options": {
+      "A": "Cố ý gián tiếp.",
+      "B": "Vô ý vì quá tự tin.",
+      "C": "Cố ý trực tiếp.",
+      "D": "Vô ý do cẩu thả."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 21,
+    "question": "Chế định thừa kế thuộc ngành luật nào điều chỉnh?",
+    "options": {
+      "A": "Luật lao động.",
+      "B": "Luật dân sự.",
+      "C": "Luật tố tụng dân sự.",
+      "D": "Luật hôn nhân và gia đình."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 22,
+    "question": "Chủ thể nào sau đây không thuộc hàng thừa kế thứ nhất theo quy định của pháp luật?",
+    "options": {
+      "A": "Anh ruột, chị ruột, em ruột của người chết.",
+      "B": "Cha mẹ nuôi của người chết.",
+      "C": "Cha mẹ đẻ của người chết.",
+      "D": "Con nuôi của người chết."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Bộ luật dân sự năm 2015 quy định độ tuổi của người chưa thành niên là bao nhiêu?",
+    "options": {
+      "A": "Dưới 18 tuổi.",
+      "B": "Dưới 20 tuổi.",
+      "C": "Dưới 6 tuổi.",
+      "D": "Dưới 15 tuổi."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 24,
+    "question": "Các trường hợp chiếm hữu nào sau đây là chiếm hữu bất hợp pháp?",
+    "options": {
+      "A": "Chiếm hữu của chủ sở hữu vật.",
+      "B": "Chiếm hữu do chủ sở hữu vật ủy quyền.",
+      "C": "Chiếm hữu thông qua việc thuê vật của chủ sở hữu.",
+      "D": "Chiếm hữu vật đánh rơi không khai báo."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 25,
+    "question": "Quyền tạo ra giống cây trồng mới thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Giấy tờ có giá.",
+      "B": "Tiền.",
+      "C": "Quyền tài sản.",
+      "D": "Vật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 26,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật lao động.",
+      "B": "Luật thương mại.",
+      "C": "Luật dân sự.",
+      "D": "Luật tố tụng hình sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 27,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật hôn nhân và gia đình.",
+      "B": "Luật dân sự.",
+      "C": "Luật Nhà nước.",
+      "D": "Luật lao động."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 28,
+    "question": "Trong các ngành luật sau, đâu là ngành luật không thuộc luật công?",
+    "options": {
+      "A": "Luật hình sự.",
+      "B": "Luật hành chính.",
+      "C": "Luật lao động.",
+      "D": "Luật tài chính."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 29,
+    "question": "Ngành luật nào sau đây điều chỉnh các quan hệ cơ bản nhất liên quan đến việc xác định chế độ chính trị, kinh tế, văn hóa - xã hội, quốc phòng - an ninh, đối ngoại, quyền và nghĩa vụ cơ bản của công dân, tổ chức và hoạt động của bộ máy nhà nước?",
+    "options": {
+      "A": "Luật tổ chức Quốc hội.",
+      "B": "Luật hiến pháp.",
+      "C": "Luật hành chính.",
+      "D": "Luật tổ chức Chính phủ."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 30,
+    "question": "Trong các tổ chức sau, xác định tổ chức chính trị - xã hội ở nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hiệp hội trọng tài.",
+      "B": "Đoàn luật sư.",
+      "C": "Hội làm vườn.",
+      "D": "Đảng cộng sản Việt Nam."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 31,
+    "question": "Trong các cơ quan sau, cơ quan nào là cơ quan tư pháp ở Nhà nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Tòa án nhân dân.",
+      "B": "Hội đồng nhân dân.",
+      "C": "Hội đồng bầu cử Quốc gia.",
+      "D": "Chính phủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 32,
+    "question": "Trong các cơ quan sau, cơ quan nào là cơ quan tư pháp ở Nhà nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Chính phủ.",
+      "B": "Hội đồng nhân dân.",
+      "C": "Quốc hội.",
+      "D": "Viện kiểm sát nhân dân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 33,
+    "question": "Trong các quyền cơ bản của công dân, quyền nào sau đây thuộc nhóm quyền dân sự, chính trị?",
+    "options": {
+      "A": "Quyền tự do việc làm.",
+      "B": "Quyền bất khả xâm phạm về thân thể.",
+      "C": "Quyền tự do kinh doanh.",
+      "D": "Quyền nghiên cứu khoa học, công nghệ."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 34,
+    "question": "Theo Hiến pháp năm 2013, mọi người có quyền tự do kinh doanh những gì?",
+    "options": {
+      "A": "Nghề mà pháp luật không cấm.",
+      "B": "Dịch vụ mà pháp luật không cấm.",
+      "C": "Ngành nghề mà pháp luật không cấm.",
+      "D": "Hoạt động mà pháp luật không cấm."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 35,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Bộ chính trị.",
+      "B": "Bộ tài nguyên và môi trường.",
+      "C": "Ủy ban Pháp luật của Quốc hội.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 36,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Ủy ban Pháp luật của Quốc hội.",
+      "B": "Cơ quan nhà nước có thẩm quyền.",
+      "C": "Viện kiểm sát nhân dân.",
+      "D": "Bộ Giáo dục và Đào tạo."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 37,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Bộ chính trị.",
+      "B": "Ủy ban Pháp luật của Quốc hội.",
+      "C": "Ngân hàng nhà nước Việt Nam.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 38,
+    "question": "Đối tượng điều chỉnh của ngành Luật hành chính?",
+    "options": {
+      "A": "Là những quan hệ xã hội phát sinh trong quá trình xây dựng và ổn định chế độ công tác nội bộ của các cơ quan hành chính nhà nước.",
+      "B": "Là những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh giữa các chủ thể tham gia hoạt động của nhà nước.",
+      "C": "Là những quan hệ xã hội mang tính chất chấp hành và điều hành phát sinh trong hoạt động của các cơ quan nhà nước hoặc tổ chức xã hội khi được nhà nước trao quyền thực hiện chức năng quản lý nhà nước.",
+      "D": "Là những quan hệ xã hội phát sinh trong quá trình cơ quan hành chính thực hiện chức năng chấp hành và điều hành."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 39,
+    "question": "Quan hệ xã hội nào sau đây thuộc đối tượng điều chỉnh của Luật hành chính?",
+    "options": {
+      "A": "Quan hệ giữa công an cấp huyện với người đi xin cấp giấy đăng ký xe trong quan hệ cấp giấy đăng ký xe máy.",
+      "B": "Quan hệ giữa người lao động A và công ty TNHH B.",
+      "C": "Quan hệ giữa luật sư bào chữa với thân chủ của mình.",
+      "D": "Quan hệ chuyển nhượng quyền sử dụng đất giữa A và B."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 40,
+    "question": "Độ tuổi thấp nhất có thể bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn?",
+    "options": {
+      "A": "Từ đủ 14 tuổi.",
+      "B": "Từ đủ 12 tuổi.",
+      "C": "Từ đủ 16 tuổi.",
+      "D": "Từ đủ 18 tuổi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 41,
+    "question": "Xác định phương pháp điều chỉnh của Luật Hình sự?",
+    "options": {
+      "A": "Thỏa thuận.",
+      "B": "Quyền uy.",
+      "C": "Tự nguyện.",
+      "D": "Bình đẳng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 42,
+    "question": "Luật Hình sự điều chỉnh quan hệ xã hội phát sinh giữa các chủ thể nào?",
+    "options": {
+      "A": "Nhà nước với người vi phạm pháp luật.",
+      "B": "Nhà nước với người thực hiện hành vi nguy hiểm cho xã hội.",
+      "C": "Nhà nước với người thực hiện hành vi phạm tội được quy định trong Bộ luật hình sự.",
+      "D": "Người thực hiện hành vi nguy hiểm cho xã hội và nạn nhân."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Trong đồng phạm, người tổ chức là người đóng vai trò như thế nào?",
+    "options": {
+      "A": "Người chủ mưu, cầm đầu việc thực hiện tội phạm.",
+      "B": "Người kích động, dụ dỗ người khác thực hiện tội phạm.",
+      "C": "Người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm.",
+      "D": "Người trực tiếp thực hiện tội phạm."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 44,
+    "question": "A và B là đồng nghiệp trong công ty. Trong một lần đi dã ngoại cùng công ty, A thấy B bị rắn độc cắn, nhưng do ganh ghét B nên A bỏ đi. Hậu quả là B tử vong do trúng độc rắn. Xác định lỗi của A?",
+    "options": {
+      "A": "Cố ý trực tiếp.",
+      "B": "Vô ý vì quá tự tin.",
+      "C": "Vô ý do cẩu thả.",
+      "D": "Cố ý gián tiếp."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 45,
+    "question": "Xác định quan hệ pháp luật dân sự trong các quan hệ xã hội sau?",
+    "options": {
+      "A": "Cấp giấy đăng ký kết hôn.",
+      "B": "Xử phạt do hành vi vượt đèn đỏ khi tham gia giao thông.",
+      "C": "Bổ nhiệm cán bộ, công chức.",
+      "D": "Bồi thường thiệt hại do vi phạm hợp đồng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 46,
+    "question": "Đâu không phải là hình thức trách nhiệm dân sự do vi phạm hợp đồng?",
+    "options": {
+      "A": "Phạt vi phạm.",
+      "B": "Buộc thực hiện đúng hợp đồng.",
+      "C": "Cảnh cáo.",
+      "D": "Buộc bồi thường thiệt hại."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 47,
+    "question": "Xác định năng lực hành vi dân sự của người từ đủ 18 tuổi trở lên?",
+    "options": {
+      "A": "Không có năng lực hành vi dân sự.",
+      "B": "Mất năng lực hành vi dân sự.",
+      "C": "Có năng lực hành vi dân sự chưa đầy đủ.",
+      "D": "Có năng lực hành vi dân sự đầy đủ."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 48,
+    "question": "Bộ luật dân sự hiện hành của Việt Nam được thông qua vào năm nào?",
+    "options": {
+      "A": "Năm 2005.",
+      "B": "Năm 2015.",
+      "C": "Năm 1985.",
+      "D": "Năm 1995."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 49,
+    "question": "Khi sinh viên mượn sách tại thư viện của Trường đại học Phenikaa, sinh viên nhận quyền gì từ thư viện trường?",
+    "options": {
+      "A": "Quyền định đoạt.",
+      "B": "Quyền sở hữu.",
+      "C": "Quyền chiếm hữu và sử dụng.",
+      "D": "Quyền chiếm hữu."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 50,
+    "question": "A  17  tuổi  được  hưởng  thừa  kế  một  ngôi  nhà  của  cha  mẹ  mình.  Khẳng  định  nào  sau  đây  là  đúng  với  A?",
+    "options": {
+      "A": "A . A  không  thể  tự  mình  ký  hợp  đồng  để  bán  ngôi  nhà  mà  phải  được  người  đại  diện  theo  pháp  luật  đồng  ý.",
+      "B": "A  không  được  bán  ngôi  nhà  do  chưa  đủ  18  tuổi.",
+      "C": "A  chỉ  được  ký  hợp  đồng  bán  ngôi  nhà  nếu  họ  hàng  của  A  đồng  ý.",
+      "D": "A  có  thể  tự  mình  ký  hợp  đồng  để  bán  ngôi  nhà."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 51,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật thương mại.",
+      "B": "Luật dân sự.",
+      "C": "Luật hiến pháp.",
+      "D": "Luật lao động."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 52,
+    "question": "Trong các tổ chức sau, xác định tổ chức chính trị - xã hội ở nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hội làm vườn.",
+      "B": "Đoàn luật sư.",
+      "C": "Hiệp hội trọng tài.",
+      "D": "Hội nông dân Việt Nam."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 53,
+    "question": "Trong các cơ quan sau, cơ quan nào là cơ quan tư pháp ở Nhà nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Chính phủ.",
+      "B": "Quốc hội.",
+      "C": "Hội đồng nhân dân cấp tỉnh.",
+      "D": "Tòa án nhân dân cấp tỉnh."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 54,
+    "question": "Trong các quyền cơ bản của công dân, quyền nào sau đây thuộc nhóm quyền kinh tế, xã hội và văn hóa?",
+    "options": {
+      "A": "Quyền bất khả xâm phạm về chỗ ở.",
+      "B": "Quyền làm việc.",
+      "C": "Quyền tự do tín ngưỡng, tôn giáo.",
+      "D": "Quyền biểu tình."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 55,
+    "question": "Quan hệ xã hội nào sau đây thuộc đối tượng điều chỉnh của Luật hành chính?",
+    "options": {
+      "A": "Quan hệ giữa Bộ y tế và Bộ Quốc phòng trong việc khám sức khỏe công dân tham gia nghĩa vụ quân sự.",
+      "B": "Quan hệ giữa người lao động A và công ty TNHH B.",
+      "C": "Quan hệ chuyển nhượng quyền sử dụng đất giữa A và B.",
+      "D": "Quan hệ giữa luật sư bào chữa với thân chủ của mình."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 56,
+    "question": "A là công chức đề nghị thủ trưởng cơ quan xem xét lại quyết định buộc thôi việc trái pháp luật đối với A. A đang thực hiện quyền gì?",
+    "options": {
+      "A": "Quyền tố cáo.",
+      "B": "Quyền khiếu nại.",
+      "C": "Quyền ứng cử.",
+      "D": "Quyền bãi nại."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 57,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Bộ tư pháp.",
+      "B": "Chủ tịch nước.",
+      "C": "Cơ quan nhà nước có thẩm quyền.",
+      "D": "Ủy ban Tư pháp của Quốc hội."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 58,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử phạt vi phạm hành chính?",
+    "options": {
+      "A": "Buộc cải chính thông tin gây nhầm lẫn.",
+      "B": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "C": "Buộc phá dỡ công trình xây dựng không có giấy phép.",
+      "D": "Trục xuất."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 59,
+    "question": "Cán bộ bị Tòa án kết án và bản án đã có hiệu lực pháp luật thì áp dụng hình thức kỷ luật nào?",
+    "options": {
+      "A": "Thôi giữ chức vụ.",
+      "B": "Cảnh cáo.",
+      "C": "Buộc thôi việc.",
+      "D": "Khiển trách."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 60,
+    "question": "Phạm tội với lỗi vô ý vì quá tự tin là trường hợp nào sau đây?",
+    "options": {
+      "A": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.",
+      "B": "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+      "C": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.",
+      "D": "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 61,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Ủy ban Tư pháp của Quốc hội.",
+      "B": "Ủy ban thường vụ Quốc hội.",
+      "C": "Cơ quan nhà nước có\nthẩm quyền.",
+      "D": "Bộ nội vụ."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 62,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật dân sự.",
+      "B": "Luật thương mại.",
+      "C": "Luật lao động.",
+      "D": "Luật môi trường."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 63,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Người nào dùng mọi thủ đoạn khiến người lệ thuộc mình hoặc người đang ở trong tình trạng quẫn bách phải miễn cưỡng giao cấu hoặc miễn cưỡng thực hiện hành vi quan hệ tình dục khác, thì bị phạt tù từ 01 năm đến 05 năm.” Điều 143 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội rất nghiêm trọng.",
+      "B": "Tội nghiêm trọng.",
+      "C": "Tội ít nghiêm trọng.",
+      "D": "Tội đặc biệt nghiêm trọng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 64,
+    "question": "Thủ tục hành chính là gì?",
+    "options": {
+      "A": "Là trình tự, cách thức thực hiện thẩm quyền của nhà nước.",
+      "B": "Là trình tự thực hiện quyền lập pháp.",
+      "C": "Là trình tự thực hiện quyền tư pháp.",
+      "D": "Là trình tự, cách thức thực hiện thẩm quyền của các chủ thể quản lý hành chính nhà nước."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 65,
+    "question": "giao dịch dân sự của người chưa đủ 6 tuổi được thực hiện như thế nào?",
+    "options": {
+      "A": "Do người đại diện theo pháp luật của người đó xác lập, thực hiện.",
+      "B": "Do người đó xác lập, thực hiện, trừ giao dịch dân sự liên quan đến bất động sản.",
+      "C": "Do người đó xác lập, thực hiện.",
+      "D": "Được sự đồng ý của người đại diện theo pháp luật của người đó."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 66,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Người nào nhằm chống chính quyền nhân dân mà phá cơ sở giam giữ, tổ chức trốn khỏi cơ sở giam giữ, đánh tháo người bị giam giữ, người bị áp giải hoặc trốn khỏi cơ sở giam giữ, thì bị phạt tù từ 10 năm đến 20 năm hoặc tù chung thân.” Điều 119 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội rất nghiêm trọng.",
+      "B": "Tội ít nghiêm trọng.",
+      "C": "Tội đặc biệt nghiêm trọng.",
+      "D": "Tội nghiêm trọng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 67,
+    "question": "Cá nhân có năng lực pháp luật dân sự từ khi nào?",
+    "options": {
+      "A": "Khi đủ 18 tuổi.",
+      "B": "Từ khi người đó sinh ra.",
+      "C": "Khi đủ 15 tuổi.",
+      "D": "Khi đủ 6 tuổi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 68,
+    "question": "A bán cho B chiếc xe máy thuộc quyền sở hữu của mình. Hỏi A đang thực hiện quyền gì đối với tài sản mà mình sở hữu?",
+    "options": {
+      "A": "Quyền chiếm hữu.",
+      "B": "Quyền chiếm dụng.",
+      "C": "Quyền sử dụng.",
+      "D": "Quyền định đoạt."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 69,
+    "question": "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm nghiêm trọng là bao nhiêu năm?",
+    "options": {
+      "A": "10 năm.",
+      "B": "12 năm.",
+      "C": "15 năm.",
+      "D": "7 năm."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 70,
+    "question": "Chế định thừa kế thuộc ngành luật nào điều chỉnh?",
+    "options": {
+      "A": "Luật lao động.",
+      "B": "Luật hôn nhân và gia đình.",
+      "C": "Luật tố tụng dân sự.",
+      "D": "Luật dân sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 71,
+    "question": "A 16 tuổi 1 tháng, A phạm tội ít nghiêm trọng. Xác định trách nhiệm pháp lý đối với A?",
+    "options": {
+      "A": "A chỉ phải chịu trách nhiệm hành chính đối với vi phạm pháp luật của mình",
+      "B": "Cha mẹ hoặc người giám hộ của A phải chịu trách nhiệm thay A.",
+      "C": "A phải chịu trách nhiệm hình sự.",
+      "D": "A không phải chịu trách nhiệm hình sự vì chưa thành niên."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 72,
+    "question": "Đâu không phải là tài sản theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Trái phiếu.",
+      "B": "Vật.",
+      "C": "Căn cước công dân.",
+      "D": "Tiền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 73,
+    "question": "Giao dịch dân sự của chủ thể nào sau đây được tự người đó xác lập, thực hiện, trừ giao dịch liên quan đến bất động sản?",
+    "options": {
+      "A": "Người từ đủ 15 tuổi đến dưới 18 tuổi.",
+      "B": "Người chưa đủ 6 tuổi.",
+      "C": "Người bị mất năng lực hành vi dân sự.",
+      "D": "Người từ đủ 6 tuổi đến dưới 15 tuổi."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 74,
+    "question": "Trong các văn bản sau đây, văn bản nào là nguồn của Luật dân sự?",
+    "options": {
+      "A": "Bản án về vụ việc dân sự.",
+      "B": "Quyết định của Tòa án.",
+      "C": "Văn bản chứa đựng quy phạm pháp luật dân sự.",
+      "D": "Hợp đồng dân sự."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 75,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật lao động.",
+      "B": "Luật dân sự.",
+      "C": "Luật hôn nhân và gia đình.",
+      "D": "Luật hành chính."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 76,
+    "question": "Trong đồng phạm, người kích động, thúc đẩy người khác thực hiện tội phạm được gọi là gì?",
+    "options": {
+      "A": "Người xúi giục.",
+      "B": "Người tổ chức.",
+      "C": "Người giúp sức.",
+      "D": "Người thực hành."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 77,
+    "question": "Xác định loại tội phạm cho trường hợp sau: \"Người nào trốn đi nước ngoài hoặc trốn ở lại nước ngoài nhằm chống chính quyền nhân dân, thì bị phạt tù từ 03 năm đến 12 năm.\" - Điều 121 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội đặc biệt nghiêm trọng.",
+      "B": "Tội rất nghiêm trọng.",
+      "C": "Tội nghiêm trọng.",
+      "D": "Tội ít nghiêm trọng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 78,
+    "question": "Thủ tục cấp giấy đăng ký doanh nghiệp thuộc loại thủ tục gì?",
+    "options": {
+      "A": "Là thủ tục tố tụng hành chính.",
+      "B": "Là thủ tục tư pháp.",
+      "C": "Là thủ tục kinh tế.",
+      "D": "Là thủ tục hành chính."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 79,
+    "question": "Luật hành chính sử dụng phương pháp điều chỉnh nào?",
+    "options": {
+      "A": "Phương pháp cho phép và phương pháp cấm đoán.",
+      "B": "Phương pháp mệnh lệnh đơn phương kết hợp với phương pháp bình đẳng thỏa thuận.",
+      "C": "Phương pháp mệnh lệnh đơn phương xuất phát từ quan hệ quyền uy - phục tùng",
+      "D": "Phương pháp thỏa thuận."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 80,
+    "question": "Trong các văn bản sau đây, văn bản nào không là nguồn của Luật hành chính?",
+    "options": {
+      "A": "Bản án của Chánh tòa Hình sự Tòa án nhân dân thành phố Hà Nội.",
+      "B": "Hiến pháp.",
+      "C": "Nghị định của Chính phủ.",
+      "D": "Thông tư của Bộ trưởng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 81,
+    "question": "Trong các văn bản sau đây, văn bản nào không là nguồn của Luật hành chính?",
+    "options": {
+      "A": "Hiến pháp.",
+      "B": "Quyết định xử phạt vi phạm hành chính.",
+      "C": "Nghị định của Chính phủ.",
+      "D": "Thông tư của Bộ trưởng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 82,
+    "question": "Đi xe máy vượt đèn đỏ gây thương tích cho người khác là vi phạm quyền nào của công dân?",
+    "options": {
+      "A": "Quyền bất khả xâm phạm về thân thể của công dân.",
+      "B": "Quyền được pháp luật bảo hộ về danh dự, nhân phẩm của công dân.",
+      "C": "Quyền được pháp luật bảo hộ về tính mạng, sức khỏe của công dân.",
+      "D": "Quyền bất khả xâm phạm về chỗ ở của công dân."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 83,
+    "question": "Theo Hiến pháp năm 2013, chức danh nào dưới đây bắt buộc phải là đại biểu Quốc hội?",
+    "options": {
+      "A": "Phó chủ tịch nước.",
+      "B": "Chánh án Tòa án nhân dân tối cao.",
+      "C": "Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+      "D": "Viện trưởng Viện kiểm sát nhân dân tối cao."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 84,
+    "question": "A, B, C cùng góp vốn thành lập công ty trách nhiệm hữu hạn, sở hữu của A, B, C đối với công ty thuộc hình thức sở hữu nào?",
+    "options": {
+      "A": "Sở hữu chung hợp nhất.",
+      "B": "Sở hữu riêng.",
+      "C": "Sở hữu chung theo phần.",
+      "D": "Sở hữu toàn dân."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 85,
+    "question": "Đất đai thuộc loại tài sản nào?",
+    "options": {
+      "A": "Hoa lợi.",
+      "B": "Lợi tức.",
+      "C": "Bất động sản.",
+      "D": "Động sản."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 86,
+    "question": "Bộ luật dân sự năm 2015 quy định người thành niên là người từ bao nhiêu tuổi trở lên?",
+    "options": {
+      "A": "Từ đủ 18 tuổi.",
+      "B": "Từ đủ 15 tuổi.",
+      "C": "Từ 18 tuổi.",
+      "D": "Từ 15 tuổi."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 87,
+    "question": "Séc thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Tiền.",
+      "B": "Giấy tờ có giá.",
+      "C": "Vật.",
+      "D": "Quyền tài sản."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 88,
+    "question": "Khi nào pháp nhân có năng lực chủ thể?",
+    "options": {
+      "A": "Khi các thành viên thỏa thuận thành lập pháp nhân.",
+      "B": "Khi tổ chức có đủ thành viên.",
+      "C": "Khi nhà nước cho phép hoặc công nhận sự thành lập của pháp nhân.",
+      "D": "Khi một tổ chức đủ vốn."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 89,
+    "question": "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm rất nghiêm trọng là bao nhiêu năm?",
+    "options": {
+      "A": "10 năm.",
+      "B": "15 năm.",
+      "C": "20 năm.",
+      "D": "5 năm."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 90,
+    "question": "Đâu không phải là hình phạt trong Luật hình sự Việt Nam?",
+    "options": {
+      "A": "Bắt buộc chữa bệnh.",
+      "B": "Phạt tiền.",
+      "C": "Cảnh cáo.",
+      "D": "Cải tạo không giam giữ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 91,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Cơ quan nhà nước có thẩm quyền.",
+      "B": "Bộ xây dựng.",
+      "C": "Ủy ban Tư pháp của Quốc hội.",
+      "D": "Ủy ban Trung ương Mặt trận tổ quốc Việt Nam."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 92,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Ủy ban Pháp luật của Quốc hội.",
+      "B": "Quốc hội.",
+      "C": "Bộ thông tin và truyền thông.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 93,
+    "question": "Theo Hiến pháp năm 2013, công dân từ đủ bao nhiêu tuổi trở lên được biểu quyết khi Nhà nước tổ chức trưng cầu dân ý?",
+    "options": {
+      "A": "14 tuổi.",
+      "B": "16 tuổi.",
+      "C": "18 tuổi.",
+      "D": "21 tuổi."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 94,
+    "question": "Tiền lãi suất ngân hàng mà khách hàng gửi tiết kiệm được nhận thuộc loại tài sản nào?",
+    "options": {
+      "A": "Hoa lợi.",
+      "B": "Bất động sản.",
+      "C": "Lợi tức.",
+      "D": "Vật chất."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 95,
+    "question": "Xác định độ tuổi phải chịu trách nhiệm hình sự về mọi loại tội phạm?",
+    "options": {
+      "A": "Từ đủ 14 tuổi.",
+      "B": "Từ đủ 16 tuổi.",
+      "C": "Từ 14 tuổi.",
+      "D": "Từ đủ 18 tuổi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 96,
+    "question": "A kết hôn với B, có 2 con chung là C và D (C 15 tuổi, D 19 tuổi nhưng bị tâm thần). Tài sản chung của vợ chồng A trị giá 400 triệu đồng. A chết để lại di chúc hợp pháp cho bà E 200 triệu đồng. Theo quy định của pháp luật, những người nào được hưởng di sản thừa kế của A?",
+    "options": {
+      "A": "Chỉ bà E được hưởng theo di chúc.",
+      "B": "Chỉ 2 con của A là C và D được hưởng.",
+      "C": "B, D, E được hưởng.",
+      "D": "B, C, D, E đều được hưởng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 97,
+    "question": "Đâu là văn bản có hiệu lực pháp lý cao nhất trong hệ thống pháp luật Việt Nam?",
+    "options": {
+      "A": "Nghị quyết Hội nghị Ban chấp hành Trung ương Đảng.",
+      "B": "Hiến pháp.",
+      "C": "Luật tổ chức Quốc hội.",
+      "D": "Bộ luật hình sự."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 98,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật tố tụng dân sự.",
+      "B": "Luật dân sự.",
+      "C": "Luật thương mại.",
+      "D": "Luật lao động."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 99,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Hội đồng quốc phòng - an ninh.",
+      "B": "Ủy ban Tư pháp của Quốc hội.",
+      "C": "Bộ Nông nghiệp và phát triển nông thôn.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 100,
+    "question": "Trong các quyền cơ bản của công dân, quyền nào sau đây thuộc nhóm quyền dân sự, chính trị?",
+    "options": {
+      "A": "Quyền nghiên cứu khoa học, công nghệ.",
+      "B": "Quyền bất khả xâm phạm về đời sống riêng tư.",
+      "C": "Quyền tự do kinh doanh.",
+      "D": "Quyền làm việc."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 101,
+    "question": "Thủ tục đăng ký khai tử thuộc loại thủ tục gì?",
+    "options": {
+      "A": "Là thủ tục tố tụng hành chính.",
+      "B": "Là thủ tục hành chính.",
+      "C": "Là thủ tục dân sự.",
+      "D": "Là thủ tục tư pháp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 102,
+    "question": "Đâu không phải là phương thức hình thành đội ngũ cán bộ giữ chức vụ trong các cơ quan nhà nước?",
+    "options": {
+      "A": "Bầu cử.",
+      "B": "Bổ nhiệm.",
+      "C": "Tuyển dụng.",
+      "D": "Phê chuẩn."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 103,
+    "question": "Phạm tội với lỗi cố ý trực tiếp là trường hợp nào sau đây?",
+    "options": {
+      "A": "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được.",
+      "B": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.",
+      "C": "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+      "D": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 104,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Người nào nhằm chống chính quyền nhân dân mà phá hoại việc thực hiện các chính sách kinh tế - xã hội, thì bị phạt tù từ 07 năm đến 15 năm.” Điều 115 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội đặc biệt nghiêm trọng.",
+      "B": "Tội rất nghiêm trọng.",
+      "C": "Tội nghiêm trọng.",
+      "D": "Tội ít nghiêm trọng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 105,
+    "question": "Trường hợp cá nhân tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản là giai đoạn nào của quá trình thực hiện tội phạm?",
+    "options": {
+      "A": "Chuẩn bị phạm tội.",
+      "B": "Phạm tội chưa đạt.",
+      "C": "Tự ý nửa chừng chấm dứt việc phạm tội.",
+      "D": "Tội phạm hoàn thành."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 106,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Người mẹ nào do ảnh hưởng nặng nề của tư tưởng lạc hậu hoặc trong hoàn cảnh khách quan đặc biệt mà giết con do mình đẻ ra trong 07 ngày tuổi, thì bị phạt tù từ 06 tháng đến 03 năm.” Điều 124 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội đặc biệt nghiêm trọng.",
+      "B": "Tội nghiêm trọng.",
+      "C": "Tội ít nghiêm trọng.",
+      "D": "Tội rất nghiêm trọng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 107,
+    "question": "Cá nhân có năng lực hành vi dân sự đầy đủ từ khi nào?",
+    "options": {
+      "A": "Khi đủ 6 tuổi.",
+      "B": "Khi đủ 18 tuổi.",
+      "C": "Từ khi người đó sinh ra.",
+      "D": "Khi đủ 15 tuổi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 108,
+    "question": "Xác định phương pháp điều chỉnh cơ bản của Luật dân sự?",
+    "options": {
+      "A": "Mệnh lệnh.",
+      "B": "Cưỡng chế.",
+      "C": "Thỏa thuận.",
+      "D": "Quyền uy."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 109,
+    "question": "Quyền tác giả thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Vật.",
+      "B": "Tiền.",
+      "C": "Giấy tờ có giá.",
+      "D": "Quyền tài sản."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 110,
+    "question": "Trong các ngành/lĩnh vực luật sau, đâu là ngành/lĩnh vực thuộc luật công?",
+    "options": {
+      "A": "Luật dân sự.",
+      "B": "Luật thuế.",
+      "C": "Luật thương mại.",
+      "D": "Luật lao động."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 111,
+    "question": "Hợp đồng mua bán hàng hóa thuộc loại hợp đồng nào?",
+    "options": {
+      "A": "Hợp đồng song vụ.",
+      "B": "Hợp đồng đơn vụ.",
+      "C": "Hợp đồng vì lợi ích của người thứ ba.",
+      "D": "Hợp đồng đơn phương."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 112,
+    "question": "Trong các tổ chức sau, xác định tổ chức chính trị - xã hội ở nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hội làm vườn.",
+      "B": "Hiệp hội trọng tài.",
+      "C": "Đoàn luật sư.",
+      "D": "Mặt trận tổ quốc Việt Nam."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 113,
+    "question": "Trong các ngành luật sau, đâu là ngành luật không thuộc luật công?",
+    "options": {
+      "A": "Luật hành chính.",
+      "B": "Luật hình sự.",
+      "C": "Luật hiến pháp.",
+      "D": "Luật thương mại."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 114,
+    "question": "Theo Hiến pháp năm 2013, nền kinh tế của Việt Nam được quy định là nền kinh tế như thế nào?",
+    "options": {
+      "A": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "B": "Nền kinh tế kế hoạch hóa tập trung xã hội chủ nghĩa.",
+      "C": "Nền kinh tế kế hoạch hóa tập trung.",
+      "D": "Nền kinh tế thị trường tư bản chủ nghĩa."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 115,
+    "question": "Độ tuổi thấp nhất có thể bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn?",
+    "options": {
+      "A": "Từ đủ 12 tuổi.",
+      "B": "Từ đủ 16 tuổi.",
+      "C": "Từ đủ 14 tuổi.",
+      "D": "Từ đủ 18 tuổi."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 116,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Ban chấp hành Trung ương Đảng.",
+      "B": "Ủy ban Tư pháp của Quốc hội.",
+      "C": "Bộ giao thông vận tải.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 117,
+    "question": "Áp dụng tương tự pháp luật trong trường hợp nào?",
+    "options": {
+      "A": "A .Không có thỏa thuận và không. có tập quán được áp dụng.",
+      "B": "Không có thỏa thuận và pháp luật không có quy định.",
+      "C": "Không có tập quán được áp dụng và pháp luật không có quy định.",
+      "D": "Không có thỏa thuận, pháp luật không có quy định và không có tập quán được áp dụng."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 118,
+    "question": "Xác định năng lực hành vi dân sự của người mắc bệnh tâm thần hoặc các bệnh khác mà không thể nhận thức và điều khiển hành vi?",
+    "options": {
+      "A": "Có năng lực hành vi dân sự đầy đủ.",
+      "B": "Không có năng lực hành vi dân sự.",
+      "C": "Có năng lực hành vi dân sự chưa đầy đủ.",
+      "D": "Mất năng lực hành vi dân sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 119,
+    "question": "Bộ luật dân sự 2015 quy định người mất năng lực hành vi dân sự là người như thế nào?",
+    "options": {
+      "A": "Người chưa thành niên.",
+      "B": "Người bị bệnh tâm thần hoặc mắc bệnh khác mà không thể nhận thức, làm chủ hành vi.",
+      "C": "Người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình.",
+      "D": "Người gặp khó khăn trong nhận thức và làm chủ hành vi."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 120,
+    "question": "Hợp đồng dân sự được quy định trong văn bản nào sau đây?",
+    "options": {
+      "A": "Lệnh của Chủ tịch nước.",
+      "B": "Bộ luật dân sự.",
+      "C": "Bộ luật hình sự.",
+      "D": "Bộ luật lao động."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 121,
+    "question": "Chủ thể nào sau đây không thuộc hàng thừa kế thứ nhất theo quy định của pháp luật?",
+    "options": {
+      "A": "Ông nội, bà nội của người chết.",
+      "B": "Vợ, chồng của người chết.",
+      "C": "Con đẻ của người chết.",
+      "D": "Cha mẹ đẻ của người chết."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 122,
+    "question": "Xác định mức hình phạt cao nhất của tội phạm nghiêm trọng?",
+    "options": {
+      "A": "7 năm tù.",
+      "B": "9 năm tù.",
+      "C": "5 năm tù.",
+      "D": "3 năm tù."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 123,
+    "question": "Quan hệ xã hội nào sau đây thuộc đối tượng điều chỉnh của Luật hành chính?",
+    "options": {
+      "A": "Quan hệ chuyển nhượng quyền sử dụng đất giữa A và B.",
+      "B": "Quan hệ giữa người lao động A và công ty TNHH B.",
+      "C": "Quan hệ giữa thẩm phán chủ tọa phiên tòa với người gây rối trật tự phiên tòa khi thẩm phán ra quyết định xử phạt người gây rối trật tự phiên tòa.",
+      "D": "Quan hệ giữa luật sư bào chữa với thân chủ của mình."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 124,
+    "question": "Các quyền tự do cơ bản của công dân được ghi nhận trong Hiến pháp và Luật quy định mối quan hệ giữa các chủ thể nào?",
+    "options": {
+      "A": "Nhà nước với công dân.",
+      "B": "Công dân với pháp luật.",
+      "C": "Công dân với công dân.",
+      "D": "Nhà nước với pháp luật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 125,
+    "question": "Theo Hiến pháp năm 2013, tổ chức nào là cơ sở chính trị của chính quyền nhân dân?",
+    "options": {
+      "A": "Đoàn thanh niên cộng sản Hồ Chí Minh.",
+      "B": "Đảng cộng sản Việt Nam.",
+      "C": "Mặt trận tổ quốc.",
+      "D": "Công đoàn Việt Nam."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 126,
+    "question": "Trái phiếu Chính phủ thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Tiền.",
+      "B": "Giấy tờ có giá.",
+      "C": "Quyền tài sản.",
+      "D": "Vật."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 127,
+    "question": "Trong các văn bản sau đây, văn bản nào là nguồn của Luật dân sự?",
+    "options": {
+      "A": "Quyết định của Tòa án.",
+      "B": "Thỏa thuận thành lập Tổ hợp tác.",
+      "C": "Bộ luật dân sự.",
+      "D": "Bản án về vụ việc dân sự."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 128,
+    "question": "A và B là người yêu nhau nhưng sau đó A muốn chia tay B. B không đồng ý nên định dùng dao đâm A rồi sau đó B cũng sẽ tự tử. B đâm A chết, khi B đang tự đâm mình thì có người phát hiện được và ngăn chặn được hành vi tự sát của B nên B không chết. Xác định lỗi của B",
+    "options": {
+      "A": "Vô ý do cẩu thả.",
+      "B": "Cố ý gián tiếp.",
+      "C": "Vô ý vì quá tự tin.",
+      "D": "Cố ý trực tiếp."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 129,
+    "question": "Tòa án nhân dân nào chỉ có thẩm quyền xét xử sơ thẩm đối với vụ án hình sự?",
+    "options": {
+      "A": "Tòa án nhân dân cấp huyện.",
+      "B": "Tòa án nhân dân cấp cao.",
+      "C": "Tòa án nhân dân tối cao.",
+      "D": "Tòa án nhân dân cấp tỉnh."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 130,
+    "question": "Xác định loại tội phạm cho trường hợp sau: \"Người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm.\" Điều 132 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội ít nghiêm trọng.",
+      "B": "Tội nghiêm trọng.",
+      "C": "Tội rất nghiêm trọng.",
+      "D": "Tội đặc biệt nghiêm trọng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 131,
+    "question": "Vi phạm pháp luật hình sự là hành vi nguy hiểm cho xã hội được quy định trong văn bản nào sau đây?",
+    "options": {
+      "A": "Bản án, quyết định của Tòa án.",
+      "B": "Văn bản quy phạm pháp luật.",
+      "C": "Pháp luật của nhà nước.",
+      "D": "Bộ luật hình sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 132,
+    "question": "Thủ tục cấp giấy chứng nhận quyền sử dụng đất thuộc loại thủ tục gì?",
+    "options": {
+      "A": "Là thủ tục tố tụng hành chính.",
+      "B": "Là thủ tục hành chính.",
+      "C": "Vừa là thủ tục hành chính vừa là thủ tục tố tụng.",
+      "D": "Là thủ tục tư pháp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 133,
+    "question": "Trưởng khoa Quản trị kinh doanh Trường Đại học Kinh tế quốc dân thuộc đối tượng nào?",
+    "options": {
+      "A": "Cán bộ.",
+      "B": "Người lao động.",
+      "C": "Viên chức.",
+      "D": "Công chức."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 134,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Ủy ban Pháp luật của Quốc hội.",
+      "B": "Bộ Y tế.",
+      "C": "Hội đồng bầu cử quốc gia.",
+      "D": "Cơ quan nhà nước có thẩm quyền."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 135,
+    "question": "Xúc phạm người khác trước mặt nhiều người là vi phạm quyền nào của công dân?",
+    "options": {
+      "A": "Quyền bất khả xâm phạm về chỗ ở của công dân.",
+      "B": "Quyền được pháp luật bảo hộ về tính mạng, sức khỏe của công dân.",
+      "C": "Quyền bất khả xâm phạm về thân thể của công dân.",
+      "D": "Quyền được pháp luật bảo hộ về danh dự, nhân phẩm của công dân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 136,
+    "question": "Phạm tội với lỗi cố ý gián tiếp là trường hợp nào sau đây?",
+    "options": {
+      "A": "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được.",
+      "B": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.",
+      "C": "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.",
+      "D": "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 137,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Công dân Việt Nam nào câu kết với nước ngoài nhằm gây nguy hại cho độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc, chế độ xã hội chủ nghĩa và Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, tiềm lực quốc phòng, an ninh, thì bị phạt tù từ 12 năm đến 20 năm, tù chung thân hoặc tử hình.” Điều 108 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội nghiêm trọng.",
+      "B": "Tội đặc biệt nghiêm trọng.",
+      "C": "Tội ít nghiêm trọng.",
+      "D": "Tội rất nghiêm trọng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 138,
+    "question": "Tội phạm rất nghiêm trọng là tội phạm có mức hình phạt như thế nào?",
+    "options": {
+      "A": "Mức cao nhất của khung hình phạt đối với tội ấy là từ trên 7 năm đến 15 năm tù.",
+      "B": "Mức thấp nhất của khung hình phạt đối với tội ấy là 15 năm tù.",
+      "C": "Mức trung bình của khung hình phạt đối với tội ấy là 15 năm tù.",
+      "D": "Hình phạt đối với tội ấy là 15 năm tù."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 139,
+    "question": "Đâu không phải là tài sản theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Trái phiếu.",
+      "B": "Tiền.",
+      "C": "Thời gian.",
+      "D": "Vật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 140,
+    "question": "A mắc dây điện vào hàng rào để chống trộm, B là hàng xóm của A chạm vào hàng rào bị điện giật chết. Xác định lỗi của A?",
+    "options": {
+      "A": "Cố ý gián tiếp.",
+      "B": "Cố ý trực tiếp.",
+      "C": "Vô ý do cẩu thả.",
+      "D": "Vô ý vì quá tự tin."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 141,
+    "question": "Đâu không phải là điều kiện để xác định một tổ chức có tư cách pháp nhân?",
+    "options": {
+      "A": "Có con dấu riêng.",
+      "B": "Tự chịu trách nhiệm bằng tài sản của mình.",
+      "C": "Có cơ cấu tổ chức theo quy định của pháp luật.",
+      "D": "Được thành lập theo quy định của pháp luật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 142,
+    "question": "Xác định đâu không phải là điều kiện có hiệu lực của mọi Hợp đồng dân sự?",
+    "options": {
+      "A": "Hợp đồng phải được giao kết bằng văn bản.",
+      "B": "Nội dung của Hợp đồng không vi phạm điều cấm của luật.",
+      "C": "Chủ thể tham gia hoàn toàn tự nguyện.",
+      "D": "Chủ thể có năng lực hành vi phù hợp với Hợp đồng được giao kết."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 143,
+    "question": "Người thừa kế tài sản là chủ thể phải thỏa mãn điều kiện nào sau đây?",
+    "options": {
+      "A": "Người còn sống vào thời điểm mở thừa kế.",
+      "B": "Người đủ 18 tuổi vào thời điểm mở thừa kế.",
+      "C": "Là công dân Việt Nam.",
+      "D": "Người không có tài sản vào thời điểm mở thừa kế."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 144,
+    "question": "Người không được thừa kế di sản là chủ thể nào sau đây?",
+    "options": {
+      "A": "Người đang thi hành hình phạt tù có thời hạn.",
+      "B": "Người chưa thành niên.",
+      "C": "Người bị truất quyền thừa kế.",
+      "D": "Người đã thành niên."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 145,
+    "question": "Trong các cơ quan sau, cơ quan nào là cơ quan hành pháp ở Nhà nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Quốc hội.",
+      "B": "Chính phủ.",
+      "C": "Hội đồng nhân dân cấp tỉnh.",
+      "D": "Tòa án nhân dân cấp huyện."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 146,
+    "question": "Theo Hiến pháp năm 2013, đâu là tài nguyên đặc biệt của quốc gia?",
+    "options": {
+      "A": "Đất đai.",
+      "B": "Nước.",
+      "C": "Rừng.",
+      "D": "Biển."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 147,
+    "question": "Trong các văn bản sau đây, văn bản nào không là nguồn của Luật hành chính?",
+    "options": {
+      "A": "Nghị định của Chính phủ.",
+      "B": "Hiến pháp.",
+      "C": "Điều lệ Đoàn thanh niên cộng sản Hồ Chí Minh.",
+      "D": "Luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 148,
+    "question": "Theo Hiến pháp năm 2013, thành phần kinh tế nào giữ vai trò chủ đạo trong nền kinh tế Việt Nam?",
+    "options": {
+      "A": "Kinh tế tư nhân.",
+      "B": "Kinh tế nhà nước.",
+      "C": "Kinh tế tập thể.",
+      "D": "Kinh tế tư bản."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 149,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử phạt vi phạm hành chính?",
+    "options": {
+      "A": "Tịch thu phương tiện được sử dụng để vi phạm hành chính.",
+      "B": "Nhắc nhở.",
+      "C": "Buộc bồi thường thiệt hại.",
+      "D": "Buộc cải chính thông tin sai sự thật."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 150,
+    "question": "Trong các văn bản sau đây, văn bản nào không là nguồn của Luật hành chính?",
+    "options": {
+      "A": "Nghị định của Chính phủ.",
+      "B": "Hiến pháp.",
+      "C": "Điều lệ Đảng cộng sản Việt Nam.",
+      "D": "Luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 151,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Khám đồ vật.",
+      "B": "Buộc thực hiện biện pháp khắc phục tình trạng lây lan dịch bệnh.",
+      "C": "Tước quyền sử dụng chứng chỉ hành nghề có thời hạn.",
+      "D": "Đưa vào cơ sở giáo dục bắt buộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 152,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp thay thế xử lý vi phạm hành chính?",
+    "options": {
+      "A": "Giáo dục dựa vào cộng đồng.",
+      "B": "Buộc thực hiện các biện pháp khắc phục tình trạng ô nhiễm môi trường.",
+      "C": "Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm hành chính.",
+      "D": "Đưa vào cơ sở cai nghiện bắt buộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 153,
+    "question": "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm đặc biệt nghiêm trọng là bao nhiêu năm?",
+    "options": {
+      "A": "20 năm.",
+      "B": "10 năm.",
+      "C": "5 năm.",
+      "D": "15 năm."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 154,
+    "question": "Cán bộ bị Tòa án kết án về hành vi tham nhũng thì đồng thời áp dụng hình thức kỷ luật nào?",
+    "options": {
+      "A": "Cảnh cáo.",
+      "B": "Hạ bậc lương.",
+      "C": "Buộc thôi việc.",
+      "D": "Cách chức."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 155,
+    "question": "Nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Luật dân sự chỉ điều chỉnh những quan hệ tài sản.",
+      "B": "Luật dân sự điều chỉnh mọi quan hệ nhân thân.",
+      "C": "Luật dân sự điều chỉnh quan hệ tài sản và quan hệ nhân thân.",
+      "D": "Luật dân sự điều chỉnh mọi quan hệ tài sản."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 156,
+    "question": "Luật dân sự điều chỉnh những quan hệ xã hội nào?",
+    "options": {
+      "A": "Quan hệ tài sản và quan hệ gia đình.",
+      "B": "Tất cả các quan hệ xã hội có liên quan đến tài sản.",
+      "C": "Quan hệ nhân thân và quan hệ tài sản.",
+      "D": "Quan hệ nhân thân và quan hệ kinh tế."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 157,
+    "question": "Đâu là nguồn cơ bản nhất của Luật Hiến pháp?",
+    "options": {
+      "A": "Luật tổ chức Quốc hội.",
+      "B": "Luật tổ chức chính quyền địa phương.",
+      "C": "Hiến pháp.",
+      "D": "Nghị quyết của Hội đồng thẩm phán Tòa án nhân dân tối cao."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 158,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử lý vi phạm hành chính?",
+    "options": {
+      "A": "Đưa vào cơ sở giáo dục bắt buộc.",
+      "B": "Buộc loại bỏ yếu tố vi phạm trên bao bì hàng hóa.",
+      "C": "Buộc phá dỡ công trình xây dựng không đúng với giấy phép.",
+      "D": "Cảnh cáo."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 159,
+    "question": "Tội phạm đặc biệt nghiêm trọng là tội phạm có mức hình phạt như thế nào?",
+    "options": {
+      "A": "Hình phạt đối với tội ấy là tù chung thân hoặc tử hình.",
+      "B": "Mức trung bình của khung hình phạt đối với tội ấy là từ trên 15 năm đến 20 năm tù, tù chung thân hoặc tử hình.",
+      "C": "Mức cao nhất của khung hình phạt đối với tội ấy là từ trên 15 năm đến 20 năm tù, tù chung thân hoặc tử hình.",
+      "D": "Mức thấp nhất của khung hình phạt đối với tội ấy là từ trên 15 năm đến 20 năm tù, tù chung thân hoặc tử hình."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 160,
+    "question": "Một người bị coi là có tội khi nào?",
+    "options": {
+      "A": "Bị Tòa án đưa ra xét xử công khai.",
+      "B": "Bị cơ quan công an khởi tố, điều tra về hành vi vi phạm pháp luật.",
+      "C": "Bị Tòa án xét xử và bản án kết tội có hiệu lực pháp luật.",
+      "D": "Bị cơ quan công an bắt."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 161,
+    "question": "Trường hợp nào sau đây, quyền định đoạt tài sản của chủ sở hữu không bị hạn chế?",
+    "options": {
+      "A": "Bán rau củ tươi sống.",
+      "B": "Bán vật là di tích lịch sử.",
+      "C": "Bán vật đang cầm cố.",
+      "D": "Bán vật đang thế chấp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 162,
+    "question": "Chủ thể nào sau đây không là người thừa kế theo quy định của pháp luật Việt Nam?",
+    "options": {
+      "A": "Thú cưng của người để lại di sản.",
+      "B": "Cá nhân.",
+      "C": "Nhà nước.",
+      "D": "Tổ chức."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 163,
+    "question": "Công ty A đã sử dụng hình ảnh của người mẫu X để quảng cáo sản phẩm của công ty mà không có sự đồng ý của X. Hành vi này vi phạm pháp luật trong lĩnh vực nào?",
+    "options": {
+      "A": "Dân sự.",
+      "B": "Lao động.",
+      "C": "Hình sự.",
+      "D": "Hành chính."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 164,
+    "question": "Theo Hiến pháp năm 2013, vùng miền nào không thuộc đối tượng ưu tiên phát triển giáo dục?",
+    "options": {
+      "A": "Khu đô thị.",
+      "B": "Miền núi, hải đảo.",
+      "C": "Vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.",
+      "D": "Vùng đồng bào dân tộc thiểu số."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 165,
+    "question": "Khẳng định nào sau đây là ĐÚNG đối với các cơ quan chuyên môn thuộc Ủy ban nhân dân:",
+    "options": {
+      "A": "Là cơ quan hành chính nhà nước.",
+      "B": "Là đơn vị sự nghiệp công lập của cơ quan hành pháp.",
+      "C": "Là cơ quan có thẩm quyền chung.",
+      "D": "Là cơ quan có thẩm quyền cao nhất trong bộ máy hành chính."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 166,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Người nào giết người trong trạng thái tinh thần bị kích động mạnh do hành vi trái pháp luật nghiêm trọng của nạn nhân đối với người đó hoặc đối với người thân thích của người đó, thì bị phạt tù từ 06 tháng đến 03 năm.” Điều 125 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội ít nghiêm trọng.",
+      "B": "Tội nghiêm trọng.",
+      "C": "Tội đặc biệt nghiêm trọng.",
+      "D": "Tội rất nghiêm trọng."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 167,
+    "question": "Không áp dụng hình phạt tử hình với chủ thể nào dưới đây?",
+    "options": {
+      "A": "Người khuyết tật.",
+      "B": "Người dưới 18 tuổi.",
+      "C": "Người thuộc hộ nghèo.",
+      "D": "Người mắc bệnh hiểm nghèo."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 168,
+    "question": "Khi tổng hợp hình phạt đối với người phạm nhiều tội, nếu hình phạt bị tuyên cho các tội danh bao gồm: tù có thời hạn, tù chung thân và tử hình thì tổng hợp hình phạt đối với người đó là mức như thế nào?",
+    "options": {
+      "A": "50 năm tù giam.",
+      "B": "Tù chung thân.",
+      "C": "Tử hình.",
+      "D": "30 năm tù giam."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 169,
+    "question": "Xác định nguồn chủ yếu của Luật dân sự ?",
+    "options": {
+      "A": "Hợp đồng dân sự.",
+      "B": "Hiến pháp.",
+      "C": "Bộ luật hình sự.",
+      "D": "Bản án về vụ việc dân sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 170,
+    "question": "Đâu không phải là điều kiện để xác định một tổ chức có tư cách pháp nhân?",
+    "options": {
+      "A": "Được thành lập theo quy định của pháp luật.",
+      "B": "Có cơ cấu tổ chức theo quy định của pháp luật.",
+      "C": "Có mục tiêu chính là tìm kiếm lợi nhuận.",
+      "D": "Tự chịu trách nhiệm bằng tài sản của mình."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 171,
+    "question": "Xác định đâu là quan hệ nhân thân liên quan đến tài sản?",
+    "options": {
+      "A": "Quyền được khai sinh.",
+      "B": "Quyền thay đổi họ tên.",
+      "C": "Quyền ly hôn.",
+      "D": "Quyền tác giả."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 172,
+    "question": "Hợp đồng trao đổi hàng hóa thuộc loại hợp đồng nào?",
+    "options": {
+      "A": "Hợp đồng đơn phương.",
+      "B": "Hợp đồng vì lợi ích của người thứ ba.",
+      "C": "Hợp đồng đơn vụ.",
+      "D": "Hợp đồng song phương."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 173,
+    "question": "Tài sản của vợ chồng ở Việt Nam thuộc hình thức sở hữu nào?",
+    "options": {
+      "A": "Sở hữu riêng.",
+      "B": "Sở hữu toàn dân.",
+      "C": "Sở hữu chung theo phần.",
+      "D": "Sở hữu chung hợp nhất."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 174,
+    "question": "Trong các tổ chức sau, xác định tổ chức chính trị - xã hội ở nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hội làm vườn.",
+      "B": "Hiệp hội trọng tài",
+      "C": "Hội liên hiệp phụ nữ Việt Nam",
+      "D": "Đoàn luật sư."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 175,
+    "question": "Trong các tổ chức sau, xác định tổ chức chính trị - xã hội ở nước CHXHCN Việt Nam?",
+    "options": {
+      "A": "Hội làm vườn.",
+      "B": "Công đoàn Việt Nam.",
+      "C": "Hiệp hội trọng tài.",
+      "D": "Đoàn luật sư."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 176,
+    "question": "Quốc kỳ, Quốc huy, Quốc ca, Quốc khánh của nước Việt Nam được quy định trong văn bản nào?",
+    "options": {
+      "A": "Hiến pháp.",
+      "B": "Luật tổ chức Quốc hội.",
+      "C": "Luật tổ chức chính quyền địa phương.",
+      "D": "Luật tổ chức Chính phủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 177,
+    "question": "Xác định đất đai thuộc loại hình sở hữu nào theo Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam?",
+    "options": {
+      "A": "Toàn dân.",
+      "B": "Nhà nước.",
+      "C": "Tập thể.",
+      "D": "Tư nhân."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 178,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "B": "Buộc phá dỡ công trình xây dựng không đúng với giấy phép.",
+      "C": "Cảnh cáo.",
+      "D": "Phạt tù có thời hạn."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 179,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Quản lý tại gia đình.",
+      "B": "Buộc thu hồi sản phẩm, hàng hóa không đảm bảo chất lượng.",
+      "C": "Buộc bồi thường thiệt hại.",
+      "D": "Cảnh cáo."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 180,
+    "question": "Nhân viên Tài chính - kế toán xã thuộc đối tượng nào?",
+    "options": {
+      "A": "Cán bộ.",
+      "B": "Viên chức.",
+      "C": "Người lao động.",
+      "D": "Công chức."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 181,
+    "question": "Đối tượng bị xử phạt vi phạm hành chính là:",
+    "options": {
+      "A": "Người từ đủ 14 tuổi đến dưới 16 tuổi vi phạm hành chính với lỗi cố ý; người từ đủ 16 tuổi trở lên về mọi vi phạm hành chính.",
+      "B": "Mọi công dân từ đủ 14 tuổi vi phạm hành chính.",
+      "C": "Mọi công dân từ đủ 18 tuổi trở lên vi phạm hành chính.",
+      "D": "Mọi công dân từ đủ 16 tuổi trở lên vi phạm hành chính."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 182,
+    "question": "Xác định mức hình phạt cao nhất của tội phạm ít nghiêm trọng?",
+    "options": {
+      "A": "5 năm tù.",
+      "B": "Cảnh cáo.",
+      "C": "3 năm tù.",
+      "D": "7 năm tù."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 183,
+    "question": "Không áp dụng hình phạt trục xuất đối với chủ thể nào sau đây?",
+    "options": {
+      "A": "Người cao tuổi.",
+      "B": "Công dân Việt Nam.",
+      "C": "Cá nhân.",
+      "D": "Người nước ngoài."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 184,
+    "question": "Khi tổng hợp hình phạt đối với người phạm nhiều tội, nếu các hình phạt cùng tuyên là tù có thời hạn thì mức hình phạt cao nhất đối với người đó là bao nhiêu năm tù có thời hạn?",
+    "options": {
+      "A": "Tù chung thân.",
+      "B": "50 năm.",
+      "C": "30 năm.",
+      "D": "20 năm."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 185,
+    "question": "Theo quy định của Bộ luật dân sự năm 2015, hình thức của di chúc không bao gồm loại nào sau đây?",
+    "options": {
+      "A": "Di chúc bằng miệng.",
+      "B": "Di chúc bằng văn bản không có người làm chứng.",
+      "C": "Di chúc bằng hành vi cụ thể.",
+      "D": "Di chúc bằng văn bản có người làm chứng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 186,
+    "question": "Luật Hiến pháp sử dụng phương pháp điều chỉnh đặc trưng nào?",
+    "options": {
+      "A": "Thỏa thuận - bình đẳng.",
+      "B": "Mệnh lệnh - thỏa thuận.",
+      "C": "Có sự tham gia của công đoàn.",
+      "D": "Xác lập những nguyên tắc chung mang tính định hướng cho các chủ thể."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 187,
+    "question": "Các nguyên tắc cơ bản trong quản lý hành chính nhà nước được quy định trong văn bản nào?",
+    "options": {
+      "A": "Đều được quy định tại Hiến pháp 2013.",
+      "B": "Chỉ được quy định trong Hiến pháp.",
+      "C": "Đều được quy định tại Hiến pháp và các văn bản luật.",
+      "D": "Chỉ được quy định tại các văn bản luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 188,
+    "question": "Xác định năng lực hành vi dân sự của người dưới 6 tuổi?",
+    "options": {
+      "A": "Có năng lực hành vi dân sự đầy đủ.",
+      "B": "Có năng lực hành vi dân sự chưa đầy đủ.",
+      "C": "Mất năng lực hành vi dân sự.",
+      "D": "Không có năng lực hành vi dân sự."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 189,
+    "question": "Vị trí của Chính phủ nước Cộng hòa XHCN Việt Nam như thế nào trong bộ máy nhà nước?",
+    "options": {
+      "A": "Là cơ quan trung tâm của Nhà nước, có thẩm quyền trong cả 3 lĩnh vực lập pháp, hành pháp và tư pháp.",
+      "B": "Là cơ quan quản lý nhà nước trên mọi lĩnh vực của đời sống xã hội, thực hiện quyền lập pháp và hành pháp.",
+      "C": "Là cơ quan chấp hành của Quốc hội, cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp.",
+      "D": "Là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp và tư pháp."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 190,
+    "question": "Mục đích của hình phạt trong Luật hình sự Việt Nam?",
+    "options": {
+      "A": "Giáo dục phòng ngừa chung.",
+      "B": "Trừng trị người phạm tội và đấu tranh phòng chống tội phạm.",
+      "C": "Bắt người phạm tội bồi thường thiệt hại đã gây ra.",
+      "D": "Trừng trị người phạm tội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 191,
+    "question": "Trong đồng phạm, người giúp sức là người đóng vai trò như thế nào?",
+    "options": {
+      "A": "Người trực tiếp thực hiện tội phạm.",
+      "B": "Người kích động, dụ dỗ người khác thực hiện tội phạm.",
+      "C": "Người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm.",
+      "D": "Người chủ mưu, cầm đầu việc thực hiện tội phạm."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 192,
+    "question": "Khẳng định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Trách nhiệm hình sự có thể áp dụng đối với cá nhân hoặc tổ chức.",
+      "B": "Trách nhiệm hình sự có thể áp dụng đối với cá nhân hoặc pháp nhân thương mại.",
+      "C": "Trách nhiệm hình sự chỉ áp dụng đối với cá nhân.",
+      "D": "Trách nhiệm hình sự chỉ áp dụng đối với tổ chức."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 193,
+    "question": "A là kế toán doanh nghiệp, khi nhập dữ liệu, A đã không may điền thừa một số 0 trong số tiền cần chuyển cho đối tác, hành vi này của A khiến công ty bị thiệt hại. Xác định lỗi của A?",
+    "options": {
+      "A": "Vô ý do cẩu thả.",
+      "B": "Cố ý gián tiếp.",
+      "C": "Cố ý trực tiếp.",
+      "D": "Vô ý vì quá tự tin."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 194,
+    "question": "Xác định văn bản nào không phải là nguồn của Luật dân sự?",
+    "options": {
+      "A": "Bản án về vụ việc dân sự.",
+      "B": "Bộ luật dân sự.",
+      "C": "Nghị quyết của Hội đồng thẩm phán Tòa án nhân dân tối cao về vụ án dân sự.",
+      "D": "Hiến pháp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 195,
+    "question": "Quả xoài thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Tiền.",
+      "B": "Giấy tờ có giá.",
+      "C": "Vật.",
+      "D": "Quyền tài sản."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 196,
+    "question": "Anh, chị, em nuôi của người để lại di sản thừa kế thuộc hàng thừa kế thứ mấy?",
+    "options": {
+      "A": "Hàng thừa kế thứ hai.",
+      "B": "Hàng thừa kế thứ ba.",
+      "C": "Hàng thừa kế thứ nhất.",
+      "D": "Không thuộc hàng thừa kế nào."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 197,
+    "question": "Trong các quyền cơ bản của công dân, quyền nào sau đây thuộc nhóm quyền kinh tế, xã hội và văn hóa?",
+    "options": {
+      "A": "Quyền tự do lập hội.",
+      "B": "Quyền tự do tín ngưỡng, tôn giáo.",
+      "C": "Quyền nghiên cứu khoa học, công nghệ.",
+      "D": "Quyền biểu tình."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 198,
+    "question": "Việc tuyển dụng viên chức được thực hiện theo phương thức nào sau đây?",
+    "options": {
+      "A": "Chỉ được thực hiện theo phương thực xét tuyển.",
+      "B": "Bầu cử.",
+      "C": "Thi tuyển hoặc xét tuyển.",
+      "D": "Chỉ được thực hiện theo phương thức thi tuyển."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 199,
+    "question": "Viên chức bị Tòa án kết án về hành vi tham nhũng thì đồng thời áp dụng hình thức kỷ luật nào?",
+    "options": {
+      "A": "Buộc thôi việc.",
+      "B": "Hạ bậc lượng.",
+      "C": "Cách chức.",
+      "D": "Cảnh cáo."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 200,
+    "question": "Trong đồng phạm, người thực hành là người đóng vai trò như thế nào?",
+    "options": {
+      "A": "Người trực tiếp thực hiện tội phạm.",
+      "B": "Người kích động, dụ dỗ người khác thực hiện tội phạm.",
+      "C": "Người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm.",
+      "D": "Người chủ mưu, cầm đầu việc thực hiện tội phạm."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 201,
+    "question": "Chia di chúc theo pháp luật áp dụng trong trường hợp nào?",
+    "options": {
+      "A": "Di chúc của người chết dành lại toàn bộ di sản cho tổ chức từ thiện.",
+      "B": "Di chúc của người chết để lại không chia cho tất cả các con của người đó.",
+      "C": "Người chết không để lại di chúc.",
+      "D": "Di chúc của người chết để lại là di chúc bằng lời nói."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 202,
+    "question": "Trường hợp nào sau đây vi phạm quyền bất khả xâm phạm về chỗ ở của công dân?",
+    "options": {
+      "A": "Trèo qua tường nhà hàng xóm để lấy đồ bị rơi.",
+      "B": "Cảnh sát phòng cháy chữa cháy phá khóa để dập tắt đám cháy.",
+      "C": "Giúp chủ nhà phá khóa để vào nhà.",
+      "D": "Hết hạn thuê nhà nhưng không chịu dọn đi."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 203,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử lý vi phạm hành chính?",
+    "options": {
+      "A": "Phạt tiền.",
+      "B": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "C": "Buộc bồi thường thiệt hại.",
+      "D": "Buộc khôi phục lại tình trạng ban đầu."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 204,
+    "question": "Chính phủ và Ủy ban nhân dân các cấp là cơ quan hành chính:",
+    "options": {
+      "A": "Có thẩm quyền cao nhất trong bộ máy hành chính.",
+      "B": "Có thẩm quyền chung.",
+      "C": "Có thẩm quyền chuyên môn.",
+      "D": "Có thẩm quyền do Chủ tịch nước quyết định."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 205,
+    "question": "Quan hệ xã hội nào sau đây thuộc đối tượng điều chỉnh của Luật hành chính?",
+    "options": {
+      "A": "Quan hệ giữa người lao động A và công ty TNHH B.",
+      "B": "Quan hệ giữa Thủ tướng Chính phủ với Bộ trưởng khi Bộ trưởng kiến nghị với Thủ tướng đình chỉ việc thi hành Nghị quyết của Hội đồng nhân dân cấp tỉnh trái với văn bản pháp luật do Bộ phụ trách.",
+      "C": "Quan hệ giữa luật sư bào chữa với thân chủ của mình.",
+      "D": "Quan hệ chuyển nhượng quyền sử dụng đất giữa A và B."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 206,
+    "question": "Trong đồng phạm, người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm được gọi là gì?",
+    "options": {
+      "A": "Người xúi giục.",
+      "B": "Người tổ chức.",
+      "C": "Người thực hành.",
+      "D": "Người giúp sức."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 207,
+    "question": "Chủ thể của quan hệ pháp luật Luật dân sự?",
+    "options": {
+      "A": "Bắt buộc 1 bên phải là cơ quan nhà nước có thẩm quyền.",
+      "B": "Người vi phạm pháp luật.",
+      "C": "Bắt buộc cá nhân phải từ đủ 18 tuổi trở lên.",
+      "D": "Cá nhân và pháp nhân.",
+      "E": "Nội dung của Hợp đồng không vi phạm điều cấm của luật."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 208,
+    "question": "Trong các quyền cơ bản của công dân, quyền nào sau đây thuộc nhóm quyền dân sự, chính trị?",
+    "options": {
+      "A": "Quyền kết hôn.",
+      "B": "Quyền tự do việc làm.",
+      "C": "Quyền bình đẳng trước pháp luật.",
+      "D": "Quyền tự do kinh doanh."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 209,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp thay thế xử lý vi phạm hành chính?",
+    "options": {
+      "A": "Phạt tiền.",
+      "B": "Quản lý tại gia đình.",
+      "C": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "D": "Buộc khôi phục lại tình trạng ban đầu."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 210,
+    "question": "Viện trưởng Viện tim mạch của Bệnh viện Bạch Mai Hà Nội thuộc đối tượng nào?",
+    "options": {
+      "A": "Cán bộ.",
+      "B": "Người lao động.",
+      "C": "Viên chức.",
+      "D": "Công chức."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 211,
+    "question": "Tác phẩm văn học do công dân tạo ra được pháp luật bảo hộ thuộc quyền nào dưới đây của công dân?",
+    "options": {
+      "A": "Quyền sáng tạo.",
+      "B": "Quyền được phát triển.",
+      "C": "Quyền tự do ngôn luận.",
+      "D": "Quyền học tập."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 212,
+    "question": "Xác định văn bản nào không phải là nguồn của Luật hình sự?",
+    "options": {
+      "A": "Hiến pháp.",
+      "B": "Bản án.",
+      "C": "Bộ luật hình sự.",
+      "D": "Nghị quyết của Hội đồng thẩm phán Tòa án nhân dân tối cao về vụ án hình sự."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 213,
+    "question": "Theo Hiến pháp năm 2013, công dân từ đủ 21 tuổi trở lên có thể ứng cử vào cơ quan nào sau đây?",
+    "options": {
+      "A": "Chính phủ.",
+      "B": "Hội đồng nhân dân.",
+      "C": "Ủy ban nhân dân cấp tỉnh.",
+      "D": "Ủy ban nhân dân cấp huyện."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 214,
+    "question": "Theo Hiến pháp năm 2013, chức danh nào dưới đây bắt buộc phải là đại biểu Quốc hội?",
+    "options": {
+      "A": "Chủ tịch Ủy ban nhân dân cấp tỉnh.",
+      "B": "Phó thủ tướng chính phủ.",
+      "C": "Thủ tướng chính phủ.",
+      "D": "Bộ trưởng."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 215,
+    "question": "Cơ quan nào sau đây là cơ quan hành chính nhà nước?",
+    "options": {
+      "A": "Cơ quan nhà nước có thẩm quyền.",
+      "B": "Văn phòng Chính phủ.",
+      "C": "Ban chấp hành Trung ương Đảng.",
+      "D": "Ủy ban Pháp luật của Quốc hội."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 216,
+    "question": "Chủ thể nào sau đây không thuộc hàng thừa kế thứ ba theo quy định của pháp luật?",
+    "options": {
+      "A": "Vợ, chồng của người chết.",
+      "B": "Cô ruột, chú ruột của người chết.",
+      "C": "Cụ nội, cụ ngoại của người chết.",
+      "D": "Chắt ruột của người chết."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 217,
+    "question": "Trong số các chủ thể sau, chủ thể nào không thể là người thừa kế theo pháp luật?",
+    "options": {
+      "A": "Con nuôi của người chết.",
+      "B": "Bố nuôi của người chết.",
+      "C": "Mẹ nuôi của người chết.",
+      "D": "Bố của bố nuôi của người chết."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 218,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử lý vi phạm hành chính?",
+    "options": {
+      "A": "Giáo dục tại xã, phường, thị trấn.",
+      "B": "Buộc bồi thường thiệt hại.",
+      "C": "Buộc tái xuất hàng hóa, vật phẩm, phương tiện.",
+      "D": "Tịch thu tang vật vi phạm hành chính."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 219,
+    "question": "Tội phạm khác với các vi phạm pháp luật khác ở dấu hiệu nào sau đây?",
+    "options": {
+      "A": "Tính nguy hiểm đáng kể cho xã hội của hành vi.",
+      "B": "Xâm hại các quan hệ xã hội được pháp luật bảo vệ.",
+      "C": "Tính có lỗi của người thực hiện hành vi.",
+      "D": "Tính phải chịu trách nhiệm pháp lý."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 220,
+    "question": "A và B đã ly hôn, có 2 con chung là C và D (C đã kết hôn, D 19 tuổi đang học đại học). A chết để lại di chúc hợp pháp cho bà E 200 triệu đồng. Theo quy định của pháp luật, những người nào được hưởng di sản thừa kế của A?",
+    "options": {
+      "A": "B, E được hưởng.",
+      "B": "Chỉ bà E được hưởng theo di chúc.",
+      "C": "B, C, D, E đều được hưởng.",
+      "D": "Chỉ 2 con của A là C và D được hưởng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 221,
+    "question": "Quan hệ xã hội nào sau đây thuộc đối tượng điều chỉnh của Luật hành chính?",
+    "options": {
+      "A": "Quan hệ giữa luật sư bào chữa với thân chủ của mình.",
+      "B": "Quan hệ chuyển nhượng quyền sử dụng đất giữa A và B.",
+      "C": "Quan hệ giữa người lao động A và công ty TNHH B.",
+      "D": "Quan hệ giữa cán bộ tư pháp xã phường với người dân đến làm thủ tục khai sinh cho người thân."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 222,
+    "question": "Chủ quán karaoke A đang làm hồ sơ xin thẩm duyệt phòng cháy, chữa cháy nhưng vẫn cho quán hoạt động. Trong quá trình sửa chữa quán, tia lửa hàn bắn ra làm quán bị cháy, khiến 3 người bị chết. Xác định lỗi của chủ quán?",
+    "options": {
+      "A": "Lỗi vô ý.",
+      "B": "Lỗi hỗn hợp.",
+      "C": "Lỗi cố ý trực tiếp.",
+      "D": "Lỗi cố ý gián tiếp."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 223,
+    "question": "Đặt điều nói xấu người khác là vi phạm quyền nào của công dân?",
+    "options": {
+      "A": "Quyền được pháp luật bảo hộ về tính mạng, sức khỏe của công dân.",
+      "B": "Quyền được pháp luật bảo hộ về danh dự, nhân phẩm của công dân.",
+      "C": "Quyền bất khả xâm phạm về thân thể của công dân.",
+      "D": "Quyền bất khả xâm phạm về chỗ ở của công dân."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 224,
+    "question": "Các nguyên tắc cơ bản trong quản lý hành chính nhà nước được quy định trong văn bản nào?",
+    "options": {
+      "A": "Đều được quy định tại Hiến pháp 2013.",
+      "B": "Chỉ được quy định trong Hiến pháp.",
+      "C": "Đều được quy định tại Hiến pháp và các văn bản luật.",
+      "D": "Chỉ được quy định tại các văn bản luật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 225,
+    "question": "Anh A và chị B là vợ chồng có tài sản chung trị giá 1 tỷ VND. Họ có con chung là C (25 tuổi, đã đi làm). Anh A còn có mẹ là bà D và con nuôi là E (27 tuổi). Năm 2020, A chết không để lại di chúc. Xác định ai là người được hưởng thừa kế từ di sản của A?",
+    "options": {
+      "A": "B.",
+      "B": "B, C, D, E.",
+      "C": "B, C, D.",
+      "D": "B, C."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 226,
+    "question": "Trong các văn bản sau đây, văn bản nào là nguồn của Luật hành chính?",
+    "options": {
+      "A": "Đơn khiếu nại, tố cáo.",
+      "B": "Văn bản chứa đựng quy phạm pháp luật hành chính.",
+      "C": "Quyết định xử phạt vi phạm hành chính.",
+      "D": "Điều lệ Đảng cộng sản Việt Nam."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 227,
+    "question": "Xác định độ tuổi bắt đầu phải chịu trách nhiệm hình sự?",
+    "options": {
+      "A": "Từ đủ 18 tuổi.",
+      "B": "Từ đủ 16 tuổi.",
+      "C": "Từ đủ 14 tuổi.",
+      "D": "Từ 14 tuổi."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 228,
+    "question": "Trái phiếu công ty thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Tiền.",
+      "B": "Quyền tài sản.",
+      "C": "Giấy tờ có giá.",
+      "D": "Vật."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 229,
+    "question": "Chánh văn phòng Sở tư pháp tỉnh thuộc đối tượng nào?",
+    "options": {
+      "A": "Công chức.",
+      "B": "Cán bộ.",
+      "C": "Người lao động.",
+      "D": "Viên chức."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 230,
+    "question": "Quyền sử dụng đất thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Tiền.",
+      "B": "Vật.",
+      "C": "Quyền tài sản.",
+      "D": "Giấy tờ có giá."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 231,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "B": "Buộc phá dỡ công trình xây dựng không đúng với giấy phép.",
+      "C": "Cảnh cáo.",
+      "D": "Phạt tù có thời hạn."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 232,
+    "question": "Ông ngoại của người để lại di sản thừa kế thuộc hàng thừa kế thứ mấy?",
+    "options": {
+      "A": "Hàng thừa kế thứ hai.",
+      "B": "Hàng thừa kế thứ ba.",
+      "C": "Hàng thừa kế thứ nhất.",
+      "D": "Không thuộc hàng thừa kế nào."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 233,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử phạt vi phạm hành chính?",
+    "options": {
+      "A": "Cảnh cáo.",
+      "B": "Buộc phá dỡ công trình xây dựng không đúng với giấy phép.",
+      "C": "Buộc loại bỏ yếu tố vi phạm trên bao bì hàng hóa.",
+      "D": "Đưa vào cơ sở cai nghiện bắt buộc."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 234,
+    "question": "Thừa kế được hiểu là gì?",
+    "options": {
+      "A": "Sự chuyển quyền sở hữu đối với tài sản của cha mẹ, ông bà cho con, cháu.",
+      "B": "Sự chuyển quyền sở hữu đối với tài sản của người chết cho con cháu và được lập thành văn bản theo quy định của pháp luật.",
+      "C": "Sự chuyển quyền sở hữu đối với tài sản của người chết cho người thừa kế thông qua ý nguyện cá nhân bằng di chúc hoặc căn cứ vào quy định của pháp luật.",
+      "D": "Sự chuyển quyền sở hữu đối với tài sản của người chết cho người thừa kế không phụ thuộc vào ý chí của người để lại di sản."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 235,
+    "question": "Con nuôi của người để lại di sản thừa kế thuộc hàng thừa kế thứ mấy?",
+    "options": {
+      "A": "Không thuộc hàng thừa kế nào.",
+      "B": "Hàng thừa kế thứ ba.",
+      "C": "Hàng thừa kế thứ hai.",
+      "D": "Hàng thừa kế thứ nhất."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 236,
+    "question": "Trong các biện pháp sau đây, xác định đâu là biện pháp xử lý vi phạm hành chính?",
+    "options": {
+      "A": "Đình chỉ hoạt động có thời hạn.",
+      "B": "Đưa vào trường giáo dưỡng.",
+      "C": "Buộc đưa ra khỏi lãnh thổ nước CHXHCN Việt Nam.",
+      "D": "Tước quyền sử dụng chứng chỉ hành nghề có thời hạn."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 237,
+    "question": "Trong các biện pháp sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Tạm giữ giấy phép hành nghề.",
+      "B": "Nhắc nhở.",
+      "C": "Buộc cải chính thông tin sai sự thật.",
+      "D": "Tịch thu phương tiện, tang vật được sử dụng để vi phạm hành chính."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 238,
+    "question": "Xác định chủ thể của tội phạm trong Luật hình sự Việt Nam?",
+    "options": {
+      "A": "Chỉ có thể là công dân Việt Nam.",
+      "B": "Chỉ có thể là tổ chức.",
+      "C": "Chỉ có thể là cá nhân.",
+      "D": "Cá nhân hoặc pháp nhân thương mại."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 239,
+    "question": "A là điều dưỡng, do vội vàng đã cấp nhầm thuốc cho bệnh nhân khiến bệnh nhân bị tử vong. Xác định lỗi của A?",
+    "options": {
+      "A": "Cố ý gián tiếp.",
+      "B": "Vô ý vì quá tự tin.",
+      "C": "Vô ý do cẩu thả.",
+      "D": "Cố ý trực tiếp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 240,
+    "question": "Đâu là các bản Hiến pháp trong lịch sử lập hiến của Việt Nam?",
+    "options": {
+      "A": "Hiến pháp 1946 - Hiến pháp 1960 - Hiến pháp 1980 - Hiến pháp 1992.",
+      "B": "Hiến pháp 1946 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992.",
+      "C": "Hiến pháp 1946 - Hiến pháp 1961 - Hiến pháp 1980 - Hiến pháp 1992.",
+      "D": "Hiến pháp 1946 - Hiến pháp 1954 - Hiến pháp 1980 - Hiến pháp 1992."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 241,
+    "question": "Trong các biện pháp sau đây, xác định đâu là biện pháp xử phạt vi phạm hành chính?",
+    "options": {
+      "A": "Đưa vào cơ sở giáo dục bắt buộc.",
+      "B": "Buộc thực hiện biện pháp khắc phục tình trạng lây lan dịch bệnh.",
+      "C": "Tước quyền sử dụng chứng chỉ hành nghề có thời hạn.",
+      "D": "Buộc bồi thường thiệt hại."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 242,
+    "question": "Trong các biện pháp sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Trục xuất.",
+      "B": "Tạm giữ tang vật, phương tiện vi phạm hành chính.",
+      "C": "Buộc phá dỡ công trình xây dựng không có giấy phép.",
+      "D": "Buộc cải chính thông tin gây nhầm lẫn."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 243,
+    "question": "Giám đốc Bệnh viện Bạch Mai Hà Nội thuộc đối tượng nào?",
+    "options": {
+      "A": "Cán bộ.",
+      "B": "Viên chức.",
+      "C": "Công chức.",
+      "D": "Người lao động."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 244,
+    "question": "Không áp dụng hình phạt nào với người dưới 18 tuổi phạm tội?",
+    "options": {
+      "A": "Phạt tiền.",
+      "B": "Cải tạo không giam giữ.",
+      "C": "Tù chung thân.",
+      "D": "Cảnh cáo."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 245,
+    "question": "Công trái thuộc loại tài sản nào theo quy định của Bộ luật dân sự năm 2015?",
+    "options": {
+      "A": "Quyền tài sản.",
+      "B": "Giấy tờ có giá.",
+      "C": "Vật.",
+      "D": "Tiền."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 246,
+    "question": "Chỉ huy trưởng Ban chỉ huy quân sự xã thuộc đối tượng nào?",
+    "options": {
+      "A": "Công chức.",
+      "B": "Người lao động.",
+      "C": "Viên chức.",
+      "D": "Cán bộ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 247,
+    "question": "Trường hợp cá nhân tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo ra những điều kiện khác để thực hiện tội phạm là giai đoạn nào?",
+    "options": {
+      "A": "Tội phạm hoàn thành.",
+      "B": "Tự ý nửa chừng chấm dứt việc phạm tội.",
+      "C": "Phạm tội chưa đạt.",
+      "D": "Chuẩn bị phạm tội."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 248,
+    "question": "Xác định năng lực hành vi dân sự của người từ đủ 6 tuổi đến dưới 18 tuổi?",
+    "options": {
+      "A": "Có năng lực hành vi dân sự chưa đầy đủ.",
+      "B": "Mất năng lực hành vi dân sự.",
+      "C": "Không có năng lực hành vi dân sự.",
+      "D": "Có năng lực hành vi dân sự đầy đủ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 249,
+    "question": "Bánh xà phòng thuộc loại vật nào?",
+    "options": {
+      "A": "Vật tiêu hao.",
+      "B": "Vật đồng bộ.",
+      "C": "Vật không tiêu hao.",
+      "D": "Vật phụ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 250,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Giáo dục tại xã, phường, thị trấn.",
+      "B": "Tịch thu tang vật, phương tiện vi phạm hành chính.",
+      "C": "Buộc tái xuất hàng hóa, vật phẩm, phương tiện.",
+      "D": "Khám nơi cất giấu tang vật vi phạm hành chính."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 251,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Cảnh cáo.",
+      "B": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "C": "Buộc bồi thường thiệt hại.",
+      "D": "Buộc tiêu hủy hàng hóa, vật phẩm gây hại cho sức khỏe con người."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 252,
+    "question": "Khẳng định nào sau đây là đúng nhất với công chức bị phạt tù?",
+    "options": {
+      "A": "Bị kỷ luật hạ bậc lượng.",
+      "B": "Bị kỷ luật cách chức.",
+      "C": "Bị kỷ luật buộc thôi việc.",
+      "D": "Có thể không bị kỷ luật buộc thôi việc."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 253,
+    "question": "Trong các văn bản sau đây, văn bản nào là nguồn của Luật hình sự?",
+    "options": {
+      "A": "Quyết định của Tòa án.",
+      "B": "Bản án.",
+      "C": "Bộ luật hình sự.",
+      "D": "Lệnh tạm giam"
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 254,
+    "question": "Khẳng định nào sau đây là đúng khi nghiên cứu về trách nhiệm pháp lý hình sự?",
+    "options": {
+      "A": "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, phải do chính họ gánh chịu một cách trực tiếp",
+      "B": "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội , họ có thể chuyển hay ủy thác cho người khác thực hiện khi được tòa án cho phép",
+      "C": "Trách nhiệm hình sự là trách nhiệm tập thể trong trường hợp đồng phạm",
+      "D": "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay ủy thác cho người khác thực hiện"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 255,
+    "question": "Xác định nội dung/chế định nào do Luật dân sự điều chỉnh?",
+    "options": {
+      "A": "Quyền và nghĩa vụ cơ bản của công dân",
+      "B": "Tội phạm",
+      "C": "Nuôi dưỡng",
+      "D": "Hợp đồng"
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 256,
+    "question": "Theo hiến pháp năm 2013, công dân Việt Nam là người thuộc về trường hợp nào sau đây?",
+    "options": {
+      "A": "Có quốc tịch Việt Nam",
+      "B": "Có bố hoặc mẹ là người Việt Nam",
+      "C": "Có vợ hoặc chồng là người Việt Nam",
+      "D": "Sinh ra trên lãnh thổ Việt Nam"
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 257,
+    "question": "Chuyên viên phòng Khảo thí và đảm bảo chất lượng Trường Đại học Phenikaa thuộc đối tượng nào?",
+    "options": {
+      "A": "Viên chức.",
+      "B": "Người lao động.",
+      "C": "Công chức.",
+      "D": "Cán bộ."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 258,
+    "question": "Xác định mức hình phạt cao nhất của tội phạm rất nghiêm trọng?",
+    "options": {
+      "A": "11 năm tù.",
+      "B": "13 năm tù.",
+      "C": "9 năm tù.",
+      "D": "15 năm tù."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 259,
+    "question": "Xác định chủ thể của tội phạm trong Luật hình sự Việt Nam?",
+    "options": {
+      "A": "Quỹ từ thiện.",
+      "B": "Tổ chức chính trị.",
+      "C": "Cơ quan quản lý hành chính nhà nước.",
+      "D": "Pháp nhân thương mại."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 260,
+    "question": "Trong đồng phạm, người trực tiếp thực hiện tội phạm được gọi là gì?",
+    "options": {
+      "A": "Người xúi giục.",
+      "B": "Người tổ chức.",
+      "C": "Người giúp sức.",
+      "D": "Người thực hành."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 261,
+    "question": "A 14 tuổi 2 tháng, A phạm tội cố ý gây thương tích. Xác định trách nhiệm pháp lý áp dụng đối với A?",
+    "options": {
+      "A": "A phải chịu trách nhiệm hình sự.",
+      "B": "A phải chịu trách nhiệm hành chính đối với vi phạm pháp luật của mình.",
+      "C": "Cha mẹ hoặc người giám hộ của A phải chịu trách nhiệm thay A.",
+      "D": "A không phải chịu trách nhiệm hình sự vì còn là trẻ em."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 262,
+    "question": "Trong các văn bản sau đây, văn bản nào là nguồn của Luật dân sự?",
+    "options": {
+      "A": "Án lệ về vụ án dân sự.",
+      "B": "Thỏa thuận thành lập Tổ hợp tác.",
+      "C": "Bản án về vụ việc dân sự.",
+      "D": "Quyết định của Tòa án."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 263,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Buộc đưa ra khỏi lãnh thổ nước CHXHCN Việt Nam.",
+      "B": "Khám nơi cất giấu tang vật vi phạm hành chính.",
+      "C": "Đưa vào trường giáo dưỡng.",
+      "D": "Đình chỉ hoạt động có thời hạn."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 264,
+    "question": "Trong đồng phạm, người xúi giục là người đóng vai trò như thế nào?",
+    "options": {
+      "A": "Người chủ mưu, cầm đầu việc thực hiện tội phạm.",
+      "B": "Người kích động, dụ dỗ người khác thực hiện tội phạm.",
+      "C": "Người trực tiếp thực hiện tội phạm.",
+      "D": "Người tạo điều kiện tinh thần hoặc vật chất cho việc thực hiện tội phạm."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 265,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Giáo dục tại xã, phường, thị trấn.",
+      "B": "Khám nơi cất giấu phương tiện vi phạm hành chính.",
+      "C": "Buộc tái xuất hàng hóa, vật phẩm, phương tiện.",
+      "D": "Tịch thu tang vật vi phạm hành chính."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 266,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Cảnh cáo.",
+      "B": "Đưa vào cơ sở cai nghiện bắt buộc.",
+      "C": "Buộc bồi thường thiệt hại.",
+      "D": "Buộc tiêu hủy hàng hóa, vật phẩm gây hại cho sức khỏe con người."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 267,
+    "question": "Khẳng định nào sau đây là đúng nhất với công chức bị phạt tù?",
+    "options": {
+      "A": "Bị kỷ luật hạ bậc lượng.",
+      "B": "Bị kỷ luật cách chức.",
+      "C": "Bị kỷ luật buộc thôi việc.",
+      "D": "Có thể không bị kỷ luật buộc thôi việc."
+    },
+    "correctAnswer": "D"
+  },
+  {
+    "id": 268,
+    "question": "Trong các văn bản sau đây, văn bản nào là nguồn của Luật hình sự?",
+    "options": {
+      "A": "Quyết định của Tòa án.",
+      "B": "Bản án.",
+      "C": "Bộ luật hình sự.",
+      "D": "Lệnh tạm giam."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 269,
+    "question": "Đối với các trường hợp áp dụng thời hiệu truy cứu trách nhiệm hình sự, thời hiệu đó được tính từ thời điểm nào sau đây?",
+    "options": {
+      "A": "Từ ngày tội phạm bị tố giác đến cơ quan nhà nước có thẩm quyền.",
+      "B": "Từ ngày tội phạm được thực hiện.",
+      "C": "Từ ngày chủ thể của tội phạm thừa nhận hành vi vi phạm của mình.",
+      "D": "Từ ngày cơ quan nhà nước có thẩm quyền phát hiện tội phạm."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 270,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp ngăn chặn và bảo đảm xử lý hành chính?",
+    "options": {
+      "A": "Buộc thu hồi sản phẩm, hàng hóa không đảm bảo chất lượng.",
+      "B": "Tạm giữ chứng chỉ hành nghề.",
+      "C": "Quản lý tại gia đình.",
+      "D": "Tịch thu tang vật vi phạm hành chính."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 271,
+    "question": "Chuyên viên phòng đào tạo trong biên chế của Trường Đại học Kinh tế quốc dân thuộc đối tượng nào?",
+    "options": {
+      "A": "Viên chức.",
+      "B": "Công chức.",
+      "C": "Người lao động.",
+      "D": "Cán bộ."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 272,
+    "question": "Xác định loại tội phạm cho trường hợp sau: “Người nào vô ý làm chết người, thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 01 năm đến 05 năm.” Điều 128 - Bộ luật hình sự năm 2015.",
+    "options": {
+      "A": "Tội rất nghiêm trọng.",
+      "B": "Tội nghiêm trọng.",
+      "C": "Tội ít nghiêm trọng.",
+      "D": "Tội đặc biệt nghiêm trọng."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 273,
+    "question": "Theo Hiến pháp năm 2013, chức danh nào dưới đây bắt buộc phải là đại biểu Quốc hội?",
+    "options": {
+      "A": "Chủ nhiệm Ủy ban dân tộc.",
+      "B": "Chủ nhiệm Văn phòng chính phủ.",
+      "C": "Chủ nhiệm Ủy ban Quốc phòng - An ninh của Quốc hội.",
+      "D": "Tổng thanh tra Chính phủ."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 274,
+    "question": "Hình phạt được áp dụng đối với hành vi vi phạm pháp luật nào?",
+    "options": {
+      "A": "Các vi phạm pháp luật.",
+      "B": "Hành vi cố ý phạm tội.",
+      "C": "Tội phạm.",
+      "D": "Vi phạm hành chính."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 275,
+    "question": "Thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm đặc biệt nghiêm trọng là bao nhiêu năm?",
+    "options": {
+      "A": "Vô thời hạn.",
+      "B": "20 năm.",
+      "C": "30 năm.",
+      "D": "10 năm."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 276,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử phạt vi phạm hành chính?",
+    "options": {
+      "A": "Đình chỉ hoạt động có thời hạn.",
+      "B": "Buộc bồi thường thiệt hại.",
+      "C": "Đưa vào trường giáo dưỡng.",
+      "D": "Buộc đưa ra khỏi lãnh thổ nước CHXHCN Việt Nam."
+    },
+    "correctAnswer": "A"
+  },
+  {
+    "id": 277,
+    "question": "Bộ luật dân sự hiện hành của Việt Nam có hiệu lực vào thời điểm nào?",
+    "options": {
+      "A": "Ngày 01/7/2016.",
+      "B": "Ngày 01/7/2017.",
+      "C": "Ngày 01/01/2017.",
+      "D": "Ngày 01/01/2016."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 278,
+    "question": "A sửa xe máy ở tiệm của B. B đã cố ý sửa một cách cẩu thả để A còn tiếp tục quay lại tiệm của B để sửa xe. Do phanh xe không an toàn nên sau đó chiếc xe đã lao xuống dốc khiến A bị chết. Xác định lỗi của B trong tình huống này?",
+    "options": {
+      "A": "Vô ý do cẩu thả.",
+      "B": "Vô ý vì quá tự tin.",
+      "C": "Cố ý trực tiếp.",
+      "D": "Cố ý gián tiếp."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 279,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp xử phạt vi phạm hành chính?",
+    "options": {
+      "A": "Buộc tái xuất hàng hóa, vật phẩm, phương tiện.",
+      "B": "Tịch thu tang vật vi phạm hành chính.",
+      "C": "Giáo dục tại xã, phường, thị trấn.",
+      "D": "Buộc bồi thường thiệt hại."
+    },
+    "correctAnswer": "B"
+  },
+  {
+    "id": 280,
+    "question": "Trong các chế tài sau đây, xác định đâu là biện pháp khắc phục hậu quả áp dụng đối với vi phạm hành chính?",
+    "options": {
+      "A": "Buộc bồi thường thiệt hại.",
+      "B": "Đưa vào trường giáo dưỡng.",
+      "C": "Buộc đưa ra khỏi lãnh thổ nước CHXHCN Việt Nam .",
+      "D": "Đình chỉ hoạt động có thời hạn."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 281,
+    "question": "Năng lực pháp luật dân sự của cá nhân chấm dứt khi nào?",
+    "options": {
+      "A": "Khi cá nhân mắc bệnh tâm thần.",
+      "B": "Khi cá nhân mất tích.",
+      "C": "Khi cá nhân chết.",
+      "D": "Khi cá nhân nghỉ hưu."
+    },
+    "correctAnswer": "C"
+  },
+  {
+    "id": 282,
+    "question": "Đâu không phải là phương thức hình thành đội ngũ công chức trong các cơ quan nhà nước",
+    "options": {
+      "A": "Xét tuyển.",
+      "B": "Tuyển dụng.",
+      "C": "Thi tuyển.",
+      "D": "Bầu cử."
+    },
+    "correctAnswer": "D"
+  }
+]
