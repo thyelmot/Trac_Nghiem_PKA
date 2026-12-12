@@ -5,13 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hệ thống Ôn tập Trắc nghiệm - Dùng nội bộ, cấm share linh tinh :) - NQT</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
     <style>
         :root {
             --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
@@ -31,8 +24,8 @@
             --error-bg: rgba(239, 68, 68, 0.15);
             --error-border: rgba(239, 68, 68, 0.4);
             --error-text: #fca5a5;
-            --font-display: 'Outfit', sans-serif;
-            --font-body: 'Inter', sans-serif;
+            --font-body: Arial, Helvetica, sans-serif;
+            --font-display: var(--font-body);
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
             /* Element backgrounds & styling variables */
@@ -87,6 +80,10 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
+        }
+
+        button, input, select, textarea {
+            font-family: var(--font-body);
         }
 
         body {
@@ -345,6 +342,13 @@
             justify-content: space-between;
             align-items: center;
             margin-bottom: 20px;
+            gap: 16px;
+        }
+
+        .quiz-title-section {
+            min-width: 0;
+            text-align: right;
+            overflow-wrap: anywhere;
         }
 
         .quiz-title-section h2 {
@@ -412,6 +416,8 @@
             font-weight: 500;
             line-height: 1.6;
             color: var(--text-primary);
+            overflow-wrap: anywhere;
+            white-space: pre-line;
         }
 
         /* Options Container */
@@ -462,6 +468,9 @@
 
         .btn-option .option-text {
             flex-grow: 1;
+            min-width: 0;
+            overflow-wrap: anywhere;
+            white-space: pre-line;
         }
 
         .btn-option input[type="checkbox"] {
@@ -539,6 +548,7 @@
             display: flex;
             align-items: center;
             gap: 8px;
+            min-height: 44px;
         }
 
         .btn-prev {
@@ -564,7 +574,7 @@
         }
 
         .btn-nav:disabled {
-            opacity: 0;
+            opacity: 0.45;
             pointer-events: none;
         }
 
@@ -710,11 +720,13 @@
             text-align: center;
         }
 
-        /* Floating Theme Toggle Button */
+        .app-toolbar {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 12px;
+        }
+
         .theme-toggle-btn {
-            position: fixed;
-            top: 20px;
-            right: 20px;
             width: 44px;
             height: 44px;
             border-radius: 50%;
@@ -852,21 +864,25 @@
         /* Quiz Layout */
         .quiz-layout {
             display: grid;
-            grid-template-columns: 1fr 340px;
-            gap: 32px;
-            align-items: stretch;
+            grid-template-columns: minmax(0, 1fr) 300px;
+            gap: 24px;
+            align-items: start;
         }
 
-        @media (max-width: 768px) {
+        .quiz-main-content {
+            min-width: 0;
+        }
+
+        @media (max-width: 1100px) {
             .quiz-layout {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
         }
 
         /* Question Navigator */
         .navigator-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
             gap: 8px;
         }
 
@@ -906,11 +922,90 @@
             color: #fff;
             border-color: var(--error);
         }
+
+        @media (max-width: 639px) {
+            body {
+                padding: 12px;
+            }
+
+            .glass-card, .question-card {
+                padding: 16px;
+            }
+
+            .header {
+                margin-top: 4px;
+                margin-bottom: 24px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .quiz-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+                margin-bottom: 16px;
+            }
+
+            .quiz-title-section {
+                text-align: left;
+            }
+
+            .back-nav {
+                min-height: 44px;
+            }
+
+            .question-text {
+                font-size: 17px;
+                line-height: 1.55;
+            }
+
+            .btn-option {
+                padding: 12px;
+                gap: 10px;
+            }
+
+            .nav-bar {
+                gap: 8px;
+            }
+
+            .nav-bar .btn-nav {
+                flex: 1;
+                justify-content: center;
+                padding: 12px 8px;
+                min-height: 48px;
+            }
+
+            .btn-nav svg, .option-key {
+                flex-shrink: 0;
+            }
+
+            #btn-submit-answer {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .chapter-card {
+                padding: 16px;
+            }
+
+            .result-card, .modal-card {
+                padding: 20px 16px;
+            }
+
+            .dashboard-stats {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
     </style>
 </head>
 
 <body>
 
+    <div class="app-container">
+    <div class="app-toolbar">
     <!-- Theme Toggle Button -->
     <button class="theme-toggle-btn" id="theme-toggle" onclick="toggleTheme()" aria-label="Thay đổi giao diện">
         <!-- Sun icon (for dark mode) -->
@@ -934,8 +1029,7 @@
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
         </svg>
     </button>
-
-    <div class="app-container">
+    </div>
 
         <!-- SCREEN 1: SUBJECT SELECTION -->
         <div id="screen-subject" class="screen active">
@@ -984,7 +1078,7 @@
                     </svg>
                     Quay lại
                 </div>
-                <div class="quiz-title-section" style="text-align: right;">
+                <div class="quiz-title-section">
                     <h2 id="quiz-chapter-title">Chương...</h2>
                     <p id="quiz-subject-title">Môn học...</p>
                 </div>
